@@ -389460,5 +389460,60 @@
     "https://moviesda36.com/hanuman-ansh-2026-tamil-movie/"
    ]
   }
+ },
+ {
+  "id": "invictus-2009",
+  "title": "Invictus",
+  "year": 2009,
+  "pageUrl": "https://isaidub.green/movie/invictus-2009-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114191"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114193"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/runuhBAAX7PmdjGhqRKCyl4bh7z.jpg",
+  "rating": 7.18,
+  "tmdbId": 22954,
+  "imdbId": "tt1057500",
+  "addedAt": "2026-11-29T02:23:13.875Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/invictus-2009-tamil-dubbed-movie/",
+   "fetchedAt": "2026-11-29T02:23:11.951Z",
+   "sourceTitle": "Invictus (2009)",
+   "sourceYear": 2009,
+   "directors": [
+    "Clint Eastwood"
+   ],
+   "cast": [
+    "Morgan Freeman",
+    "Matt Damon",
+    "Tony Kgoroge",
+    "Patrick Mofokeng"
+   ]
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Invictus",
+  "originalYear": 2009,
+  "updatedAt": "2026-11-29T02:23:24.401Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-11-29T02:23:24.401Z",
+   "tmdbId": 22954,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/22954",
+    "https://isaidub.green/movie/invictus-2009-tamil-dubbed-movie/"
+   ]
+  }
  }
 ]

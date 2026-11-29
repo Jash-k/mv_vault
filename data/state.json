@@ -49556,6 +49556,12 @@
    "kind": "movie",
    "v": 4,
    "incomplete": false
+  },
+  "https://isaidub.green/movie/invictus-2009-tamil-dubbed-movie/": {
+   "at": "2026-11-29T02:23:13.887Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
   }
  },
  "movies": {},
@@ -95629,6 +95635,16 @@
    "attempts": 1,
    "checkedAt": "2026-11-29T01:15:33.180Z",
    "nextRetryAt": "2026-12-29T01:15:33.180Z",
+   "requests": 4
+  },
+  "invictus-2009": {
+   "version": 2,
+   "identity": "8cfa60f088a18743e861",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-11-29T02:23:24.401Z",
+   "nextRetryAt": "2026-12-29T02:23:24.401Z",
    "requests": 4
   }
  }
