@@ -318603,7 +318603,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-lord-of-the-rings-the-rings-of-power-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:26.089Z",
+   "fetchedAt": "2026-11-30T02:48:15.489Z",
    "sourceTitle": "The Lord of the Rings The Rings of Power (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
@@ -318930,7 +318930,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/campus-drivers-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:28.305Z",
+   "fetchedAt": "2026-11-30T02:48:17.307Z",
    "sourceTitle": "Campus Drivers (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -319197,7 +319197,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/black-doves-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:30.549Z",
+   "fetchedAt": "2026-11-30T02:48:19.047Z",
    "sourceTitle": "Black Doves (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
@@ -319345,7 +319345,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/taken-natalee-holloway-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:32.717Z",
+   "fetchedAt": "2026-11-30T02:48:20.909Z",
    "sourceTitle": "Taken Natalee Holloway (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -319737,21 +319737,29 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T09:49:23.359Z",
+   "checkedAt": "2026-11-30T02:48:29.259Z",
    "tmdbId": 289517,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/289517"
+    "https://www.themoviedb.org/tv/289517",
+    "https://isaidub.green/movie/dead-end-job-2026-tamil-dubbed-web-series/"
    ]
   },
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/dead-end-job-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:34.354Z",
-   "sourceTitle": "Dead End Job (2026) Tamil Dubbed Web Series Download isaiDub",
+   "fetchedAt": "2026-11-30T02:48:22.415Z",
+   "sourceTitle": "Dead End Job (2026)",
    "sourceYear": 2026,
-   "directors": [],
-   "cast": []
+   "directors": [
+    "Han Jun-hee"
+   ],
+   "cast": [
+    "Lee Jae-wook",
+    "Go Min-si",
+    "Kim Min-ha",
+    "Lee Hee-jun"
+   ]
   }
  },
  {
@@ -320060,7 +320068,7 @@
     "episode": 25
    }
   ],
-  "poster": "",
+  "poster": "https://moviesda.ski/uploads/posters/blue-box-2026.jpg",
   "rating": 0,
   "tmdbId": 0,
   "imdbId": "",
@@ -320180,19 +320188,27 @@
     ]
    }
   ],
+  "updatedAt": "2026-11-30T02:48:25.664Z",
   "metadataVerification": {
    "status": "unresolved",
-   "reason": "no-title-year-match",
-   "checkedAt": "2026-11-28T20:25:05.449Z"
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-11-30T02:48:29.259Z"
   },
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/blue-box-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:37.078Z",
-   "sourceTitle": "Blue Box (2026) Tamil Dubbed Web Series Download isaiDub",
+   "fetchedAt": "2026-11-30T02:48:24.562Z",
+   "sourceTitle": "Blue Box (2026)",
    "sourceYear": 2026,
-   "directors": [],
-   "cast": []
+   "directors": [
+    "Martin Hodara"
+   ],
+   "cast": [
+    "Luisana Lopilato",
+    "Gustavo Bassani",
+    "Jean Pierre Noher",
+    "Pedro Merlo"
+   ]
   }
  },
  {
@@ -320313,22 +320329,29 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/make-me-tingle-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:38.623Z",
-   "sourceTitle": "Make Me Tingle (2026) Tamil Dubbed Web Series Download isaiDub",
+   "fetchedAt": "2026-11-30T02:48:25.769Z",
+   "sourceTitle": "Make Me Tingle (2026)",
    "sourceYear": 2026,
-   "directors": [],
-   "cast": []
+   "directors": [
+    "Kang Eun-kyung",
+    "Joo Hwa-mi"
+   ],
+   "cast": [
+    "Nam Ji-hyun",
+    "Kim Jae-young"
+   ]
   },
   "tmdbTitle": "Make Me Tingle",
   "originalYear": 2026,
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T09:50:05.753Z",
+   "checkedAt": "2026-11-30T02:48:29.259Z",
    "tmdbId": 311648,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/311648"
+    "https://www.themoviedb.org/tv/311648",
+    "https://isaidub.green/movie/make-me-tingle-2026-tamil-dubbed-web-series/"
    ]
   }
  },
@@ -320437,21 +320460,27 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T09:49:14.137Z",
+   "checkedAt": "2026-11-30T02:48:29.259Z",
    "tmdbId": 237150,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/237150"
+    "https://www.themoviedb.org/tv/237150",
+    "https://isaidub.green/movie/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-2024-tamil-dubbed-web-series/"
    ]
   },
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-2024-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:39.641Z",
-   "sourceTitle": "As a Reincarnated Aristocrat I ll Use My Appraisal Skill to Rise in the World (2024) Tamil Dubbed Web Series Download isaiDub",
+   "fetchedAt": "2026-11-30T02:48:26.536Z",
+   "sourceTitle": "As a Reincarnated Aristocrat I ll Use My Appraisal Skill to Rise in the World (2024)",
    "sourceYear": 2024,
    "directors": [],
-   "cast": []
+   "cast": [
+    "Natsumi Fujiwara",
+    "Taito Ban",
+    "Narumi Kaho",
+    "Miho Okasaki"
+   ]
   }
  },
  {
@@ -327926,7 +327955,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/murder-in-galicia-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:24.358Z",
+   "fetchedAt": "2026-11-30T02:48:14.036Z",
    "sourceTitle": "Murder in Galicia (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -343037,7 +343066,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-altruists-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:21.613Z",
+   "fetchedAt": "2026-11-30T02:48:11.806Z",
    "sourceTitle": "The Altruists (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -343773,7 +343802,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-trials-of-karen-read-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:20.884Z",
+   "fetchedAt": "2026-11-30T02:48:11.143Z",
    "sourceTitle": "The Trials of Karen Read (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -346006,7 +346035,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/blade-runner-2099-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-11-28T03:49:18.093Z",
+   "fetchedAt": "2026-11-30T02:48:08.586Z",
    "sourceTitle": "Blade Runner 2099 (2026)",
    "sourceYear": 2026,
    "directors": [

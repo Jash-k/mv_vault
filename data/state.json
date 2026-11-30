@@ -48801,19 +48801,19 @@
    "v": 4
   },
   "https://isaidub.green/movie/blue-box-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:38.484Z",
+   "at": "2026-11-30T02:48:25.667Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
   },
   "https://isaidub.green/movie/make-me-tingle-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:39.502Z",
+   "at": "2026-11-30T02:48:26.434Z",
    "embeds": 6,
    "kind": "series",
    "v": 4
   },
   "https://isaidub.green/movie/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-2024-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:40.471Z",
+   "at": "2026-11-30T02:48:27.236Z",
    "embeds": 5,
    "kind": "series",
    "v": 4
@@ -48855,7 +48855,7 @@
    "v": 4
   },
   "https://isaidub.green/movie/dead-end-job-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:36.940Z",
+   "at": "2026-11-30T02:48:24.427Z",
    "embeds": 16,
    "kind": "series",
    "v": 4
@@ -48964,7 +48964,7 @@
    "v": 3
   },
   "https://isaidub.green/movie/taken-natalee-holloway-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:34.216Z",
+   "at": "2026-11-30T02:48:22.313Z",
    "embeds": 6,
    "kind": "series",
    "v": 4
@@ -48988,7 +48988,7 @@
    "v": 3
   },
   "https://isaidub.green/movie/black-doves-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:32.579Z",
+   "at": "2026-11-30T02:48:20.807Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
@@ -49000,7 +49000,7 @@
    "v": 4
   },
   "https://isaidub.green/movie/campus-drivers-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:30.411Z",
+   "at": "2026-11-30T02:48:18.944Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
@@ -49030,7 +49030,7 @@
    "v": 3
   },
   "https://isaidub.green/movie/the-lord-of-the-rings-the-rings-of-power-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:28.166Z",
+   "at": "2026-11-30T02:48:17.204Z",
    "embeds": 10,
    "kind": "series",
    "v": 4
@@ -49072,7 +49072,7 @@
    "v": 2
   },
   "https://isaidub.green/movie/murder-in-galicia-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:25.951Z",
+   "at": "2026-11-30T02:48:15.388Z",
    "embeds": 6,
    "kind": "series",
    "v": 4
@@ -49192,7 +49192,7 @@
    "v": 2
   },
   "https://isaidub.green/movie/the-altruists-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:24.219Z",
+   "at": "2026-11-30T02:48:13.896Z",
    "embeds": 16,
    "kind": "series",
    "v": 4
@@ -49270,7 +49270,7 @@
    "v": 2
   },
   "https://isaidub.green/movie/the-trials-of-karen-read-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:21.474Z",
+   "at": "2026-11-30T02:48:11.689Z",
    "embeds": 3,
    "kind": "series",
    "v": 4
@@ -49482,7 +49482,7 @@
    "v": 3
   },
   "https://isaidub.green/movie/blade-runner-2099-2026-tamil-dubbed-web-series/": {
-   "at": "2026-11-28T03:49:20.746Z",
+   "at": "2026-11-30T02:48:11.032Z",
    "embeds": 16,
    "kind": "series",
    "v": 4
@@ -50295,7 +50295,7 @@
   "celebrity-master-chef-2026": "2026-11-28T20:25:05.449Z",
   "lupin-2026": "2026-11-28T20:25:13.773Z",
   "hope-2026": "2026-11-27T09:54:26.608Z",
-  "blue-box-2026": "2026-11-28T20:25:05.449Z",
+  "blue-box-2026": "2026-11-30T02:48:29.259Z",
   "collision-course-2026": "2026-11-27T09:53:38.457Z",
   "the-birthday-gift-2026": "2026-11-27T09:55:50.289Z",
   "empire-of-the-sharks-2017": "2026-11-27T09:54:01.409Z",
@@ -78086,36 +78086,40 @@
   },
   "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-2024": {
    "version": 2,
-   "identity": "6bd26f2993b2ee0943fd",
+   "identity": "33576df844f20ab105c8",
    "status": "matched",
    "reason": "stored-id",
    "attempts": 1,
-   "checkedAt": "2026-11-27T09:49:14.137Z",
-   "nextRetryAt": "2026-12-27T09:49:14.137Z",
-   "requests": 1
+   "checkedAt": "2026-11-30T02:48:29.259Z",
+   "nextRetryAt": "2026-12-30T02:48:29.259Z",
+   "requests": 2
   },
   "make-me-tingle-2026": {
    "version": 2,
-   "identity": "6bf80c433ef5c8003275",
+   "identity": "d2dbb69e04f6046138cc",
    "status": "matched",
    "reason": "stored-id",
    "attempts": 1,
-   "checkedAt": "2026-11-27T09:50:05.753Z",
-   "nextRetryAt": "2026-12-27T09:50:05.753Z",
-   "requests": 1
+   "checkedAt": "2026-11-30T02:48:29.259Z",
+   "nextRetryAt": "2026-12-30T02:48:29.259Z",
+   "requests": 2
   },
   "blue-box-2026": {
    "version": 2,
-   "identity": "158316abbac34202e184",
+   "identity": "b455f723c79428bdeac2",
    "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 3,
-   "checkedAt": "2026-11-28T20:25:05.449Z",
-   "nextRetryAt": "2026-12-01T20:25:05.449Z",
-   "requests": 4,
+   "reason": "no-corroborated-match",
+   "attempts": 1,
+   "checkedAt": "2026-11-30T02:48:29.259Z",
+   "nextRetryAt": "2026-11-30T08:48:29.259Z",
+   "requests": 8,
    "notes": [
     {
      "reason": "no-title-year-match",
+     "type": "tv"
+    },
+    {
+     "reason": "no-corroborated-match",
      "type": "tv"
     }
    ]
@@ -78255,13 +78259,13 @@
   },
   "dead-end-job-2026": {
    "version": 2,
-   "identity": "fea789c39ae045476848",
+   "identity": "05fea81481e92439929a",
    "status": "matched",
    "reason": "stored-id",
    "attempts": 1,
-   "checkedAt": "2026-11-27T09:49:23.359Z",
-   "nextRetryAt": "2026-12-27T09:49:23.359Z",
-   "requests": 1
+   "checkedAt": "2026-11-30T02:48:29.259Z",
+   "nextRetryAt": "2026-12-30T02:48:29.259Z",
+   "requests": 2
   },
   "zodiac-2007": {
    "version": 2,
