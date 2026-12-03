@@ -123094,7 +123094,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:19:06.451Z"
+   "checkedAt": "2026-12-03T17:30:17.683Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -183104,7 +183104,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:45.811Z"
+   "checkedAt": "2026-12-03T17:30:01.857Z"
   }
  },
  {
@@ -185531,7 +185531,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:45.811Z"
+   "checkedAt": "2026-12-03T17:30:01.857Z"
   }
  },
  {
@@ -185776,7 +185776,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:45.811Z"
+   "checkedAt": "2026-12-03T17:30:11.613Z"
   }
  },
  {
@@ -224323,7 +224323,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:30.710Z"
+   "checkedAt": "2026-12-03T17:30:01.857Z"
   }
  },
  {
@@ -231184,7 +231184,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T13:18:53.641Z"
+   "checkedAt": "2026-12-03T17:30:17.683Z"
   }
  },
  {
@@ -268135,7 +268135,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:45.811Z"
+   "checkedAt": "2026-12-03T17:30:11.613Z"
   }
  },
  {
@@ -303915,7 +303915,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T13:18:30.710Z"
+   "checkedAt": "2026-12-03T17:30:01.857Z"
   }
  },
  {
@@ -308183,7 +308183,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:53.641Z"
+   "checkedAt": "2026-12-03T17:30:11.613Z"
   }
  },
  {
@@ -309011,7 +309011,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:18:53.641Z"
+   "checkedAt": "2026-12-03T17:30:11.613Z"
   }
  },
  {
@@ -309703,7 +309703,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T13:18:53.641Z"
+   "checkedAt": "2026-12-03T17:30:17.683Z"
   }
  },
  {
@@ -316864,7 +316864,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:19:06.451Z"
+   "checkedAt": "2026-12-03T17:30:17.683Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -348237,7 +348237,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T13:19:13.781Z"
+   "checkedAt": "2026-12-03T17:30:27.702Z"
   }
  },
  {
@@ -350287,7 +350287,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T13:19:13.781Z"
+   "checkedAt": "2026-12-03T17:30:27.702Z"
   }
  },
  {
@@ -351588,7 +351588,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T13:19:13.781Z"
+   "checkedAt": "2026-12-03T17:30:27.702Z"
   }
  },
  {
@@ -386515,7 +386515,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T13:19:13.781Z"
+   "checkedAt": "2026-12-03T17:30:27.827Z"
   }
  },
  {
@@ -389759,7 +389759,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T13:19:06.451Z"
+   "checkedAt": "2026-12-03T17:30:27.702Z"
   }
  },
  {
