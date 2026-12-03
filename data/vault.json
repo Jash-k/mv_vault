@@ -8821,7 +8821,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:54.222Z"
+   "checkedAt": "2026-12-03T07:42:27.476Z"
   }
  },
  {
@@ -15960,7 +15960,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:06.276Z"
+   "checkedAt": "2026-12-03T07:42:39.506Z"
   }
  },
  {
@@ -24365,7 +24365,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:51:44.948Z"
+   "checkedAt": "2026-12-03T07:42:17.683Z"
   }
  },
  {
@@ -43534,7 +43534,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:51:54.222Z"
+   "checkedAt": "2026-12-03T07:42:27.476Z"
   }
  },
  {
@@ -59877,7 +59877,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:54.222Z"
+   "checkedAt": "2026-12-03T07:42:27.476Z"
   }
  },
  {
@@ -79966,7 +79966,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:51:54.222Z"
+   "checkedAt": "2026-12-03T07:42:27.476Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -84011,7 +84011,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:48:27.568Z",
+   "fetchedAt": "2026-12-03T07:39:10.859Z",
    "sourceTitle": "Ali Baba aur 40 Bhoot (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -93822,6 +93822,54 @@
     "url": "https://play.onestream.today/stream/page/103817",
     "season": 3,
     "episode": 72
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103994",
+    "season": 3,
+    "episode": 73
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103998",
+    "season": 3,
+    "episode": 73
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103995",
+    "season": 3,
+    "episode": 74
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103999",
+    "season": 3,
+    "episode": 74
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103996",
+    "season": 3,
+    "episode": 75
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104000",
+    "season": 3,
+    "episode": 75
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103997",
+    "season": 3,
+    "episode": 76
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104001",
+    "season": 3,
+    "episode": 76
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/aHEr565AkKrwC7Q18u3OEjGavyj.jpg",
@@ -94768,15 +94816,67 @@
         "url": "https://play.onestream.today/stream/page/103817"
        }
       ]
+     },
+     {
+      "episode": 73,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103994"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103998"
+       }
+      ]
+     },
+     {
+      "episode": 74,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103995"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103999"
+       }
+      ]
+     },
+     {
+      "episode": 75,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103996"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104000"
+       }
+      ]
+     },
+     {
+      "episode": 76,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103997"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104001"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-11-26T08:25:14.045Z",
+  "updatedAt": "2026-12-03T07:28:43.658Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/heart-beat-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:35:29.741Z",
+   "fetchedAt": "2026-12-03T07:26:29.718Z",
    "sourceTitle": "Heart Beat (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -95648,7 +95748,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/matka-king-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T02:58:17.828Z",
+   "fetchedAt": "2026-12-03T07:40:24.928Z",
    "sourceTitle": "Matka King (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -105345,7 +105445,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:47:07.472Z",
+   "fetchedAt": "2026-12-03T07:37:53.022Z",
    "sourceTitle": "Hunkkaar The Roar (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -108573,7 +108673,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/90s-a-middle-class-biopic-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:35:20.255Z",
+   "fetchedAt": "2026-12-03T07:26:20.446Z",
    "sourceTitle": "90s A Middle Class Biopic (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -108731,7 +108831,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/air-all-india-rankers-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:37:45.954Z",
+   "fetchedAt": "2026-12-03T07:28:45.746Z",
    "sourceTitle": "AIR All India Rankers (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -108861,7 +108961,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mrs-deshpande-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:38:08.933Z",
+   "fetchedAt": "2026-12-03T07:29:08.506Z",
    "sourceTitle": "Mrs Deshpande (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -109021,7 +109121,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pharma-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:37:57.218Z",
+   "fetchedAt": "2026-12-03T07:28:56.823Z",
    "sourceTitle": "Pharma (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -109151,7 +109251,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/single-papa-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:39:45.004Z",
+   "fetchedAt": "2026-12-03T07:30:42.463Z",
    "sourceTitle": "Single Papa (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -109281,7 +109381,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/heartiley-battery-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:39:26.387Z",
+   "fetchedAt": "2026-12-03T07:30:24.052Z",
    "sourceTitle": "Heartiley Battery (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -111133,7 +111233,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/lbw-love-beyond-wicket-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:26:55.348Z",
+   "fetchedAt": "2026-12-03T07:17:59.871Z",
    "sourceTitle": "LBW Love Beyond Wicket (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -111938,7 +112038,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhoolpet-police-station-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:30:38.828Z",
+   "fetchedAt": "2026-12-03T07:21:35.184Z",
    "sourceTitle": "Dhoolpet Police Station (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -112143,7 +112243,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/matsya-kaand-2021-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:40:45.419Z",
+   "fetchedAt": "2026-12-03T07:31:42.390Z",
    "sourceTitle": "Matsya Kaand (2021)",
    "sourceYear": 2021,
    "directors": [
@@ -112337,7 +112437,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/iru-dhuruvam-2-2023-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:40:59.309Z",
+   "fetchedAt": "2026-12-03T07:31:55.914Z",
    "sourceTitle": "Iru Dhuruvam 2 (2023)",
    "sourceYear": 2023,
    "directors": [
@@ -112497,7 +112597,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/real-kashmir-football-club-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:41:56.634Z",
+   "fetchedAt": "2026-12-03T07:32:51.798Z",
    "sourceTitle": "Real Kashmir Football Club (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -112642,7 +112742,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kuttram-purindhavan-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:42:58.365Z",
+   "fetchedAt": "2026-12-03T07:33:52.587Z",
    "sourceTitle": "Kuttram Purindhavan (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -113528,7 +113628,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/iru-dhuruvam-2019-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:41:12.967Z",
+   "fetchedAt": "2026-12-03T07:32:09.009Z",
    "sourceTitle": "Iru Dhuruvam (2019)",
    "sourceYear": 2019,
    "directors": [
@@ -113962,7 +114062,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bhaukaal-2022-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:44:12.637Z",
+   "fetchedAt": "2026-12-03T07:35:03.985Z",
    "sourceTitle": "Bhaukaal (2022)",
    "sourceYear": 2022,
    "directors": [],
@@ -114150,7 +114250,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/love-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:46:14.682Z",
+   "fetchedAt": "2026-12-03T07:37:02.377Z",
    "sourceTitle": "Love (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -117717,7 +117817,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/maamla-legal-hai-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T02:58:47.781Z",
+   "fetchedAt": "2026-12-03T07:40:46.689Z",
    "sourceTitle": "Maamla Legal Hai (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -117884,7 +117984,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ma-ka-sum-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T02:59:03.212Z",
+   "fetchedAt": "2026-12-03T07:40:57.984Z",
    "sourceTitle": "Ma Ka Sum (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -118078,7 +118178,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/muthu-alias-kaattaan-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T02:59:18.697Z",
+   "fetchedAt": "2026-12-03T07:41:09.183Z",
    "sourceTitle": "Muthu Alias Kaattaan (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -121442,7 +121542,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/regai-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:45:44.749Z",
+   "fetchedAt": "2026-12-03T07:36:33.316Z",
    "sourceTitle": "Regai (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -122999,7 +123099,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/police-police-2025-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:29:05.945Z",
+   "fetchedAt": "2026-12-03T07:20:05.679Z",
    "sourceTitle": "Police Police (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -123400,7 +123500,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/karuvanam-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:34:35.952Z",
+   "fetchedAt": "2026-12-03T07:25:37.579Z",
    "sourceTitle": "Karuvanam (2024)",
    "sourceYear": 2024,
    "directors": [],
@@ -123526,7 +123626,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/parachute-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:38:59.295Z",
+   "fetchedAt": "2026-12-03T07:29:57.597Z",
    "sourceTitle": "Parachute (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -123821,7 +123921,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/nadu-center-2025-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:38:40.744Z",
+   "fetchedAt": "2026-12-03T07:29:39.460Z",
    "sourceTitle": "Nadu Center (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -123951,7 +124051,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/vikkatakavi-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:39:35.685Z",
+   "fetchedAt": "2026-12-03T07:30:33.240Z",
    "sourceTitle": "Vikkatakavi (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -124127,7 +124227,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/waack-girls-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:39:54.560Z",
+   "fetchedAt": "2026-12-03T07:30:52.816Z",
    "sourceTitle": "Waack Girls (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -124255,7 +124355,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/freedom-at-midnight-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:42:08.247Z",
+   "fetchedAt": "2026-12-03T07:33:03.027Z",
    "sourceTitle": "Freedom at Midnight (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -125256,7 +125356,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/rambo-in-love-2025-movie/",
-   "fetchedAt": "2026-12-02T02:43:09.878Z",
+   "fetchedAt": "2026-12-03T07:34:04.090Z",
    "sourceTitle": "Rambo in love (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125399,7 +125499,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/citadel-honey-bunny-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:44:51.799Z",
+   "fetchedAt": "2026-12-03T07:35:41.756Z",
    "sourceTitle": "Citadel Honey Bunny (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -125544,7 +125644,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ziddi-ishq-2025-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:46:33.067Z",
+   "fetchedAt": "2026-12-03T07:37:20.247Z",
    "sourceTitle": "Ziddi Ishq (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125702,7 +125802,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/the-family-man-2025-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:46:44.527Z",
+   "fetchedAt": "2026-12-03T07:37:31.213Z",
    "sourceTitle": "The Family Man (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125862,7 +125962,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/aindham-vedham-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:46:55.894Z",
+   "fetchedAt": "2026-12-03T07:37:42.000Z",
    "sourceTitle": "Aindham Vedham (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126053,7 +126153,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/goli-soda-rising-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:47:26.023Z",
+   "fetchedAt": "2026-12-03T07:38:10.675Z",
    "sourceTitle": "Goli Soda Rising (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126260,7 +126360,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/network-2025-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:47:39.570Z",
+   "fetchedAt": "2026-12-03T07:38:23.886Z",
    "sourceTitle": "Network (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -126462,7 +126562,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/snakes-and-ladders-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:47:53.306Z",
+   "fetchedAt": "2026-12-03T07:38:37.177Z",
    "sourceTitle": "Snakes and Ladders (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126607,7 +126707,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/1000-babies-2024-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:48:04.881Z",
+   "fetchedAt": "2026-12-03T07:38:48.602Z",
    "sourceTitle": "1000 Babies (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126768,7 +126868,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/maharani-2025-tamil-movie/",
-   "fetchedAt": "2026-12-02T02:48:16.095Z",
+   "fetchedAt": "2026-12-03T07:38:59.420Z",
    "sourceTitle": "Maharani (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -135472,7 +135572,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:26.301Z"
+   "checkedAt": "2026-12-03T07:42:59.390Z"
   }
  },
  {
@@ -137110,7 +137210,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:26.301Z"
+   "checkedAt": "2026-12-03T07:42:59.390Z"
   }
  },
  {
@@ -137288,7 +137388,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:41.379Z"
+   "checkedAt": "2026-12-03T07:43:13.923Z"
   }
  },
  {
@@ -140204,7 +140304,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:03.683Z"
+   "checkedAt": "2026-12-03T07:43:33.890Z"
   }
  },
  {
@@ -148476,7 +148576,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:17.297Z"
+   "checkedAt": "2026-12-03T07:43:47.851Z"
   }
  },
  {
@@ -150055,7 +150155,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:53:17.298Z"
+   "checkedAt": "2026-12-03T07:43:47.851Z"
   }
  },
  {
@@ -152184,7 +152284,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:22.700Z"
+   "checkedAt": "2026-12-03T07:43:52.530Z"
   }
  },
  {
@@ -170662,7 +170762,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:41.692Z"
+   "checkedAt": "2026-12-03T07:44:12.704Z"
   }
  },
  {
@@ -171920,7 +172020,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:50.580Z"
+   "checkedAt": "2026-12-03T07:44:19.925Z"
   }
  },
  {
@@ -177998,7 +178098,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:50.580Z"
+   "checkedAt": "2026-12-03T07:44:19.926Z"
   }
  },
  {
@@ -179365,7 +179465,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:54:00.875Z"
+   "checkedAt": "2026-12-03T07:44:30.229Z"
   }
  },
  {
@@ -180845,7 +180945,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:54:02.296Z"
+   "checkedAt": "2026-12-03T07:44:33.211Z"
   }
  },
  {
@@ -191857,7 +191957,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:52:14.644Z"
+   "checkedAt": "2026-12-03T07:42:48.251Z"
   }
  },
  {
@@ -192702,7 +192802,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:52:14.644Z"
+   "checkedAt": "2026-12-03T07:42:48.251Z"
   }
  },
  {
@@ -197118,7 +197218,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:41.379Z"
+   "checkedAt": "2026-12-03T07:43:13.923Z"
   }
  },
  {
@@ -197660,7 +197760,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:41.379Z"
+   "checkedAt": "2026-12-03T07:43:13.923Z"
   }
  },
  {
@@ -199161,7 +199261,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:52:51.193Z"
+   "checkedAt": "2026-12-03T07:43:22.199Z"
   }
  },
  {
@@ -199189,7 +199289,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:51.193Z"
+   "checkedAt": "2026-12-03T07:43:22.199Z"
   }
  },
  {
@@ -199292,7 +199392,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:52:51.193Z"
+   "checkedAt": "2026-12-03T07:43:22.199Z"
   }
  },
  {
@@ -206206,7 +206306,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:06.242Z"
+   "checkedAt": "2026-12-03T07:43:37.505Z"
   }
  },
  {
@@ -208365,7 +208465,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:17.298Z"
+   "checkedAt": "2026-12-03T07:43:47.851Z"
   }
  },
  {
@@ -208903,7 +209003,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:22.700Z"
+   "checkedAt": "2026-12-03T07:43:52.529Z"
   }
  },
  {
@@ -213782,7 +213882,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:53:35.803Z"
+   "checkedAt": "2026-12-03T07:44:06.576Z"
   }
  },
  {
@@ -220433,7 +220533,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:50.580Z"
+   "checkedAt": "2026-12-03T07:44:19.926Z"
   }
  },
  {
@@ -221081,7 +221181,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:54:00.875Z"
+   "checkedAt": "2026-12-03T07:44:30.229Z"
   }
  },
  {
@@ -222225,7 +222325,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:54:00.875Z"
+   "checkedAt": "2026-12-03T07:44:30.229Z"
   }
  },
  {
@@ -222748,7 +222848,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:54:02.296Z"
+   "checkedAt": "2026-12-03T07:44:33.211Z"
   }
  },
  {
@@ -231798,7 +231898,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:06.276Z"
+   "checkedAt": "2026-12-03T07:42:39.506Z"
   }
  },
  {
@@ -236332,7 +236432,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:52:26.301Z"
+   "checkedAt": "2026-12-03T07:42:59.390Z"
   }
  },
  {
@@ -236432,7 +236532,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:52:26.301Z"
+   "checkedAt": "2026-12-03T07:42:59.390Z"
   }
  },
  {
@@ -240557,7 +240657,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:53:03.683Z"
+   "checkedAt": "2026-12-03T07:43:33.890Z"
   }
  },
  {
@@ -241344,7 +241444,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:51:44.948Z"
+   "checkedAt": "2026-12-03T07:42:17.683Z"
   }
  },
  {
@@ -243323,7 +243423,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:06.242Z"
+   "checkedAt": "2026-12-03T07:43:37.505Z"
   }
  },
  {
@@ -246953,7 +247053,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:53:17.298Z"
+   "checkedAt": "2026-12-03T07:43:47.851Z"
   }
  },
  {
@@ -250333,7 +250433,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:22.700Z"
+   "checkedAt": "2026-12-03T07:43:52.530Z"
   }
  },
  {
@@ -252611,7 +252711,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:35.803Z"
+   "checkedAt": "2026-12-03T07:44:06.576Z"
   }
  },
  {
@@ -254850,7 +254950,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:41.692Z"
+   "checkedAt": "2026-12-03T07:44:12.704Z"
   }
  },
  {
@@ -254886,7 +254986,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:41.692Z"
+   "checkedAt": "2026-12-03T07:44:12.704Z"
   }
  },
  {
@@ -272306,7 +272406,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:06.276Z"
+   "checkedAt": "2026-12-03T07:42:39.506Z"
   }
  },
  {
@@ -275035,7 +275135,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:14.644Z"
+   "checkedAt": "2026-12-03T07:42:48.251Z"
   }
  },
  {
@@ -276654,7 +276754,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:52:06.276Z"
+   "checkedAt": "2026-12-03T07:42:39.506Z"
   }
  },
  {
@@ -278205,7 +278305,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:52:51.193Z"
+   "checkedAt": "2026-12-03T07:43:22.199Z"
   }
  },
  {
@@ -283073,7 +283173,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:53:03.683Z"
+   "checkedAt": "2026-12-03T07:43:33.890Z"
   }
  },
  {
@@ -283928,7 +284028,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:03.683Z"
+   "checkedAt": "2026-12-03T07:43:33.890Z"
   }
  },
  {
@@ -285611,7 +285711,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:53:06.242Z"
+   "checkedAt": "2026-12-03T07:43:37.505Z"
   }
  },
  {
@@ -285719,7 +285819,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:06.242Z"
+   "checkedAt": "2026-12-03T07:43:37.505Z"
   }
  },
  {
@@ -290019,7 +290119,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:22.700Z"
+   "checkedAt": "2026-12-03T07:43:52.530Z"
   }
  },
  {
@@ -292482,7 +292582,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:35.804Z"
+   "checkedAt": "2026-12-03T07:44:06.576Z"
   }
  },
  {
@@ -292882,7 +292982,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:35.804Z"
+   "checkedAt": "2026-12-03T07:44:06.576Z"
   }
  },
  {
@@ -294139,7 +294239,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:41.692Z"
+   "checkedAt": "2026-12-03T07:44:12.704Z"
   }
  },
  {
@@ -299741,7 +299841,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:53:50.580Z"
+   "checkedAt": "2026-12-03T07:44:19.926Z"
   }
  },
  {
@@ -301076,7 +301176,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:54:00.875Z"
+   "checkedAt": "2026-12-03T07:44:30.229Z"
   }
  },
  {
@@ -311289,7 +311389,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:51:44.948Z"
+   "checkedAt": "2026-12-03T07:42:17.683Z"
   }
  },
  {
@@ -311569,6 +311669,54 @@
     "url": "https://play.onestream.today/stream/page/103825",
     "season": 1,
     "episode": 12
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104005",
+    "season": 1,
+    "episode": 13
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104009",
+    "season": 1,
+    "episode": 13
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104006",
+    "season": 1,
+    "episode": 14
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104010",
+    "season": 1,
+    "episode": 14
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104007",
+    "season": 1,
+    "episode": 15
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104011",
+    "season": 1,
+    "episode": 15
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104008",
+    "season": 1,
+    "episode": 16
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104012",
+    "season": 1,
+    "episode": 16
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/tEFSs0djTqmJdAQDLUClC9InWxd.jpg",
@@ -311735,16 +311883,68 @@
         "url": "https://play.onestream.today/stream/page/103825"
        }
       ]
+     },
+     {
+      "episode": 13,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104005"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104009"
+       }
+      ]
+     },
+     {
+      "episode": 14,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104006"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104010"
+       }
+      ]
+     },
+     {
+      "episode": 15,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104007"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104011"
+       }
+      ]
+     },
+     {
+      "episode": 16,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104008"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104012"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-11-27T09:50:21.309Z",
+  "updatedAt": "2026-12-03T07:23:59.163Z",
   "tmdbType": "tv",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pushpaka-vimanam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:32:27.681Z",
+   "fetchedAt": "2026-12-03T07:23:27.281Z",
    "sourceTitle": "Pushpaka Vimanam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -312159,7 +312359,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kauriburir-the-cursed-temple-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:35:01.565Z",
+   "fetchedAt": "2026-12-03T07:26:02.786Z",
    "sourceTitle": "Kauriburir The Cursed Temple (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -312985,7 +313185,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/love-always-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:38:18.270Z",
+   "fetchedAt": "2026-12-03T07:29:17.647Z",
    "sourceTitle": "Love Always (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -313181,7 +313381,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/akka-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:39:08.518Z",
+   "fetchedAt": "2026-12-03T07:30:06.444Z",
    "sourceTitle": "Akka (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -313778,7 +313978,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/madam-inspector-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:40:06.268Z",
+   "fetchedAt": "2026-12-03T07:31:04.233Z",
    "sourceTitle": "Madam Inspector (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -313986,7 +314186,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/varam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:40:26.832Z",
+   "fetchedAt": "2026-12-03T07:31:24.236Z",
    "sourceTitle": "Varam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -314455,6 +314655,12 @@
     "url": "https://play.onestream.today/stream/page/103984",
     "season": 1,
     "episode": 32
+   },
+   {
+    "quality": "HD",
+    "url": "https://play.onestream.today/stream/page/104004",
+    "season": 1,
+    "episode": 33
    }
   ],
   "poster": "https://moviesda.ski/uploads/posters/celebrity-master-chef-2026.jpg",
@@ -314744,11 +314950,20 @@
         "url": "https://play.onestream.today/stream/page/103984"
        }
       ]
+     },
+     {
+      "episode": 33,
+      "embeds": [
+       {
+        "quality": "HD",
+        "url": "https://play.onestream.today/stream/page/104004"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-02T02:41:54.518Z",
+  "updatedAt": "2026-12-03T07:32:49.756Z",
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
@@ -314757,7 +314972,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/celebrity-master-chef-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:41:24.563Z",
+   "fetchedAt": "2026-12-03T07:32:20.379Z",
    "sourceTitle": "Celebrity Master Chef (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -315056,7 +315271,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/the-legend-of-hanuman-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:42:17.474Z",
+   "fetchedAt": "2026-12-03T07:33:11.975Z",
    "sourceTitle": "The Legend of Hanuman (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -315264,7 +315479,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/sattamum-needhiyum-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:42:39.982Z",
+   "fetchedAt": "2026-12-03T07:33:33.964Z",
    "sourceTitle": "Sattamum Needhiyum (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -315797,7 +316012,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kappi-squad-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:44:35.956Z",
+   "fetchedAt": "2026-12-03T07:35:26.540Z",
    "sourceTitle": "Kappi Squad (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -316156,7 +316371,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/the-ordinary-jackpot-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:45:01.163Z",
+   "fetchedAt": "2026-12-03T07:35:50.843Z",
    "sourceTitle": "The Ordinary Jackpot (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -316432,7 +316647,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/least-eligible-bachelor-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:45:26.373Z",
+   "fetchedAt": "2026-12-03T07:36:15.520Z",
    "sourceTitle": "Least Eligible Bachelor (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -316654,7 +316869,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/eyes-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:45:54.209Z",
+   "fetchedAt": "2026-12-03T07:36:42.446Z",
    "sourceTitle": "Eyes (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -316734,7 +316949,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:51:36.154Z"
+   "checkedAt": "2026-12-03T07:42:09.443Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -323969,7 +324184,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/student-of-the-year-after-dark-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:32:55.666Z",
+   "fetchedAt": "2026-12-03T07:24:01.164Z",
    "sourceTitle": "Student of the Year After Dark (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -328631,6 +328846,12 @@
     "url": "https://play.onestream.today/stream/page/103983",
     "season": 10,
     "episode": 87
+   },
+   {
+    "quality": "HD",
+    "url": "https://play.onestream.today/stream/page/103993",
+    "season": 10,
+    "episode": 88
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/Ccukq06qTL3yTnkwaKLGNs8T4x.jpg",
@@ -329406,15 +329627,24 @@
         "url": "https://play.onestream.today/stream/page/103983"
        }
       ]
+     },
+     {
+      "episode": 88,
+      "embeds": [
+       {
+        "quality": "HD",
+        "url": "https://play.onestream.today/stream/page/103993"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-02T02:34:33.836Z",
+  "updatedAt": "2026-12-03T07:25:35.578Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bigg-boss-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:33:14.038Z",
+   "fetchedAt": "2026-12-03T07:24:18.811Z",
    "sourceTitle": "Bigg Boss (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -342259,6 +342489,54 @@
     "url": "https://play.onestream.today/stream/page/103776",
     "season": 1,
     "episode": 8
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103985",
+    "season": 1,
+    "episode": 9
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103989",
+    "season": 1,
+    "episode": 9
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103986",
+    "season": 1,
+    "episode": 10
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103990",
+    "season": 1,
+    "episode": 10
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103987",
+    "season": 1,
+    "episode": 11
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103991",
+    "season": 1,
+    "episode": 11
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103988",
+    "season": 1,
+    "episode": 12
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103992",
+    "season": 1,
+    "episode": 12
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/demMPIRzA47Px0NaNW0b1F9yxMq.jpg",
@@ -342373,11 +342651,63 @@
         "url": "https://play.onestream.today/stream/page/103776"
        }
       ]
+     },
+     {
+      "episode": 9,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103985"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103989"
+       }
+      ]
+     },
+     {
+      "episode": 10,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103986"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103990"
+       }
+      ]
+     },
+     {
+      "episode": 11,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103987"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103991"
+       }
+      ]
+     },
+     {
+      "episode": 12,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103988"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103992"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-11-25T21:47:37.747Z",
+  "updatedAt": "2026-12-03T07:23:25.253Z",
   "tmdbType": "tv",
   "tmdbTitle": "Mr & Mrs Office",
   "originalYear": 2026,
@@ -342394,7 +342724,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mr-mrs-office-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:32:05.076Z",
+   "fetchedAt": "2026-12-03T07:23:00.187Z",
    "sourceTitle": "Mr Mrs Office (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -342605,7 +342935,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:52:41.379Z"
+   "checkedAt": "2026-12-03T07:43:13.923Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -343379,7 +343709,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/manglik-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:31:46.504Z",
+   "fetchedAt": "2026-12-03T07:22:42.377Z",
    "sourceTitle": "Manglik (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -343415,7 +343745,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:44.948Z"
+   "checkedAt": "2026-12-03T07:42:17.683Z"
   }
  },
  {
@@ -345025,7 +345355,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:52:14.644Z"
+   "checkedAt": "2026-12-03T07:42:48.251Z"
   }
  },
  {
@@ -345649,7 +345979,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/octopus-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:28:45.298Z",
+   "fetchedAt": "2026-12-03T07:19:45.928Z",
    "sourceTitle": "Octopus (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -345795,6 +346125,18 @@
     "url": "https://play.onestream.today/stream/page/103980",
     "season": 1,
     "episode": 6
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104002",
+    "season": 1,
+    "episode": 7
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104003",
+    "season": 1,
+    "episode": 7
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/a7c1LwcYrRMPe5MF6JY1jP6PC5J.jpg",
@@ -345879,15 +346221,28 @@
         "url": "https://play.onestream.today/stream/page/103980"
        }
       ]
+     },
+     {
+      "episode": 7,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104002"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104003"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-02T02:31:44.362Z",
+  "updatedAt": "2026-12-03T07:22:40.322Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:31:28.137Z",
+   "fetchedAt": "2026-12-03T07:22:22.487Z",
    "sourceTitle": "Notebook 90s Kadhal Flashback (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -353151,7 +353506,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:21.570Z"
+   "checkedAt": "2026-12-03T07:41:55.863Z"
   }
  },
  {
@@ -354628,7 +354983,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:51:21.573Z"
+   "checkedAt": "2026-12-03T07:41:55.863Z"
   }
  },
  {
@@ -355625,7 +355980,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:51:36.154Z"
+   "checkedAt": "2026-12-03T07:42:09.443Z"
   }
  },
  {
@@ -356752,7 +357107,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:12.720Z"
+   "checkedAt": "2026-12-03T07:41:48.324Z"
   }
  },
  {
@@ -363198,7 +363553,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:12.720Z"
+   "checkedAt": "2026-12-03T07:41:48.324Z"
   }
  },
  {
@@ -364081,7 +364436,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:51:36.155Z"
+   "checkedAt": "2026-12-03T07:42:09.443Z"
   }
  },
  {
@@ -364360,7 +364715,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-02T02:51:36.155Z"
+   "checkedAt": "2026-12-03T07:42:09.443Z"
   }
  },
  {
@@ -365851,7 +366206,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:51:21.573Z"
+   "checkedAt": "2026-12-03T07:41:55.864Z"
   }
  },
  {
@@ -368557,7 +368912,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:50:57.916Z"
+   "checkedAt": "2026-12-03T07:41:35.349Z"
   }
  },
  {
@@ -368653,7 +369008,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:50:57.916Z"
+   "checkedAt": "2026-12-03T07:41:35.349Z"
   }
  },
  {
@@ -371082,7 +371437,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-02T02:51:21.573Z"
+   "checkedAt": "2026-12-03T07:41:55.864Z"
   }
  },
  {
@@ -375694,7 +376049,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:50:57.916Z"
+   "checkedAt": "2026-12-03T07:41:35.349Z"
   }
  },
  {
@@ -377652,7 +378007,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-credits",
-   "checkedAt": "2026-12-02T02:50:57.916Z"
+   "checkedAt": "2026-12-03T07:41:35.349Z"
   }
  },
  {
@@ -381826,7 +382181,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-02T02:51:12.720Z"
+   "checkedAt": "2026-12-03T07:41:48.324Z"
   }
  },
  {
@@ -381914,7 +382269,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-02T02:51:12.720Z"
+   "checkedAt": "2026-12-03T07:41:48.324Z"
   }
  },
  {
@@ -389150,7 +389505,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/raathiri-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:26:43.434Z",
+   "fetchedAt": "2026-12-03T07:17:49.006Z",
    "sourceTitle": "Raathiri (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -389589,7 +389944,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhai-chaal-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:26:27.245Z",
+   "fetchedAt": "2026-12-03T07:17:33.701Z",
    "sourceTitle": "Dhai Chaal (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -389915,7 +390270,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/melbourne-mates-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:26:07.952Z",
+   "fetchedAt": "2026-12-03T07:17:15.539Z",
    "sourceTitle": "Melbourne Mates (2026) Tamil Web Series Download Moviesda",
    "sourceYear": 2026,
    "directors": [],
@@ -390116,7 +390471,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bloodlines-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-02T02:25:48.600Z",
+   "fetchedAt": "2026-12-03T07:16:57.134Z",
    "sourceTitle": "Bloodlines (2026) Tamil Web Series Download Moviesda",
    "sourceYear": 2026,
    "directors": [],
@@ -390268,7 +390623,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-02T16:56:05.404Z"
+   "checkedAt": "2026-12-03T07:44:33.211Z"
   }
  },
  {
