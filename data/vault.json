@@ -94876,7 +94876,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/heart-beat-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:07:37.097Z",
+   "fetchedAt": "2026-12-05T07:54:04.147Z",
    "sourceTitle": "Heart Beat (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96160,7 +96160,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pochamma-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:10:24.473Z",
+   "fetchedAt": "2026-12-05T08:05:08.670Z",
    "sourceTitle": "Pochamma (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96354,7 +96354,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pritam-and-pedro-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:09:59.423Z",
+   "fetchedAt": "2026-12-05T08:04:53.635Z",
    "sourceTitle": "Pritam and Pedro (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96686,7 +96686,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/raakh-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:12:35.222Z",
+   "fetchedAt": "2026-12-05T08:05:23.632Z",
    "sourceTitle": "Raakh (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96878,7 +96878,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/second-love-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:17:20.155Z",
+   "fetchedAt": "2026-12-05T08:06:56.667Z",
    "sourceTitle": "Second Love (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -98318,7 +98318,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/super-subbu-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:17:45.141Z",
+   "fetchedAt": "2026-12-05T08:07:11.585Z",
    "sourceTitle": "Super Subbu (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -98561,7 +98561,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/save-the-tigers-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:18:12.451Z",
+   "fetchedAt": "2026-12-05T08:07:28.480Z",
    "sourceTitle": "Save The Tigers (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -99385,6 +99385,54 @@
     "url": "https://play.onestream.today/stream/page/103506",
     "season": 1,
     "episode": 48
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103915",
+    "season": 1,
+    "episode": 53
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103919",
+    "season": 1,
+    "episode": 53
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103916",
+    "season": 1,
+    "episode": 54
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103920",
+    "season": 1,
+    "episode": 54
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103917",
+    "season": 1,
+    "episode": 55
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103921",
+    "season": 1,
+    "episode": 55
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/103918",
+    "season": 1,
+    "episode": 56
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/103922",
+    "season": 1,
+    "episode": 56
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/7JAvG06DB9UMw6TXDUwuLomTgDu.jpg",
@@ -100006,15 +100054,67 @@
         "url": "https://play.onestream.today/stream/page/103506"
        }
       ]
+     },
+     {
+      "episode": 53,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103915"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103919"
+       }
+      ]
+     },
+     {
+      "episode": 54,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103916"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103920"
+       }
+      ]
+     },
+     {
+      "episode": 55,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103917"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103921"
+       }
+      ]
+     },
+     {
+      "episode": 56,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/103918"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/103922"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-11-26T21:40:40.698Z",
+  "updatedAt": "2026-12-05T08:04:51.813Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/part-timers-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:07:53.978Z",
+   "fetchedAt": "2026-12-05T08:03:33.354Z",
    "sourceTitle": "Part Timers (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -105445,7 +105545,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:37:53.022Z",
+   "fetchedAt": "2026-12-05T08:03:16.791Z",
    "sourceTitle": "Hunkkaar The Roar (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -108673,7 +108773,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/90s-a-middle-class-biopic-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:03:06.194Z",
+   "fetchedAt": "2026-12-05T07:51:28.248Z",
    "sourceTitle": "90s A Middle Class Biopic (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -108831,7 +108931,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/air-all-india-rankers-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:05:17.029Z",
+   "fetchedAt": "2026-12-05T07:52:45.213Z",
    "sourceTitle": "AIR All India Rankers (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -108961,7 +109061,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mrs-deshpande-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:06:16.376Z",
+   "fetchedAt": "2026-12-05T07:53:18.592Z",
    "sourceTitle": "Mrs Deshpande (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -109121,7 +109221,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pharma-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:05:59.781Z",
+   "fetchedAt": "2026-12-05T07:53:09.296Z",
    "sourceTitle": "Pharma (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -109251,7 +109351,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/single-papa-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:10:59.021Z",
+   "fetchedAt": "2026-12-05T07:55:59.267Z",
    "sourceTitle": "Single Papa (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -109381,7 +109481,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/heartiley-battery-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:07:10.189Z",
+   "fetchedAt": "2026-12-05T07:53:49.051Z",
    "sourceTitle": "Heartiley Battery (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -111233,7 +111333,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/lbw-love-beyond-wicket-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:50:17.330Z",
+   "fetchedAt": "2026-12-05T07:44:21.882Z",
    "sourceTitle": "LBW Love Beyond Wicket (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -112038,7 +112138,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhoolpet-police-station-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:56:06.612Z",
+   "fetchedAt": "2026-12-05T07:47:38.466Z",
    "sourceTitle": "Dhoolpet Police Station (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -112243,7 +112343,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/matsya-kaand-2021-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:12:27.367Z",
+   "fetchedAt": "2026-12-05T07:56:49.911Z",
    "sourceTitle": "Matsya Kaand (2021)",
    "sourceYear": 2021,
    "directors": [
@@ -112437,7 +112537,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/iru-dhuruvam-2-2023-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:12:47.387Z",
+   "fetchedAt": "2026-12-05T07:57:01.526Z",
    "sourceTitle": "Iru Dhuruvam 2 (2023)",
    "sourceYear": 2023,
    "directors": [
@@ -112597,7 +112697,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/real-kashmir-football-club-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:13:24.301Z",
+   "fetchedAt": "2026-12-05T07:57:21.990Z",
    "sourceTitle": "Real Kashmir Football Club (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -112742,7 +112842,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kuttram-purindhavan-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-04T08:19:46.392Z",
+   "fetchedAt": "2026-12-05T07:58:10.840Z",
    "sourceTitle": "Kuttram Purindhavan (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -113628,7 +113728,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/iru-dhuruvam-2019-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:13:07.399Z",
+   "fetchedAt": "2026-12-05T07:57:12.479Z",
    "sourceTitle": "Iru Dhuruvam (2019)",
    "sourceYear": 2019,
    "directors": [
@@ -114062,7 +114162,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bhaukaal-2022-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:35:03.985Z",
+   "fetchedAt": "2026-12-05T07:59:11.791Z",
    "sourceTitle": "Bhaukaal (2022)",
    "sourceYear": 2022,
    "directors": [],
@@ -114250,7 +114350,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/love-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:37:02.377Z",
+   "fetchedAt": "2026-12-05T08:03:01.872Z",
    "sourceTitle": "Love (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -115794,7 +115894,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/resort-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:13:05.424Z",
+   "fetchedAt": "2026-12-05T08:05:41.802Z",
    "sourceTitle": "Resort (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -117388,7 +117488,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/sshhh-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:18:40.454Z",
+   "fetchedAt": "2026-12-05T08:07:45.013Z",
    "sourceTitle": "Sshhh (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -118926,7 +119026,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/sangamarmar-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:19:16.409Z",
+   "fetchedAt": "2026-12-05T08:08:05.401Z",
    "sourceTitle": "Sangamarmar (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -120025,7 +120125,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/secret-stories-roslin-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:19:03.939Z",
+   "fetchedAt": "2026-12-05T08:07:57.847Z",
    "sourceTitle": "Secret Stories Roslin (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -121044,7 +121144,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/space-gen-chandrayaan-2026-tamil-web-series/",
-   "fetchedAt": "2026-11-28T03:20:22.521Z",
+   "fetchedAt": "2026-12-05T08:08:43.003Z",
    "sourceTitle": "Space Gen Chandrayaan (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -121542,7 +121642,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/regai-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:36:33.316Z",
+   "fetchedAt": "2026-12-05T08:00:38.755Z",
    "sourceTitle": "Regai (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -123099,7 +123199,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/police-police-2025-tamil-movie/",
-   "fetchedAt": "2026-12-04T20:53:52.203Z",
+   "fetchedAt": "2026-12-05T07:46:23.236Z",
    "sourceTitle": "Police Police (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -123500,7 +123600,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/karuvanam-2024-tamil-movie/",
-   "fetchedAt": "2026-12-04T21:00:19.669Z",
+   "fetchedAt": "2026-12-05T07:50:01.556Z",
    "sourceTitle": "Karuvanam (2024)",
    "sourceYear": 2024,
    "directors": [],
@@ -123626,7 +123726,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/parachute-2024-tamil-movie/",
-   "fetchedAt": "2026-12-04T21:06:56.946Z",
+   "fetchedAt": "2026-12-05T07:53:41.661Z",
    "sourceTitle": "Parachute (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -123921,7 +124021,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/nadu-center-2025-tamil-movie/",
-   "fetchedAt": "2026-12-04T21:06:30.269Z",
+   "fetchedAt": "2026-12-05T07:53:26.279Z",
    "sourceTitle": "Nadu Center (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -124051,7 +124151,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/vikkatakavi-2024-tamil-movie/",
-   "fetchedAt": "2026-12-04T21:07:23.643Z",
+   "fetchedAt": "2026-12-05T07:53:56.639Z",
    "sourceTitle": "Vikkatakavi (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -124227,7 +124327,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/waack-girls-2024-tamil-movie/",
-   "fetchedAt": "2026-12-04T21:11:12.690Z",
+   "fetchedAt": "2026-12-05T07:56:07.184Z",
    "sourceTitle": "Waack Girls (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -124355,7 +124455,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/freedom-at-midnight-2024-tamil-movie/",
-   "fetchedAt": "2026-12-04T21:13:40.819Z",
+   "fetchedAt": "2026-12-05T07:57:31.347Z",
    "sourceTitle": "Freedom at Midnight (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -125356,7 +125456,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/rambo-in-love-2025-movie/",
-   "fetchedAt": "2026-12-05T02:25:03.169Z",
+   "fetchedAt": "2026-12-05T07:58:20.155Z",
    "sourceTitle": "Rambo in love (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125499,7 +125599,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/citadel-honey-bunny-2024-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:35:41.756Z",
+   "fetchedAt": "2026-12-05T07:59:57.515Z",
    "sourceTitle": "Citadel Honey Bunny (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -125644,7 +125744,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ziddi-ishq-2025-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:37:20.247Z",
+   "fetchedAt": "2026-12-05T08:00:59.341Z",
    "sourceTitle": "Ziddi Ishq (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125802,7 +125902,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/the-family-man-2025-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:37:31.213Z",
+   "fetchedAt": "2026-12-05T08:01:29.392Z",
    "sourceTitle": "The Family Man (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125962,7 +126062,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/aindham-vedham-2024-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:37:42.000Z",
+   "fetchedAt": "2026-12-05T08:01:38.569Z",
    "sourceTitle": "Aindham Vedham (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126153,7 +126253,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/goli-soda-rising-2024-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:38:10.675Z",
+   "fetchedAt": "2026-12-05T08:02:20.279Z",
    "sourceTitle": "Goli Soda Rising (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126360,7 +126460,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/network-2025-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:38:23.886Z",
+   "fetchedAt": "2026-12-05T08:02:31.345Z",
    "sourceTitle": "Network (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -126562,7 +126662,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/snakes-and-ladders-2024-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:38:37.177Z",
+   "fetchedAt": "2026-12-05T08:02:42.444Z",
    "sourceTitle": "Snakes and Ladders (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -126707,7 +126807,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/1000-babies-2024-tamil-movie/",
-   "fetchedAt": "2026-12-03T07:38:48.602Z",
+   "fetchedAt": "2026-12-05T08:02:52.209Z",
    "sourceTitle": "1000 Babies (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -311944,7 +312044,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pushpaka-vimanam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:01:42.313Z",
+   "fetchedAt": "2026-12-05T07:50:45.257Z",
    "sourceTitle": "Pushpaka Vimanam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -312359,7 +312459,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kauriburir-the-cursed-temple-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:05:33.216Z",
+   "fetchedAt": "2026-12-05T07:52:54.345Z",
    "sourceTitle": "Kauriburir The Cursed Temple (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -313185,7 +313285,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/love-always-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:11:29.555Z",
+   "fetchedAt": "2026-12-05T07:56:17.028Z",
    "sourceTitle": "Love Always (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -313381,7 +313481,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/akka-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:12:01.862Z",
+   "fetchedAt": "2026-12-05T07:56:35.552Z",
    "sourceTitle": "Akka (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -313978,7 +314078,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/madam-inspector-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:13:53.917Z",
+   "fetchedAt": "2026-12-05T07:57:38.959Z",
    "sourceTitle": "Madam Inspector (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -314186,7 +314286,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/varam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-05T02:33:53.370Z",
+   "fetchedAt": "2026-12-05T07:57:55.652Z",
    "sourceTitle": "Varam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -314987,7 +315087,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/celebrity-master-chef-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T08:18:06.952Z",
+   "fetchedAt": "2026-12-05T07:59:30.886Z",
    "sourceTitle": "Celebrity Master Chef (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -315286,7 +315386,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/the-legend-of-hanuman-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T08:18:51.268Z",
+   "fetchedAt": "2026-12-05T08:00:05.275Z",
    "sourceTitle": "The Legend of Hanuman (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -315494,7 +315594,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/sattamum-needhiyum-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T08:19:21.766Z",
+   "fetchedAt": "2026-12-05T08:00:23.755Z",
    "sourceTitle": "Sattamum Needhiyum (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -316027,7 +316127,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kappi-squad-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:35:26.540Z",
+   "fetchedAt": "2026-12-05T08:00:46.596Z",
    "sourceTitle": "Kappi Squad (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -316386,7 +316486,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/the-ordinary-jackpot-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:35:50.843Z",
+   "fetchedAt": "2026-12-05T08:01:08.771Z",
    "sourceTitle": "The Ordinary Jackpot (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -316662,7 +316762,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/least-eligible-bachelor-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:36:15.520Z",
+   "fetchedAt": "2026-12-05T08:01:48.019Z",
    "sourceTitle": "Least Eligible Bachelor (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -316884,7 +316984,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/eyes-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-03T07:36:42.446Z",
+   "fetchedAt": "2026-12-05T08:02:03.189Z",
    "sourceTitle": "Eyes (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -324243,7 +324343,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/student-of-the-year-after-dark-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:02:32.305Z",
+   "fetchedAt": "2026-12-05T07:51:13.237Z",
    "sourceTitle": "Student of the Year After Dark (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -327756,9 +327856,14 @@
   "tmdbTitle": "High On Kadhal",
   "originalYear": 2024,
   "metadataVerification": {
-   "status": "review",
-   "reason": "source-credits-conflict",
-   "checkedAt": "2026-11-28T03:47:29.371Z"
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-05T08:08:50.969Z",
+   "tmdbId": 271777,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/271777"
+   ]
   },
   "sourceMetadata": {
    "available": true,
@@ -328928,6 +329033,12 @@
     "url": "https://play.onestream.today/stream/page/104013",
     "season": 10,
     "episode": 89
+   },
+   {
+    "quality": "HD",
+    "url": "https://play.onestream.today/stream/page/104137",
+    "season": 10,
+    "episode": 90
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/Ccukq06qTL3yTnkwaKLGNs8T4x.jpg",
@@ -329721,15 +329832,24 @@
         "url": "https://play.onestream.today/stream/page/104013"
        }
       ]
+     },
+     {
+      "episode": 90,
+      "embeds": [
+       {
+        "quality": "HD",
+        "url": "https://play.onestream.today/stream/page/104137"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-04T08:08:58.893Z",
+  "updatedAt": "2026-12-05T07:52:43.377Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bigg-boss-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:03:19.941Z",
+   "fetchedAt": "2026-12-05T07:51:35.851Z",
    "sourceTitle": "Bigg Boss (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -342809,7 +342929,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mr-mrs-office-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T21:01:00.410Z",
+   "fetchedAt": "2026-12-05T07:50:22.547Z",
    "sourceTitle": "Mr Mrs Office (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -343794,7 +343914,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/manglik-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:59:51.645Z",
+   "fetchedAt": "2026-12-05T07:49:46.674Z",
    "sourceTitle": "Manglik (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -346064,7 +346184,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/octopus-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:58:49.940Z",
+   "fetchedAt": "2026-12-05T07:49:11.619Z",
    "sourceTitle": "Octopus (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -346377,7 +346497,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:59:19.082Z",
+   "fetchedAt": "2026-12-05T07:49:28.276Z",
    "sourceTitle": "Notebook 90s Kadhal Flashback (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -389680,7 +389800,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/raathiri-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:58:31.216Z",
+   "fetchedAt": "2026-12-05T07:49:00.938Z",
    "sourceTitle": "Raathiri (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -390130,7 +390250,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhai-chaal-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:58:08.757Z",
+   "fetchedAt": "2026-12-05T07:48:48.127Z",
    "sourceTitle": "Dhai Chaal (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -390456,7 +390576,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/melbourne-mates-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:57:42.694Z",
+   "fetchedAt": "2026-12-05T07:48:33.135Z",
    "sourceTitle": "Melbourne Mates (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -390657,7 +390777,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bloodlines-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:57:16.212Z",
+   "fetchedAt": "2026-12-05T07:48:18.076Z",
    "sourceTitle": "Bloodlines (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -391367,6 +391487,9 @@
   "title": "Chaalchitra The Sacred Frame",
   "year": 2026,
   "kind": "series",
+  "category": "tamil-dubbed-series",
+  "originalLanguage": "bn",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/",
   "embeds": [
    {
@@ -391557,10 +391680,11 @@
     ]
    }
   ],
+  "updatedAt": "2026-12-04T21:14:34.741Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:53:22.796Z",
+   "fetchedAt": "2026-12-05T07:46:06.503Z",
    "sourceTitle": "Chaalchitra The Sacred Frame (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -391581,12 +391705,8 @@
    "position": 5
   },
   "tmdbType": "tv",
-  "originalLanguage": "bn",
-  "category": "tamil-dubbed-series",
-  "categorySource": "tmdb",
   "tmdbTitle": "Chaalchitra: The Sacred Frame",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-04T21:14:34.741Z"
+  "originalYear": 2026
  },
  {
   "id": "summer-holidays-2026",
@@ -391771,6 +391891,7 @@
   "year": 2026,
   "kind": "series",
   "category": "tamil-dubbed-series",
+  "originalLanguage": "hi",
   "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/o-saathi-re-2026-tamil-web-series/",
   "embeds": [
@@ -391937,10 +392058,11 @@
     ]
    }
   ],
+  "updatedAt": "2026-12-04T21:14:32.539Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/o-saathi-re-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-04T20:52:55.551Z",
+   "fetchedAt": "2026-12-05T07:45:51.569Z",
    "sourceTitle": "O Saathi Re (2026) Tamil Web Series Download Moviesda",
    "sourceYear": 2026,
    "directors": [],
@@ -391951,10 +392073,8 @@
    "position": 2
   },
   "tmdbType": "tv",
-  "originalLanguage": "hi",
   "tmdbTitle": "O Saathi Re",
   "originalYear": 2026,
-  "updatedAt": "2026-12-04T21:14:32.539Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
