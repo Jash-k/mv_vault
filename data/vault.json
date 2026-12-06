@@ -357552,7 +357552,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-05T12:37:30.229Z"
+   "checkedAt": "2026-12-06T12:38:01.914Z"
   }
  },
  {
@@ -363998,7 +363998,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-05T12:37:44.036Z"
+   "checkedAt": "2026-12-06T12:38:17.503Z"
   }
  },
  {
@@ -369357,7 +369357,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-05T12:37:30.229Z"
+   "checkedAt": "2026-12-06T12:38:01.914Z"
   }
  },
  {
@@ -369453,7 +369453,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-05T12:37:30.229Z"
+   "checkedAt": "2026-12-06T12:38:01.914Z"
   }
  },
  {
@@ -376494,7 +376494,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-05T12:37:30.229Z"
+   "checkedAt": "2026-12-06T12:38:17.503Z"
   }
  },
  {
@@ -378452,7 +378452,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-credits",
-   "checkedAt": "2026-12-05T12:37:44.036Z"
+   "checkedAt": "2026-12-06T12:38:17.503Z"
   }
  },
  {
@@ -382626,7 +382626,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-05T12:37:44.036Z"
+   "checkedAt": "2026-12-06T12:38:17.503Z"
   }
  },
  {
@@ -382714,7 +382714,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-05T12:37:44.036Z"
+   "checkedAt": "2026-12-06T12:38:30.038Z"
   }
  },
  {
@@ -392335,10 +392335,10 @@
     "url": "https://play.onestream.today/stream/page/104150"
    }
   ],
-  "poster": "",
+  "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
   "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "tmdbId": 1503283,
+  "imdbId": "tt43748976",
   "addedAt": "2026-12-06T09:25:14.764Z",
   "sourceMetadata": {
    "available": true,
@@ -392350,10 +392350,25 @@
    "cast": []
   },
   "category": "tamil-movie",
-  "categorySource": "site",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Makkal Kaavalan",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-06T12:38:01.913Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-06T12:38:01.913Z",
+   "tmdbId": 1503283,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1503283"
+   ]
   }
  }
 ]

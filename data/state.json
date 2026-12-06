@@ -87157,9 +87157,9 @@
    "identity": "c986d0aadf4d8b7729cd",
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:44.036Z",
-   "nextRetryAt": "2026-12-06T12:37:44.036Z",
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:30.038Z",
+   "nextRetryAt": "2026-12-07T12:38:30.038Z",
    "requests": 120,
    "notes": [
     {
@@ -87195,9 +87195,9 @@
    "identity": "986ebb061cac6ff6f606",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:44.036Z",
-   "nextRetryAt": "2026-12-06T12:37:44.036Z",
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:17.503Z",
+   "nextRetryAt": "2026-12-07T12:38:17.503Z",
    "requests": 48,
    "notes": [
     {
@@ -88461,9 +88461,9 @@
    "identity": "0949a9d9c1dff73c43a3",
    "status": "unavailable",
    "reason": "scoped-search-needs-credits",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:44.036Z",
-   "nextRetryAt": "2026-12-06T12:37:44.036Z",
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:17.503Z",
+   "nextRetryAt": "2026-12-07T12:38:17.503Z",
    "requests": 78,
    "notes": [
     {
@@ -89114,10 +89114,10 @@
    "identity": "3207805e8081f5942679",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:30.229Z",
-   "nextRetryAt": "2026-12-06T12:37:30.229Z",
-   "requests": 78,
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:17.503Z",
+   "nextRetryAt": "2026-12-07T12:38:17.503Z",
+   "requests": 80,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -91053,9 +91053,9 @@
    "identity": "e27809ee419eb5361a2b",
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:30.229Z",
-   "nextRetryAt": "2026-12-06T12:37:30.229Z",
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:01.914Z",
+   "nextRetryAt": "2026-12-07T12:38:01.914Z",
    "requests": 120,
    "notes": [
     {
@@ -91083,9 +91083,9 @@
    "identity": "f0247b0cb23c66dadf57",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:30.229Z",
-   "nextRetryAt": "2026-12-06T12:37:30.229Z",
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:01.914Z",
+   "nextRetryAt": "2026-12-07T12:38:01.914Z",
    "requests": 2,
    "notes": [
     {
@@ -92597,10 +92597,10 @@
    "identity": "a46d83f7202a9efc681a",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:44.036Z",
-   "nextRetryAt": "2026-12-06T12:37:44.036Z",
-   "requests": 94,
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:17.503Z",
+   "nextRetryAt": "2026-12-07T12:38:17.503Z",
+   "requests": 95,
    "notes": [
     {
      "reason": "ambiguous-title-year",
@@ -94343,9 +94343,9 @@
    "identity": "eac1846f3af30a091d5e",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 9,
-   "checkedAt": "2026-12-05T12:37:30.229Z",
-   "nextRetryAt": "2026-12-06T12:37:30.229Z",
+   "attempts": 10,
+   "checkedAt": "2026-12-06T12:38:01.914Z",
+   "nextRetryAt": "2026-12-07T12:38:01.914Z",
    "requests": 68,
    "notes": [
     {
@@ -95921,6 +95921,16 @@
    "attempts": 1,
    "checkedAt": "2026-12-04T21:14:32.539Z",
    "nextRetryAt": "2027-01-03T21:14:32.539Z",
+   "requests": 3
+  },
+  "makkal-kaavalan-2026": {
+   "version": 2,
+   "identity": "38e0bb9cb4fc8a661be6",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-06T12:38:01.913Z",
+   "nextRetryAt": "2027-01-05T12:38:01.913Z",
    "requests": 3
   }
  }
