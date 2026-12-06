@@ -392315,5 +392315,45 @@
     "https://www.themoviedb.org/movie/1859873"
    ]
   }
+ },
+ {
+  "id": "makkal-kaavalan-2026",
+  "title": "Makkal Kaavalan",
+  "year": 2026,
+  "pageUrl": "https://moviesda36.com/makkal-kaavalan-2026-tamil-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104147"
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104148"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104150"
+   }
+  ],
+  "poster": "",
+  "rating": 0,
+  "tmdbId": 0,
+  "imdbId": "",
+  "addedAt": "2026-12-06T09:25:14.764Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://moviesda36.com/makkal-kaavalan-2026-tamil-movie/",
+   "fetchedAt": "2026-12-06T09:25:12.984Z",
+   "sourceTitle": "Makkal Kaavalan (2026) Tamil Full Movie Download Moviesda",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-movie",
+  "categorySource": "site",
+  "sourceOrder": {
+   "year": 2026,
+   "position": 0
+  }
  }
 ]
