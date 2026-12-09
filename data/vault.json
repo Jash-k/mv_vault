@@ -392879,10 +392879,10 @@
     "url": "https://play.onestream.today/stream/page/104160"
    }
   ],
-  "poster": "",
+  "poster": "https://image.tmdb.org/t/p/w500/kToV4pTGJKn14mYEdzCkVZ9GYGK.jpg",
   "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "tmdbId": 1789037,
+  "imdbId": "tt49856518",
   "addedAt": "2026-12-08T20:48:04.152Z",
   "sourceMetadata": {
    "available": true,
@@ -392894,10 +392894,25 @@
    "cast": []
   },
   "category": "tamil-movie",
-  "categorySource": "site",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Singgaramm",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-09T01:27:07.051Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-09T01:27:07.051Z",
+   "tmdbId": 1789037,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1789037"
+   ]
   }
  }
 ]
