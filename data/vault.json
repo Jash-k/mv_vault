@@ -123414,7 +123414,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-08T02:27:51.632Z"
+   "checkedAt": "2026-12-09T05:58:24.662Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -231504,7 +231504,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-08T02:27:59.948Z"
+   "checkedAt": "2026-12-09T05:58:40.286Z"
   }
  },
  {
@@ -268455,7 +268455,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-08T02:27:41.422Z"
+   "checkedAt": "2026-12-09T05:58:14.691Z"
   }
  },
  {
@@ -308503,7 +308503,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-08T02:27:41.422Z"
+   "checkedAt": "2026-12-09T05:58:14.691Z"
   }
  },
  {
@@ -309331,7 +309331,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-08T02:27:51.632Z"
+   "checkedAt": "2026-12-09T05:58:24.662Z"
   }
  },
  {
@@ -310023,7 +310023,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-08T02:27:51.632Z"
+   "checkedAt": "2026-12-09T05:58:24.662Z"
   }
  },
  {
@@ -348808,7 +348808,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-08T02:27:51.632Z"
+   "checkedAt": "2026-12-09T05:58:24.662Z"
   }
  },
  {
@@ -350863,7 +350863,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-08T02:27:59.948Z"
+   "checkedAt": "2026-12-09T05:58:40.286Z"
   }
  },
  {
@@ -352169,7 +352169,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-08T02:27:59.948Z"
+   "checkedAt": "2026-12-09T05:58:40.286Z"
   }
  },
  {
@@ -387101,7 +387101,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-08T02:27:59.948Z"
+   "checkedAt": "2026-12-09T05:58:40.286Z"
   }
  },
  {
@@ -392923,6 +392923,100 @@
    "tmdbType": "movie",
    "evidenceUrls": [
     "https://www.themoviedb.org/movie/1789037"
+   ]
+  }
+ },
+ {
+  "id": "platinum-blonde-1931",
+  "title": "Platinum Blonde",
+  "year": 1931,
+  "pageUrl": "https://isaidub.green/movie/platinum-blonde-1931-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114346"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114350"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/nlVEC1fvzW2bKKt6gXTON7LyNEZ.jpg",
+  "rating": 6.6,
+  "tmdbId": 26884,
+  "imdbId": "tt0022268",
+  "addedAt": "2026-12-09T05:57:58.991Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/platinum-blonde-1931-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-09T05:57:56.699Z",
+   "sourceTitle": "Platinum Blonde (1931) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 1931,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Platinum Blonde",
+  "originalYear": 1931,
+  "updatedAt": "2026-12-09T05:58:14.691Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-09T05:58:14.691Z",
+   "tmdbId": 26884,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/26884"
+   ]
+  }
+ },
+ {
+  "id": "how-to-rob-a-bank-2026",
+  "title": "How to Rob a Bank",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/how-to-rob-a-bank-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114340"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114348"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+  "rating": 6.5,
+  "tmdbId": 1437511,
+  "imdbId": "tt35866986",
+  "addedAt": "2026-12-09T05:58:01.005Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/how-to-rob-a-bank-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-09T05:57:59.166Z",
+   "sourceTitle": "How to Rob a Bank (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "How to Rob a Bank",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-09T05:58:14.691Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-09T05:58:14.691Z",
+   "tmdbId": 1437511,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1437511"
    ]
   }
  }
