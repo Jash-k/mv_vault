@@ -51579,8 +51579,8 @@
   "sampurna-movie-2022": "2026-12-09T17:24:04.264Z",
   "vina-2024": "2026-12-07T08:32:22.548Z",
   "operation-kabul-2026": "2026-12-08T18:48:01.675Z",
-  "law-and-order-2026": "2026-12-12T09:57:48.715Z",
-  "appakutty-2026": "2026-12-12T09:57:48.715Z"
+  "law-and-order-2026": "2026-12-12T18:55:50.347Z",
+  "appakutty-2026": "2026-12-12T18:55:50.347Z"
  },
  "metadata": {
   "epic-2026": {
@@ -96207,9 +96207,9 @@
    "identity": "7c080fa771979c8c1de2",
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "attempts": 1,
-   "checkedAt": "2026-12-12T09:57:48.715Z",
-   "nextRetryAt": "2026-12-12T15:57:48.715Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-12T18:55:50.347Z",
+   "nextRetryAt": "2026-12-13T18:55:50.347Z",
    "requests": 29,
    "notes": [
     {
@@ -96241,9 +96241,9 @@
    "identity": "857798a7bcac3c323be5",
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "attempts": 1,
-   "checkedAt": "2026-12-12T09:57:48.715Z",
-   "nextRetryAt": "2026-12-12T15:57:48.715Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-12T18:55:50.347Z",
+   "nextRetryAt": "2026-12-13T18:55:50.347Z",
    "requests": 4,
    "notes": [
     {
