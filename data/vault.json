@@ -290524,6 +290524,7 @@
   "title": "Mission Impossible 1",
   "year": 1996,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/mission-impossible-1-1996-tamil-dubbed-movie/",
   "embeds": [
@@ -290541,6 +290542,7 @@
   "tmdbId": 954,
   "imdbId": "tt0117060",
   "addedAt": "2026-10-07T20:31:19.498Z",
+  "updatedAt": "2026-12-11T20:08:50.817Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "official-alias-year",
@@ -290553,10 +290555,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Mission: Impossible",
-  "originalYear": 1996,
-  "updatedAt": "2026-12-11T20:08:50.817Z"
+  "originalYear": 1996
  },
  {
   "id": "mission-impossible-5-rogue-nation-2015",
@@ -295266,6 +295266,7 @@
   "title": "Rocky 1",
   "year": 1976,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/rocky-1-1976-tamil-dubbed-movie/",
   "embeds": [
@@ -295283,6 +295284,7 @@
   "tmdbId": 1366,
   "imdbId": "tt0075148",
   "addedAt": "2026-10-07T20:34:39.656Z",
+  "updatedAt": "2026-12-11T20:09:44.795Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "official-alias-year",
@@ -295295,10 +295297,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Rocky",
-  "originalYear": 1976,
-  "updatedAt": "2026-12-11T20:09:44.795Z"
+  "originalYear": 1976
  },
  {
   "id": "rocky-5-1990",
@@ -319710,7 +319710,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-lord-of-the-rings-the-rings-of-power-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:24.875Z",
+   "fetchedAt": "2026-12-15T15:37:04.745Z",
    "sourceTitle": "The Lord of the Rings The Rings of Power (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
@@ -320037,7 +320037,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/campus-drivers-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:26.937Z",
+   "fetchedAt": "2026-12-15T15:37:07.857Z",
    "sourceTitle": "Campus Drivers (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -320304,7 +320304,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/black-doves-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:28.921Z",
+   "fetchedAt": "2026-12-15T15:37:11.654Z",
    "sourceTitle": "Black Doves (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
@@ -320452,7 +320452,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/taken-natalee-holloway-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:31.089Z",
+   "fetchedAt": "2026-12-15T15:37:14.983Z",
    "sourceTitle": "Taken Natalee Holloway (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -320565,6 +320565,7 @@
   "title": "Empire of the Sharks",
   "year": 2017,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/empire-of-the-sharks-2017-tamil-dubbed-movie/",
   "embeds": [
@@ -320582,6 +320583,7 @@
   "tmdbId": 457710,
   "imdbId": "tt6846128",
   "addedAt": "2026-11-13T08:10:12.021Z",
+  "updatedAt": "2026-12-04T13:51:36.748Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "title-and-source-credits",
@@ -320594,10 +320596,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Empire of the Sharks",
-  "originalYear": 2018,
-  "updatedAt": "2026-12-04T13:51:36.748Z"
+  "originalYear": 2018
  },
  {
   "id": "zodiac-2007",
@@ -320866,7 +320866,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/dead-end-job-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:32.775Z",
+   "fetchedAt": "2026-12-15T15:37:17.554Z",
    "sourceTitle": "Dead End Job (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -320885,6 +320885,7 @@
   "title": "The Birthday Gift",
   "year": 2026,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "de",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/the-birthday-gift-2026-tamil-dubbed-movie/",
   "embeds": [
@@ -320902,6 +320903,7 @@
   "tmdbId": 1789549,
   "imdbId": "tt38999812",
   "addedAt": "2026-11-13T08:10:18.970Z",
+  "updatedAt": "2026-12-04T13:53:26.274Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "title-and-source-credits",
@@ -320914,16 +320916,15 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "de",
   "tmdbTitle": "The Birthday​ Gift​",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-04T13:53:26.274Z"
+  "originalYear": 2026
  },
  {
   "id": "collision-course-2026",
   "title": "Collision Course",
   "year": 2026,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "es",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/collision-course-2026-tamil-dubbed-movie/",
   "embeds": [
@@ -320941,6 +320942,7 @@
   "tmdbId": 1571955,
   "imdbId": "tt38793125",
   "addedAt": "2026-11-13T08:10:20.989Z",
+  "updatedAt": "2026-12-04T13:51:14.965Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -320953,10 +320955,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "es",
   "tmdbTitle": "Collision Course",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-04T13:51:14.965Z"
+  "originalYear": 2026
  },
  {
   "id": "the-strangers-chapter-3-2026",
@@ -321103,6 +321103,7 @@
   "title": "Verity",
   "year": 2026,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/verity-2026-tamil-dubbed-movie/",
   "embeds": [
@@ -321120,6 +321121,7 @@
   "tmdbId": 1283515,
   "imdbId": "tt32261958",
   "addedAt": "2026-11-13T08:10:30.604Z",
+  "updatedAt": "2026-12-04T13:54:29.216Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "title-and-source-credits",
@@ -321132,10 +321134,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Verity",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-04T13:54:29.216Z"
+  "originalYear": 2026
  },
  {
   "id": "blue-box-2026",
@@ -321348,7 +321348,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/blue-box-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:35.277Z",
+   "fetchedAt": "2026-12-15T15:37:21.502Z",
    "sourceTitle": "Blue Box (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -321480,7 +321480,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/make-me-tingle-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:36.612Z",
+   "fetchedAt": "2026-12-15T15:37:23.955Z",
    "sourceTitle": "Make Me Tingle (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -329125,7 +329125,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/murder-in-galicia-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:23.295Z",
+   "fetchedAt": "2026-12-15T15:37:02.269Z",
    "sourceTitle": "Murder in Galicia (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -329185,6 +329185,7 @@
   "title": "Avengers Endgame Encore",
   "year": 2026,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/avengers-endgame-encore-2026-tamil-dubbed-movie/",
   "embeds": [
@@ -329202,6 +329203,7 @@
   "tmdbId": 299534,
   "imdbId": "tt4154796",
   "addedAt": "2026-11-14T01:31:49.116Z",
+  "updatedAt": "2026-12-04T10:44:29.787Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "title-and-source-credits",
@@ -329214,10 +329216,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Avengers: Endgame",
-  "originalYear": 2019,
-  "updatedAt": "2026-12-04T10:44:29.787Z"
+  "originalYear": 2019
  },
  {
   "id": "bigg-boss-2026",
@@ -344598,7 +344598,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-altruists-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:20.862Z",
+   "fetchedAt": "2026-12-15T15:36:57.967Z",
    "sourceTitle": "The Altruists (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -345334,7 +345334,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-trials-of-karen-read-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:20.132Z",
+   "fetchedAt": "2026-12-15T15:36:56.864Z",
    "sourceTitle": "The Trials of Karen Read (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -347842,7 +347842,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/blade-runner-2099-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:17.688Z",
+   "fetchedAt": "2026-12-15T15:36:52.926Z",
    "sourceTitle": "Blade Runner 2099 (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -347922,6 +347922,7 @@
   "title": "April X",
   "year": 2025,
   "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
   "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/april-x-2025-tamil-dubbed-movie/",
   "embeds": [
@@ -347939,6 +347940,7 @@
   "tmdbId": 1403676,
   "imdbId": "tt30850718",
   "addedAt": "2026-11-27T03:41:30.142Z",
+  "updatedAt": "2026-12-09T04:34:46.353Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/april-x-2025-tamil-dubbed-movie/",
@@ -347960,10 +347962,8 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "April X",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-09T04:34:46.353Z"
+  "originalYear": 2026
  },
  {
   "id": "athomugam-2024",
@@ -391055,6 +391055,9 @@
   "id": "the-hunchback-soul-of-paris-2026",
   "title": "The Hunchback Soul of Paris",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "fr",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/the-hunchback-soul-of-paris-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -391071,6 +391074,7 @@
   "tmdbId": 1480665,
   "imdbId": "tt37267166",
   "addedAt": "2026-11-28T03:49:14.282Z",
+  "updatedAt": "2026-11-28T03:51:01.066Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-hunchback-soul-of-paris-2026-tamil-dubbed-movie/",
@@ -391087,13 +391091,9 @@
     "Benjamin Voisin"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "fr",
   "tmdbTitle": "The Hunchback, Soul of Paris",
   "originalYear": 2026,
-  "updatedAt": "2026-11-28T03:51:01.066Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -391110,6 +391110,9 @@
   "id": "the-child-2026",
   "title": "The Child",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "es",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/the-child-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -391126,6 +391129,7 @@
   "tmdbId": 1506401,
   "imdbId": "tt36823912",
   "addedAt": "2026-11-28T03:49:16.000Z",
+  "updatedAt": "2026-12-04T21:15:41.357Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-child-2026-tamil-dubbed-movie/",
@@ -391142,8 +391146,6 @@
     "Raquel Ferri"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -391156,15 +391158,16 @@
    ]
   },
   "tmdbType": "movie",
-  "originalLanguage": "es",
   "tmdbTitle": "The Child",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-04T21:15:41.357Z"
+  "originalYear": 2026
  },
  {
   "id": "day-zero-2022",
   "title": "Day Zero",
   "year": 2022,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "tl",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/day-zero-2022-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -391181,6 +391184,7 @@
   "tmdbId": 988253,
   "imdbId": "tt21254710",
   "addedAt": "2026-11-28T03:49:17.936Z",
+  "updatedAt": "2026-11-28T03:51:01.066Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/day-zero-2022-tamil-dubbed-movie/",
@@ -391197,13 +391201,9 @@
     "Freya Fury Montierro"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "tl",
   "tmdbTitle": "Day Zero",
   "originalYear": 2022,
-  "updatedAt": "2026-11-28T03:51:01.066Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -391575,6 +391575,9 @@
   "id": "hanuman-ansh-2026",
   "title": "Hanuman Ansh",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "hi",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/hanuman-ansh-2026-tamil-movie/",
   "embeds": [
    {
@@ -391599,6 +391602,7 @@
   "tmdbId": 1709391,
   "imdbId": "tt39390582",
   "addedAt": "2026-11-29T00:48:03.334Z",
+  "updatedAt": "2026-11-29T01:15:33.180Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/hanuman-ansh-2026-tamil-movie/",
@@ -391614,17 +391618,13 @@
     "Chandan Anand"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 27
   },
   "tmdbType": "movie",
-  "originalLanguage": "hi",
   "tmdbTitle": "Hanuman Ansh",
   "originalYear": 2026,
-  "updatedAt": "2026-11-29T01:15:33.180Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -391641,6 +391641,9 @@
   "id": "invictus-2009",
   "title": "Invictus",
   "year": 2009,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/invictus-2009-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -391657,6 +391660,7 @@
   "tmdbId": 22954,
   "imdbId": "tt1057500",
   "addedAt": "2026-11-29T02:23:13.875Z",
+  "updatedAt": "2026-11-29T02:23:24.401Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/invictus-2009-tamil-dubbed-movie/",
@@ -391673,13 +391677,9 @@
     "Patrick Mofokeng"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Invictus",
   "originalYear": 2009,
-  "updatedAt": "2026-11-29T02:23:24.401Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -392098,6 +392098,9 @@
   "id": "in-a-holidaze-2026",
   "title": "In a Holidaze",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/in-a-holidaze-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -392114,6 +392117,7 @@
   "tmdbId": 1588626,
   "imdbId": "tt34691287",
   "addedAt": "2026-12-02T16:54:24.017Z",
+  "updatedAt": "2026-12-02T16:56:05.520Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/in-a-holidaze-2026-tamil-dubbed-movie/",
@@ -392123,13 +392127,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "In a Holidaze",
   "originalYear": 2026,
-  "updatedAt": "2026-12-02T16:56:05.520Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -392145,6 +392145,9 @@
   "id": "the-man-with-the-bag-2026",
   "title": "The Man with the Bag",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/the-man-with-the-bag-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -392161,6 +392164,7 @@
   "tmdbId": 1137888,
   "imdbId": "tt16995302",
   "addedAt": "2026-12-02T16:54:25.741Z",
+  "updatedAt": "2026-12-02T16:56:05.404Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-man-with-the-bag-2026-tamil-dubbed-movie/",
@@ -392170,13 +392174,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "The Man with the Bag",
   "originalYear": 2026,
-  "updatedAt": "2026-12-02T16:56:05.404Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -392192,6 +392192,8 @@
   "id": "vina-2024",
   "title": "Vina",
   "year": 2024,
+  "category": "tamil-dubbed-movie",
+  "categorySource": "site",
   "pageUrl": "https://isaidub.green/movie/vina-2024-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -392217,8 +392219,6 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "site",
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
@@ -392427,7 +392427,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/trinity-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:15.206Z",
+   "fetchedAt": "2026-12-15T15:36:48.909Z",
    "sourceTitle": "Trinity (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -392459,6 +392459,9 @@
   "id": "africa-1999",
   "title": "Africa",
   "year": 1999,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/africa-1999-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -392475,6 +392478,7 @@
   "tmdbId": 191878,
   "imdbId": "tt0277555",
   "addedAt": "2026-12-02T16:54:31.792Z",
+  "updatedAt": "2026-12-02T16:56:05.403Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/africa-1999-tamil-dubbed-movie/",
@@ -392484,13 +392488,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Africa",
   "originalYear": 1999,
-  "updatedAt": "2026-12-02T16:56:05.403Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -392506,6 +392506,9 @@
   "id": "before-i-go-to-sleep-2014",
   "title": "Before I Go to Sleep",
   "year": 2014,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/before-i-go-to-sleep-2014-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -392522,6 +392525,7 @@
   "tmdbId": 204922,
   "imdbId": "tt1726592",
   "addedAt": "2026-12-03T21:02:53.128Z",
+  "updatedAt": "2026-12-03T21:03:47.705Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/before-i-go-to-sleep-2014-tamil-dubbed-movie/",
@@ -392531,13 +392535,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Before I Go to Sleep",
   "originalYear": 2014,
-  "updatedAt": "2026-12-03T21:03:47.705Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -392553,6 +392553,8 @@
   "id": "operation-kabul-2026",
   "title": "Operation Kabul",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "categorySource": "site",
   "pageUrl": "https://isaidub.green/movie/operation-kabul-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -392578,8 +392580,6 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "site",
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
@@ -392763,7 +392763,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/pride-and-prejudice-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:13.136Z",
+   "fetchedAt": "2026-12-15T15:36:45.692Z",
    "sourceTitle": "Pride and Prejudice (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -393021,6 +393021,9 @@
   "id": "summer-holidays-2026",
   "title": "Summer Holidays",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "te",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/summer-holidays-2026-tamil-movie/",
   "embeds": [
    {
@@ -393045,6 +393048,7 @@
   "tmdbId": 1803837,
   "imdbId": "tt43089752",
   "addedAt": "2026-12-04T09:16:16.845Z",
+  "updatedAt": "2026-12-04T10:43:38.531Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/summer-holidays-2026-tamil-movie/",
@@ -393054,17 +393058,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 21
   },
   "tmdbType": "movie",
-  "originalLanguage": "te",
   "tmdbTitle": "Summer Holidays",
   "originalYear": 2026,
-  "updatedAt": "2026-12-04T10:43:38.531Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393080,6 +393080,9 @@
   "id": "black-gold-2026",
   "title": "Black Gold",
   "year": 2026,
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/black-gold-2026-tamil-movie/",
   "embeds": [
    {
@@ -393104,6 +393107,7 @@
   "tmdbId": 1531050,
   "imdbId": "tt38589436",
   "addedAt": "2026-12-04T09:16:19.210Z",
+  "updatedAt": "2026-12-04T10:43:38.530Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/black-gold-2026-tamil-movie/",
@@ -393113,17 +393117,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 22
   },
   "tmdbType": "movie",
-  "originalLanguage": "ta",
   "tmdbTitle": "Black Gold",
   "originalYear": 2026,
-  "updatedAt": "2026-12-04T10:43:38.530Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393139,6 +393139,9 @@
   "id": "secret-soldier-2026",
   "title": "Secret Soldier",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "te",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/secret-soldier-2026-tamil-movie/",
   "embeds": [
    {
@@ -393163,6 +393166,7 @@
   "tmdbId": 1772558,
   "imdbId": "tt37563690",
   "addedAt": "2026-12-04T18:18:26.270Z",
+  "updatedAt": "2026-12-04T21:14:32.539Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/secret-soldier-2026-tamil-movie/",
@@ -393172,17 +393176,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 16
   },
   "tmdbType": "movie",
-  "originalLanguage": "te",
   "tmdbTitle": "Secret Soldier",
   "originalYear": 2026,
-  "updatedAt": "2026-12-04T21:14:32.539Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393399,6 +393399,9 @@
   "id": "modern-missamma-2026",
   "title": "Modern Missamma",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "te",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/modern-missamma-2026-tamil-movie/",
   "embeds": [
    {
@@ -393419,6 +393422,7 @@
   "tmdbId": 1859873,
   "imdbId": "tt52803314",
   "addedAt": "2026-12-04T18:18:33.010Z",
+  "updatedAt": "2026-12-04T21:14:32.539Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/modern-missamma-2026-tamil-movie/",
@@ -393428,17 +393432,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 19
   },
   "tmdbType": "movie",
-  "originalLanguage": "te",
   "tmdbTitle": "Modern Missamma",
   "originalYear": 2026,
-  "updatedAt": "2026-12-04T21:14:32.539Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393454,6 +393454,9 @@
   "id": "makkal-kaavalan-2026",
   "title": "Makkal Kaavalan",
   "year": 2026,
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/makkal-kaavalan-2026-tamil-movie/",
   "embeds": [
    {
@@ -393474,6 +393477,7 @@
   "tmdbId": 1503283,
   "imdbId": "tt43748976",
   "addedAt": "2026-12-06T09:25:14.764Z",
+  "updatedAt": "2026-12-06T12:38:01.913Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/makkal-kaavalan-2026-tamil-movie/",
@@ -393483,17 +393487,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 14
   },
   "tmdbType": "movie",
-  "originalLanguage": "ta",
   "tmdbTitle": "Makkal Kaavalan",
   "originalYear": 2026,
-  "updatedAt": "2026-12-06T12:38:01.913Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393682,7 +393682,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/in-the-eye-of-the-storm-chasers-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:09.346Z",
+   "fetchedAt": "2026-12-15T15:36:40.059Z",
    "sourceTitle": "In the Eye of the Storm Chasers (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -393785,7 +393785,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/sacred-jewel-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:11.438Z",
+   "fetchedAt": "2026-12-15T15:36:43.277Z",
    "sourceTitle": "Sacred Jewel (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -393817,6 +393817,9 @@
   "id": "unidentified-2006",
   "title": "Unidentified",
   "year": 2006,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/unidentified-2006-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -393833,6 +393836,7 @@
   "tmdbId": 37505,
   "imdbId": "tt0460975",
   "addedAt": "2026-12-08T07:11:04.760Z",
+  "updatedAt": "2026-12-08T07:11:57.864Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/unidentified-2006-tamil-dubbed-movie/",
@@ -393842,13 +393846,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Unidentified",
   "originalYear": 2006,
-  "updatedAt": "2026-12-08T07:11:57.864Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393864,6 +393864,9 @@
   "id": "the-last-leprechaun-1998",
   "title": "The Last Leprechaun",
   "year": 1998,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/the-last-leprechaun-1998-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -393880,6 +393883,7 @@
   "tmdbId": 151742,
   "imdbId": "tt0277791",
   "addedAt": "2026-12-08T07:11:06.738Z",
+  "updatedAt": "2026-12-08T07:11:57.864Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/the-last-leprechaun-1998-tamil-dubbed-movie/",
@@ -393889,13 +393893,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "The Last Leprechaun",
   "originalYear": 1998,
-  "updatedAt": "2026-12-08T07:11:57.864Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393911,6 +393911,9 @@
   "id": "singgaramm-2026",
   "title": "Singgaramm",
   "year": 2026,
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/singgaramm-2026-tamil-movie/",
   "embeds": [
    {
@@ -393927,6 +393930,7 @@
   "tmdbId": 1789037,
   "imdbId": "tt49856518",
   "addedAt": "2026-12-08T20:48:04.152Z",
+  "updatedAt": "2026-12-09T01:27:07.051Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/singgaramm-2026-tamil-movie/",
@@ -393936,17 +393940,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 13
   },
   "tmdbType": "movie",
-  "originalLanguage": "ta",
   "tmdbTitle": "Singgaramm",
   "originalYear": 2026,
-  "updatedAt": "2026-12-09T01:27:07.051Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -393962,6 +393962,9 @@
   "id": "platinum-blonde-1931",
   "title": "Platinum Blonde",
   "year": 1931,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/platinum-blonde-1931-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -393978,6 +393981,7 @@
   "tmdbId": 26884,
   "imdbId": "tt0022268",
   "addedAt": "2026-12-09T05:57:58.991Z",
+  "updatedAt": "2026-12-09T05:58:14.691Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/platinum-blonde-1931-tamil-dubbed-movie/",
@@ -393987,13 +393991,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Platinum Blonde",
   "originalYear": 1931,
-  "updatedAt": "2026-12-09T05:58:14.691Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394009,6 +394009,9 @@
   "id": "how-to-rob-a-bank-2026",
   "title": "How to Rob a Bank",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/how-to-rob-a-bank-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -394025,6 +394028,7 @@
   "tmdbId": 1437511,
   "imdbId": "tt35866986",
   "addedAt": "2026-12-09T05:58:01.005Z",
+  "updatedAt": "2026-12-09T05:58:14.691Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/how-to-rob-a-bank-2026-tamil-dubbed-movie/",
@@ -394034,13 +394038,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "How to Rob a Bank",
   "originalYear": 2026,
-  "updatedAt": "2026-12-09T05:58:14.691Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394056,6 +394056,9 @@
   "id": "bouma-2026",
   "title": "Bouma",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "ml",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/bouma-2026-tamil-movie/",
   "embeds": [
    {
@@ -394080,6 +394083,7 @@
   "tmdbId": 1733518,
   "imdbId": "tt44878818",
   "addedAt": "2026-12-10T09:56:46.988Z",
+  "updatedAt": "2026-12-10T18:55:26.341Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/bouma-2026-tamil-movie/",
@@ -394089,17 +394093,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 12
   },
   "tmdbType": "movie",
-  "originalLanguage": "ml",
   "tmdbTitle": "Bouma",
   "originalYear": 2026,
-  "updatedAt": "2026-12-10T18:55:26.341Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394115,6 +394115,9 @@
   "id": "aaram-2026",
   "title": "Aaram",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "ml",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/aaram-2026-tamil-movie/",
   "embeds": [
    {
@@ -394135,6 +394138,7 @@
   "tmdbId": 1624274,
   "imdbId": "tt39460608",
   "addedAt": "2026-12-11T03:47:23.360Z",
+  "updatedAt": "2026-12-11T10:16:19.062Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/aaram-2026-tamil-movie/",
@@ -394144,17 +394148,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 6
   },
   "tmdbType": "movie",
-  "originalLanguage": "ml",
   "tmdbTitle": "Aaram",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T10:16:19.062Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394170,6 +394170,9 @@
   "id": "itllu-arjuna-2026",
   "title": "Itllu Arjuna",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "te",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/itllu-arjuna-2026-tamil-movie/",
   "embeds": [
    {
@@ -394194,6 +394197,7 @@
   "tmdbId": 1440539,
   "imdbId": "tt39131708",
   "addedAt": "2026-12-11T03:47:26.081Z",
+  "updatedAt": "2026-12-11T10:16:10.454Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/itllu-arjuna-2026-tamil-movie/",
@@ -394203,17 +394207,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 7
   },
   "tmdbType": "movie",
-  "originalLanguage": "te",
   "tmdbTitle": "Itllu Arjuna",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T10:16:10.454Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394229,6 +394229,9 @@
   "id": "dnk-2026",
   "title": "DNK",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "te",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/dnk-2026-tamil-movie/",
   "embeds": [
    {
@@ -394253,6 +394256,7 @@
   "tmdbId": 1641520,
   "imdbId": "tt43738410",
   "addedAt": "2026-12-11T03:47:28.843Z",
+  "updatedAt": "2026-12-11T10:16:10.454Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/dnk-2026-tamil-movie/",
@@ -394262,17 +394266,13 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 8
   },
   "tmdbType": "movie",
-  "originalLanguage": "te",
   "tmdbTitle": "DNK",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T10:16:10.454Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394289,6 +394289,9 @@
   "title": "Maxton Hall",
   "year": 2026,
   "kind": "series",
+  "category": "tamil-dubbed-series",
+  "originalLanguage": "de",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/maxton-hall-2026-tamil-web-series/",
   "embeds": [
    {
@@ -394354,6 +394357,7 @@
     ]
    }
   ],
+  "updatedAt": "2026-12-11T10:15:58.455Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/maxton-hall-2026-tamil-web-series/",
@@ -394363,13 +394367,9 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-series",
-  "categorySource": "tmdb",
   "tmdbType": "tv",
-  "originalLanguage": "de",
   "tmdbTitle": "Maxton Hall – The World Between Us",
   "originalYear": 2024,
-  "updatedAt": "2026-12-11T10:15:58.455Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-season-year",
@@ -394385,6 +394385,9 @@
   "id": "bhogi-2026",
   "title": "Bhogi",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "te",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/bhogi-2026-tamil-movie/",
   "embeds": [
    {
@@ -394409,6 +394412,7 @@
   "tmdbId": 1450342,
   "imdbId": "tt33056753",
   "addedAt": "2026-12-11T03:47:33.741Z",
+  "updatedAt": "2026-12-11T10:15:58.454Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/bhogi-2026-tamil-movie/",
@@ -394424,17 +394428,13 @@
     "Dimple Hayathi"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 9
   },
   "tmdbType": "movie",
-  "originalLanguage": "te",
   "tmdbTitle": "Bhogi",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T10:15:58.454Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394451,6 +394451,9 @@
   "id": "niram-2026",
   "title": "Niram",
   "year": 2026,
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/niram-2026-tamil-movie/",
   "embeds": [
    {
@@ -394475,6 +394478,7 @@
   "tmdbId": 1553480,
   "imdbId": "tt38677070",
   "addedAt": "2026-12-11T03:47:36.241Z",
+  "updatedAt": "2026-12-11T10:15:58.454Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/niram-2026-tamil-movie/",
@@ -394490,17 +394494,13 @@
     "Tanya Hope"
    ]
   },
-  "category": "tamil-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 10
   },
   "tmdbType": "movie",
-  "originalLanguage": "ta",
   "tmdbTitle": "Niram",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T10:15:58.454Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394517,6 +394517,9 @@
   "id": "how-to-make-a-killing-2026",
   "title": "How to Make a Killing",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/how-to-make-a-killing-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -394533,6 +394536,7 @@
   "tmdbId": 467905,
   "imdbId": "tt4357198",
   "addedAt": "2026-12-11T10:59:29.408Z",
+  "updatedAt": "2026-12-11T11:00:23.638Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/how-to-make-a-killing-2026-tamil-dubbed-movie/",
@@ -394549,13 +394553,9 @@
     "Bill Camp"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "How to Make a Killing",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T11:00:23.638Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394572,6 +394572,9 @@
   "id": "fall-2-deadpoint-2026",
   "title": "Fall 2 Deadpoint",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/fall-2-deadpoint-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -394588,6 +394591,7 @@
   "tmdbId": 1101412,
   "imdbId": "tt31192372",
   "addedAt": "2026-12-11T10:59:31.382Z",
+  "updatedAt": "2026-12-11T11:00:23.638Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/fall-2-deadpoint-2026-tamil-dubbed-movie/",
@@ -394605,13 +394609,9 @@
     "Virginia Gardner"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Fall 2: Deadpoint",
   "originalYear": 2026,
-  "updatedAt": "2026-12-11T11:00:23.638Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394628,6 +394628,8 @@
   "id": "appakutty-2026",
   "title": "Appakutty",
   "year": 2026,
+  "category": "tamil-movie",
+  "categorySource": "site",
   "pageUrl": "https://moviesda36.com/appakutty-2026-tamil-movie/",
   "embeds": [
    {
@@ -394657,8 +394659,6 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-movie",
-  "categorySource": "site",
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
@@ -394669,6 +394669,9 @@
   "id": "appa-kutty-2026",
   "title": "Appa Kutty",
   "year": 2026,
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/appa-kutty-2026-tamil-movie/",
   "embeds": [
    {
@@ -394685,6 +394688,7 @@
   "tmdbId": 1680033,
   "imdbId": "tt41687980",
   "addedAt": "2026-12-11T21:19:20.963Z",
+  "updatedAt": "2026-12-12T09:57:48.715Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/appa-kutty-2026-tamil-movie/",
@@ -394700,17 +394704,13 @@
     "Bagavathi Perumal"
    ]
   },
-  "category": "tamil-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 3
   },
   "tmdbType": "movie",
-  "originalLanguage": "ta",
   "tmdbTitle": "Appa Kutty",
   "originalYear": 2026,
-  "updatedAt": "2026-12-12T09:57:48.715Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394727,6 +394727,8 @@
   "id": "law-and-order-2026",
   "title": "Law and Order",
   "year": 2026,
+  "category": "tamil-movie",
+  "categorySource": "site",
   "pageUrl": "https://moviesda36.com/law-and-order-2026-tamil-movie/",
   "embeds": [
    {
@@ -394766,8 +394768,6 @@
     "Abhirami Gopikumar"
    ]
   },
-  "category": "tamil-movie",
-  "categorySource": "site",
   "sourceOrder": {
    "year": 2026,
    "position": 4
@@ -394782,6 +394782,9 @@
   "id": "nayyi-navelli-2026",
   "title": "Nayyi Navelli",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "hi",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/nayyi-navelli-2026-tamil-movie/",
   "embeds": [
    {
@@ -394806,6 +394809,7 @@
   "tmdbId": 1654581,
   "imdbId": "tt40855841",
   "addedAt": "2026-12-11T21:19:31.801Z",
+  "updatedAt": "2026-12-12T09:57:48.715Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/nayyi-navelli-2026-tamil-movie/",
@@ -394821,17 +394825,13 @@
     "Sunita Rajwar"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 5
   },
   "tmdbType": "movie",
-  "originalLanguage": "hi",
   "tmdbTitle": "Nayyi Navelli",
   "originalYear": 2026,
-  "updatedAt": "2026-12-12T09:57:48.715Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -394848,6 +394848,9 @@
   "id": "bad-day-2026",
   "title": "Bad Day",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/bad-day-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -394864,6 +394867,7 @@
   "tmdbId": 1515392,
   "imdbId": "tt37593192",
   "addedAt": "2026-12-12T11:17:33.813Z",
+  "updatedAt": "2026-12-12T11:18:11.213Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/bad-day-2026-tamil-dubbed-movie/",
@@ -394880,13 +394884,9 @@
     "Jessica Belkin"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "en",
   "tmdbTitle": "Bad Day",
   "originalYear": 2026,
-  "updatedAt": "2026-12-12T11:18:11.213Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "title-and-source-credits",
@@ -394903,6 +394903,9 @@
   "id": "proxies-2026",
   "title": "Proxies",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "es",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/proxies-2026-tamil-dubbed-movie/",
   "embeds": [
    {
@@ -394919,6 +394922,7 @@
   "tmdbId": 1623160,
   "imdbId": "tt38973703",
   "addedAt": "2026-12-12T11:17:35.355Z",
+  "updatedAt": "2026-12-12T11:18:11.213Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/proxies-2026-tamil-dubbed-movie/",
@@ -394935,13 +394939,9 @@
     "Nicolas Francella"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "tmdbType": "movie",
-  "originalLanguage": "es",
   "tmdbTitle": "Proxies",
   "originalYear": 2026,
-  "updatedAt": "2026-12-12T11:18:11.213Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -395181,7 +395181,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/tantara-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:06.861Z",
+   "fetchedAt": "2026-12-15T15:36:35.987Z",
    "sourceTitle": "Tantara (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -395214,6 +395214,9 @@
   "id": "bachelor-party-deux-2026",
   "title": "Bachelor Party Deux",
   "year": 2026,
+  "category": "tamil-dubbed-movie",
+  "originalLanguage": "ml",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda36.com/bachelor-party-deux-2026-tamil-movie/",
   "embeds": [
    {
@@ -395234,6 +395237,7 @@
   "tmdbId": 1533928,
   "imdbId": "tt41075537",
   "addedAt": "2026-12-13T03:13:29.958Z",
+  "updatedAt": "2026-12-13T04:49:22.165Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/bachelor-party-deux-2026-tamil-movie/",
@@ -395249,17 +395253,13 @@
     "Tovino Thomas"
    ]
   },
-  "category": "tamil-dubbed-movie",
-  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 1
   },
   "tmdbType": "movie",
-  "originalLanguage": "ml",
   "tmdbTitle": "Bachelor Party D'eux",
   "originalYear": 2026,
-  "updatedAt": "2026-12-13T04:49:22.165Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
@@ -395277,6 +395277,9 @@
   "title": "Signal",
   "year": 2026,
   "kind": "series",
+  "category": "tamil-dubbed-series",
+  "originalLanguage": "ko",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/signal-2026-tamil-dubbed-web-series/",
   "embeds": [
    {
@@ -395337,22 +395340,19 @@
     ]
    }
   ],
+  "updatedAt": "2026-12-14T09:35:42.776Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://isaidub.green/movie/signal-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-14T09:35:05.546Z",
+   "fetchedAt": "2026-12-15T15:36:34.442Z",
    "sourceTitle": "Signal (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
    "cast": []
   },
-  "category": "tamil-dubbed-series",
-  "categorySource": "tmdb",
   "tmdbType": "tv",
-  "originalLanguage": "ko",
   "tmdbTitle": "Signal",
   "originalYear": 2016,
-  "updatedAt": "2026-12-14T09:35:42.776Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-season-year",
@@ -395369,6 +395369,9 @@
   "title": "Kireedam",
   "year": 2026,
   "kind": "series",
+  "category": "tamil-dubbed-series",
+  "originalLanguage": "ml",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/kireedam-2026-tamil-web-series/",
   "embeds": [
    {
@@ -395509,6 +395512,7 @@
     ]
    }
   ],
+  "updatedAt": "2026-12-15T14:20:08.763Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kireedam-2026-tamil-web-series/",
@@ -395533,11 +395537,54 @@
    "position": 0
   },
   "tmdbType": "tv",
-  "originalLanguage": "ml",
-  "category": "tamil-dubbed-series",
-  "categorySource": "tmdb",
   "tmdbTitle": "Kireedam: Vilkkappetta Swapnangal",
-  "originalYear": 2026,
-  "updatedAt": "2026-12-15T14:20:08.763Z"
+  "originalYear": 2026
+ },
+ {
+  "id": "moon-crash-2022",
+  "title": "Moon Crash",
+  "year": 2022,
+  "pageUrl": "https://isaidub.green/movie/moon-crash-2022-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114428"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114430"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/3KFDOqVlH4754ZVCGOZpfhfPisR.jpg",
+  "rating": 3.544,
+  "tmdbId": 931140,
+  "imdbId": "tt17425022",
+  "addedAt": "2026-12-15T15:36:34.197Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/moon-crash-2022-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-15T15:36:31.827Z",
+   "sourceTitle": "Moon Crash (2022) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2022,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Moon Crash",
+  "originalYear": 2022,
+  "updatedAt": "2026-12-15T15:37:30.534Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-15T15:37:30.534Z",
+   "tmdbId": 931140,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/931140"
+   ]
+  }
  }
 ]
