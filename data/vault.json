@@ -392417,7 +392417,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-15T14:20:08.763Z"
+   "checkedAt": "2026-12-16T14:51:50.685Z"
   }
  },
  {
@@ -395888,8 +395888,8 @@
   "originalYear": 2026,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-12-16T09:33:15.313Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-16T14:51:50.685Z",
    "tmdbId": 1728047,
    "tmdbType": "movie",
    "evidenceUrls": [
