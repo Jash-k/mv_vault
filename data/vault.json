@@ -395792,5 +395792,136 @@
     "https://www.themoviedb.org/movie/931140"
    ]
   }
+ },
+ {
+  "id": "the-night-mother-return-home-2026",
+  "title": "The Night Mother Return Home",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/the-night-mother-return-home-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114468"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114466"
+   }
+  ],
+  "poster": "",
+  "rating": 0,
+  "tmdbId": 0,
+  "imdbId": "",
+  "addedAt": "2026-12-16T09:33:05.853Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/the-night-mother-return-home-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-16T09:33:03.903Z",
+   "sourceTitle": "The Night Mother Return Home (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "site",
+  "metadataVerification": {
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-16T09:33:15.313Z"
+  }
+ },
+ {
+  "id": "delivery-boy-2026",
+  "title": "Delivery Boy",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/delivery-boy-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114460"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114458"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/5JykVg5yWm5QiFyeEBq3diDmI5.jpg",
+  "rating": 0,
+  "tmdbId": 1728047,
+  "imdbId": "tt35434009",
+  "addedAt": "2026-12-16T09:33:07.916Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/delivery-boy-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-16T09:33:06.020Z",
+   "sourceTitle": "Delivery Boy (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Delivery Boy",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-16T09:33:15.313Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-16T09:33:15.313Z",
+   "tmdbId": 1728047,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1728047"
+   ]
+  }
+ },
+ {
+  "id": "dead-girls-2014",
+  "title": "Dead Girls",
+  "year": 2014,
+  "pageUrl": "https://isaidub.green/movie/dead-girls-2014-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114446"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114450"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/3BftJrkPFn2rawYu15qzyjZMYgl.jpg",
+  "rating": 4,
+  "tmdbId": 294083,
+  "imdbId": "tt3560546",
+  "addedAt": "2026-12-16T09:33:09.886Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/dead-girls-2014-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-16T09:33:08.082Z",
+   "sourceTitle": "Dead Girls (2014) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2014,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Dead Girls",
+  "originalYear": 2014,
+  "updatedAt": "2026-12-16T09:33:15.313Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-16T09:33:15.313Z",
+   "tmdbId": 294083,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/294083"
+   ]
+  }
  }
 ]

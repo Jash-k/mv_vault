@@ -49859,6 +49859,24 @@
    "embeds": 2,
    "kind": "movie",
    "v": 4
+  },
+  "https://isaidub.green/movie/the-night-mother-return-home-2026-tamil-dubbed-movie/": {
+   "at": "2026-12-16T09:33:05.866Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
+  },
+  "https://isaidub.green/movie/delivery-boy-2026-tamil-dubbed-movie/": {
+   "at": "2026-12-16T09:33:07.925Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
+  },
+  "https://isaidub.green/movie/dead-girls-2014-tamil-dubbed-movie/": {
+   "at": "2026-12-16T09:33:09.895Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
   }
  },
  "movies": {},
@@ -51603,7 +51621,8 @@
   "taj-divided-by-blood-movie-2023": "2026-12-09T17:24:04.264Z",
   "sampurna-movie-2022": "2026-12-09T17:24:04.264Z",
   "law-and-order-2026": "2026-12-13T21:57:00.144Z",
-  "appakutty-2026": "2026-12-13T21:57:00.144Z"
+  "appakutty-2026": "2026-12-13T21:57:00.144Z",
+  "the-night-mother-return-home-2026": "2026-12-16T09:33:15.313Z"
  },
  "metadata": {
   "epic-2026": {
@@ -96362,6 +96381,46 @@
    "checkedAt": "2026-12-15T15:37:30.534Z",
    "nextRetryAt": "2027-01-14T15:37:30.534Z",
    "requests": 3
+  },
+  "dead-girls-2014": {
+   "version": 2,
+   "identity": "d13b8146d7cff0850844",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-16T09:33:15.313Z",
+   "nextRetryAt": "2027-01-15T09:33:15.313Z",
+   "requests": 3
+  },
+  "delivery-boy-2026": {
+   "version": 2,
+   "identity": "33d83e4539b9dd9889c3",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-16T09:33:15.313Z",
+   "nextRetryAt": "2027-01-15T09:33:15.313Z",
+   "requests": 4
+  },
+  "the-night-mother-return-home-2026": {
+   "version": 2,
+   "identity": "a0a2b87b76b4c2272dd1",
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "attempts": 1,
+   "checkedAt": "2026-12-16T09:33:15.313Z",
+   "nextRetryAt": "2026-12-16T15:33:15.313Z",
+   "requests": 4,
+   "notes": [
+    {
+     "reason": "no-title-year-match",
+     "type": "movie"
+    },
+    {
+     "reason": "no-title-year-match",
+     "type": "tv"
+    }
+   ]
   }
  }
 }
