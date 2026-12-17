@@ -392632,7 +392632,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-16T14:51:50.685Z"
+   "checkedAt": "2026-12-17T19:58:03.165Z"
   }
  },
  {
@@ -396868,10 +396868,10 @@
     "episode": 8
    }
   ],
-  "poster": "",
-  "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "poster": "https://image.tmdb.org/t/p/w500/pJXpJxK0RZMjXufL9AqG3xxbEOd.jpg",
+  "rating": 6.8,
+  "tmdbId": 238108,
+  "imdbId": "tt21908964",
   "addedAt": "2026-12-17T16:53:09.725Z",
   "seasons": [
    {
@@ -396993,11 +396993,26 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-series",
-  "categorySource": "site",
+  "category": "tamil-dubbed-series",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "tmdbType": "tv",
+  "originalLanguage": "hi",
+  "tmdbTitle": "Call Me Bae",
+  "originalYear": 2024,
+  "updatedAt": "2026-12-17T19:58:03.165Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-season-year",
+   "checkedAt": "2026-12-17T19:58:03.165Z",
+   "tmdbId": 238108,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/238108"
+   ]
   }
  },
  {
@@ -397023,10 +397038,10 @@
     "url": "https://play.onestream.today/stream/page/104474"
    }
   ],
-  "poster": "",
-  "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+  "rating": 1,
+  "tmdbId": 1417487,
+  "imdbId": "tt38354266",
   "addedAt": "2026-12-17T16:53:15.687Z",
   "sourceMetadata": {
    "available": true,
@@ -397037,11 +397052,26 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-movie",
-  "categorySource": "site",
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 1
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "hi",
+  "tmdbTitle": "Chor Nikal Ke Bhaga 2",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-17T19:58:03.165Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-17T19:58:03.165Z",
+   "tmdbId": 1417487,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1417487"
+   ]
   }
  }
 ]

@@ -96015,9 +96015,9 @@
    "identity": "b26c8b52a1200f728864",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 7,
-   "checkedAt": "2026-12-16T14:51:50.685Z",
-   "nextRetryAt": "2026-12-17T14:51:50.685Z",
+   "attempts": 8,
+   "checkedAt": "2026-12-17T19:58:03.165Z",
+   "nextRetryAt": "2026-12-18T19:58:03.165Z",
    "requests": 52,
    "notes": [
     {
@@ -96618,6 +96618,26 @@
      "reason": "source-credits-conflict"
     }
    ]
+  },
+  "chor-nikal-ke-bhaga-2-2026": {
+   "version": 2,
+   "identity": "c3c550774609972174aa",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-17T19:58:03.165Z",
+   "nextRetryAt": "2027-01-16T19:58:03.165Z",
+   "requests": 3
+  },
+  "call-me-bae-2026": {
+   "version": 2,
+   "identity": "02e72d734250a3192960",
+   "status": "matched",
+   "reason": "exact-title-season-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-17T19:58:03.165Z",
+   "nextRetryAt": "2027-01-16T19:58:03.165Z",
+   "requests": 3
   }
  }
 }
