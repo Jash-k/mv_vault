@@ -232065,7 +232065,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-17T01:54:16.405Z"
+   "checkedAt": "2026-12-18T10:03:20.029Z"
   }
  },
  {
@@ -309917,8 +309917,8 @@
   "addedAt": "2026-10-07T20:40:09.558Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "lookup-timeout",
-   "checkedAt": "2026-12-17T01:54:16.405Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-18T10:03:20.028Z"
   }
  },
  {
@@ -310610,7 +310610,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-17T01:54:16.405Z"
+   "checkedAt": "2026-12-18T10:03:20.029Z"
   }
  },
  {
@@ -388278,7 +388278,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-17T01:54:16.405Z"
+   "checkedAt": "2026-12-18T10:03:20.029Z"
   }
  },
  {
