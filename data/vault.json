@@ -397173,5 +397173,146 @@
     "https://www.themoviedb.org/movie/1417487"
    ]
   }
+ },
+ {
+  "id": "infiltrate-2026",
+  "title": "Infiltrate",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/infiltrate-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114534"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114532"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/8Cw8GF9wG63kF8pRRXwOx2kXGt.jpg",
+  "rating": 7.234,
+  "tmdbId": 1472951,
+  "imdbId": "tt29218808",
+  "addedAt": "2026-12-18T00:51:10.253Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/infiltrate-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-18T00:51:08.273Z",
+   "sourceTitle": "Infiltrate (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Infiltrate",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-18T00:51:20.183Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-18T00:51:20.183Z",
+   "tmdbId": 1472951,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1472951"
+   ]
+  }
+ },
+ {
+  "id": "doomsday-avengers-2026",
+  "title": "Doomsday Avengers",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/doomsday-avengers-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114524"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114526"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+  "rating": 0,
+  "tmdbId": 1884240,
+  "imdbId": "tt48310712",
+  "addedAt": "2026-12-18T00:51:12.289Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/doomsday-avengers-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-18T00:51:10.437Z",
+   "sourceTitle": "Doomsday Avengers (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Doomsday Avengers",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-18T00:51:20.183Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-18T00:51:20.183Z",
+   "tmdbId": 1884240,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1884240"
+   ]
+  }
+ },
+ {
+  "id": "avengers-doomsday-2026",
+  "title": "Avengers Doomsday",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/avengers-doomsday-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114516"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114518"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+  "rating": 6.7,
+  "tmdbId": 1003596,
+  "imdbId": "tt21357150",
+  "addedAt": "2026-12-18T00:51:14.283Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/avengers-doomsday-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-18T00:51:12.462Z",
+   "sourceTitle": "Avengers Doomsday (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Avengers: Doomsday",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-18T00:51:20.183Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-18T00:51:20.183Z",
+   "tmdbId": 1003596,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1003596"
+   ]
+  }
  }
 ]

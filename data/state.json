@@ -49958,6 +49958,24 @@
    "embeds": 16,
    "kind": "series",
    "v": 4
+  },
+  "https://isaidub.green/movie/infiltrate-2026-tamil-dubbed-movie/": {
+   "at": "2026-12-18T00:51:10.263Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
+  },
+  "https://isaidub.green/movie/doomsday-avengers-2026-tamil-dubbed-movie/": {
+   "at": "2026-12-18T00:51:12.297Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
+  },
+  "https://isaidub.green/movie/avengers-doomsday-2026-tamil-dubbed-movie/": {
+   "at": "2026-12-18T00:51:14.290Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
   }
  },
  "movies": {},
@@ -96641,6 +96659,36 @@
    "attempts": 1,
    "checkedAt": "2026-12-17T19:58:03.165Z",
    "nextRetryAt": "2027-01-16T19:58:03.165Z",
+   "requests": 3
+  },
+  "avengers-doomsday-2026": {
+   "version": 2,
+   "identity": "73bd813845be7ba50659",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-18T00:51:20.183Z",
+   "nextRetryAt": "2027-01-17T00:51:20.183Z",
+   "requests": 6
+  },
+  "doomsday-avengers-2026": {
+   "version": 2,
+   "identity": "4658e779f1396f88352a",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-18T00:51:20.183Z",
+   "nextRetryAt": "2027-01-17T00:51:20.183Z",
+   "requests": 6
+  },
+  "infiltrate-2026": {
+   "version": 2,
+   "identity": "ec7204d05844d9a9a77b",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-18T00:51:20.183Z",
+   "nextRetryAt": "2027-01-17T00:51:20.183Z",
    "requests": 3
   }
  }
