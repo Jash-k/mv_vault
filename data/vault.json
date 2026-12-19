@@ -396400,7 +396400,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/delivery-boy-2026-tamil-movie/",
-   "fetchedAt": "2026-12-19T08:28:36.334Z",
+   "fetchedAt": "2026-12-19T14:33:03.597Z",
    "sourceTitle": "Delivery Boy (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -397622,6 +397622,94 @@
    "evidenceUrls": [
     "https://www.themoviedb.org/movie/940009"
    ]
+  }
+ },
+ {
+  "id": "love-bite-2026",
+  "title": "Love Bite",
+  "year": 2026,
+  "pageUrl": "https://moviesda36.com/love-bite-2026-tamil-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104595"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104597"
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104594"
+   }
+  ],
+  "poster": "https://moviesda.ski/uploads/posters/love-bite-2026.jpg",
+  "rating": 0,
+  "tmdbId": 0,
+  "imdbId": "",
+  "addedAt": "2026-12-19T14:32:58.160Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://moviesda36.com/love-bite-2026-tamil-movie/",
+   "fetchedAt": "2026-12-19T14:32:54.272Z",
+   "sourceTitle": "Love Bite (2026)",
+   "sourceYear": 2026,
+   "directors": [
+    "Selvin Raj Xavier"
+   ],
+   "cast": [
+    "Santhanam",
+    "Aparna Das",
+    "Anandaraj"
+   ]
+  },
+  "category": "tamil-movie",
+  "categorySource": "site",
+  "sourceOrder": {
+   "year": 2026,
+   "position": 0
+  }
+ },
+ {
+  "id": "killer-2026",
+  "title": "Killer",
+  "year": 2026,
+  "pageUrl": "https://moviesda36.com/killer-2026-tamil-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104586"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104588"
+   }
+  ],
+  "poster": "https://moviesda.ski/uploads/posters/killer-2026.jpg",
+  "rating": 0,
+  "tmdbId": 0,
+  "imdbId": "",
+  "addedAt": "2026-12-19T14:33:02.746Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://moviesda36.com/killer-2026-tamil-movie/",
+   "fetchedAt": "2026-12-19T14:32:58.982Z",
+   "sourceTitle": "Killer (2026)",
+   "sourceYear": 2026,
+   "directors": [
+    "Suku Poorvaaj"
+   ],
+   "cast": [
+    "Jyoti Poorvaj",
+    "Suku Poorvaaj",
+    "Manish Gilada"
+   ]
+  },
+  "category": "tamil-movie",
+  "categorySource": "site",
+  "sourceOrder": {
+   "year": 2026,
+   "position": 1
   }
  }
 ]
