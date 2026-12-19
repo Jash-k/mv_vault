@@ -96765,9 +96765,9 @@
    "identity": "c31f621ea28ab031786c",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 1,
-   "checkedAt": "2026-12-19T17:27:48.770Z",
-   "nextRetryAt": "2026-12-19T18:27:48.770Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-19T19:17:22.622Z",
+   "nextRetryAt": "2026-12-20T01:17:22.622Z",
    "requests": 2,
    "notes": [
     {
