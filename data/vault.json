@@ -8761,7 +8761,7 @@
   "title": "Baby and Baby",
   "year": 2025,
   "category": "tamil-movie",
-  "categorySource": "site",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/baby-and-baby-2025-movie/",
   "embeds": [
    {
@@ -8777,16 +8777,27 @@
     "url": "https://play.onestream.today/stream/page/89554"
    }
   ],
-  "poster": "https://moviezda.net/uploads/posters/baby-and-baby-2025.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/rn2zLW90eooVKuDRt5h8oLZRHwA.jpg",
   "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "tmdbId": 1433161,
+  "imdbId": "tt35124777",
   "addedAt": "2026-09-27T15:12:57.250Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:05.151Z"
-  }
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-20T09:45:11.602Z",
+   "tmdbId": 1433161,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1433161",
+    "https://moviesda.ski/baby-and-baby-2025-movie/"
+   ]
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Baby & Baby",
+  "originalYear": 2025,
+  "updatedAt": "2026-12-20T09:45:11.601Z"
  },
  {
   "id": "bioscope-2025",
@@ -15896,7 +15907,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:15.177Z"
+   "checkedAt": "2026-12-20T09:46:33.218Z"
   }
  },
  {
@@ -24274,7 +24285,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:17.239Z"
+   "checkedAt": "2026-12-20T09:45:20.787Z"
   }
  },
  {
@@ -43445,7 +43456,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:32.552Z"
+   "checkedAt": "2026-12-20T09:45:41.425Z"
   }
  },
  {
@@ -59789,7 +59800,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:45.306Z"
+   "checkedAt": "2026-12-20T09:45:51.928Z"
   }
  },
  {
@@ -79879,7 +79890,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:06.453Z"
+   "checkedAt": "2026-12-20T09:46:24.435Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -124076,7 +124087,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:00.430Z"
+   "checkedAt": "2026-12-20T09:48:12.165Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -136554,7 +136565,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:45.306Z"
+   "checkedAt": "2026-12-20T09:45:51.928Z"
   }
  },
  {
@@ -138192,7 +138203,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:06.453Z"
+   "checkedAt": "2026-12-20T09:46:13.681Z"
   }
  },
  {
@@ -138370,7 +138381,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:06.453Z"
+   "checkedAt": "2026-12-20T09:46:13.681Z"
   }
  },
  {
@@ -141286,7 +141297,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:37.675Z"
+   "checkedAt": "2026-12-20T09:46:48.934Z"
   }
  },
  {
@@ -149557,7 +149568,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:50.532Z"
+   "checkedAt": "2026-12-20T09:47:03.561Z"
   }
  },
  {
@@ -151136,7 +151147,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:40:50.532Z"
+   "checkedAt": "2026-12-20T09:47:03.561Z"
   }
  },
  {
@@ -153265,7 +153276,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:54.404Z"
+   "checkedAt": "2026-12-20T09:47:04.457Z"
   }
  },
  {
@@ -171743,7 +171754,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:13.647Z"
+   "checkedAt": "2026-12-20T09:47:27.060Z"
   }
  },
  {
@@ -173001,7 +173012,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:24.178Z"
+   "checkedAt": "2026-12-20T09:47:39.347Z"
   }
  },
  {
@@ -179079,7 +179090,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:24.178Z"
+   "checkedAt": "2026-12-20T09:47:39.347Z"
   }
  },
  {
@@ -180447,7 +180458,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:42.026Z"
+   "checkedAt": "2026-12-20T09:47:57.229Z"
   }
  },
  {
@@ -181928,7 +181939,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:41:49.241Z"
+   "checkedAt": "2026-12-20T09:47:59.843Z"
   }
  },
  {
@@ -184087,7 +184098,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:00.430Z"
+   "checkedAt": "2026-12-20T09:48:12.165Z"
   }
  },
  {
@@ -186514,7 +186525,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:00.430Z"
+   "checkedAt": "2026-12-20T09:48:25.204Z"
   }
  },
  {
@@ -186759,7 +186770,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:09.539Z"
+   "checkedAt": "2026-12-20T09:48:25.204Z"
   }
  },
  {
@@ -192940,7 +192951,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:32.552Z"
+   "checkedAt": "2026-12-20T09:45:41.424Z"
   }
  },
  {
@@ -193785,7 +193796,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:32.552Z"
+   "checkedAt": "2026-12-20T09:45:41.425Z"
   }
  },
  {
@@ -198201,7 +198212,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:06.453Z"
+   "checkedAt": "2026-12-20T09:46:13.681Z"
   }
  },
  {
@@ -198743,7 +198754,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:15.177Z"
+   "checkedAt": "2026-12-20T09:46:24.435Z"
   }
  },
  {
@@ -200244,7 +200255,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:26.809Z"
+   "checkedAt": "2026-12-20T09:46:33.218Z"
   }
  },
  {
@@ -200272,7 +200283,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:26.809Z"
+   "checkedAt": "2026-12-20T09:46:33.218Z"
   }
  },
  {
@@ -200375,7 +200386,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:40:26.809Z"
+   "checkedAt": "2026-12-20T09:46:33.218Z"
   }
  },
  {
@@ -207287,7 +207298,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:40.382Z"
+   "checkedAt": "2026-12-20T09:47:03.560Z"
   }
  },
  {
@@ -209446,7 +209457,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:50.532Z"
+   "checkedAt": "2026-12-20T09:47:04.457Z"
   }
  },
  {
@@ -209984,7 +209995,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:54.404Z"
+   "checkedAt": "2026-12-20T09:47:04.457Z"
   }
  },
  {
@@ -214863,7 +214874,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:41:08.269Z"
+   "checkedAt": "2026-12-20T09:47:19.272Z"
   }
  },
  {
@@ -221514,7 +221525,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:32.401Z"
+   "checkedAt": "2026-12-20T09:47:46.544Z"
   }
  },
  {
@@ -222162,7 +222173,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:32.401Z"
+   "checkedAt": "2026-12-20T09:47:46.544Z"
   }
  },
  {
@@ -223306,7 +223317,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:41:42.026Z"
+   "checkedAt": "2026-12-20T09:47:57.229Z"
   }
  },
  {
@@ -223829,7 +223840,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:42.026Z"
+   "checkedAt": "2026-12-20T09:47:59.843Z"
   }
  },
  {
@@ -225304,7 +225315,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:49.241Z"
+   "checkedAt": "2026-12-20T09:47:59.843Z"
   }
  },
  {
@@ -232879,7 +232890,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:28.736Z"
+   "checkedAt": "2026-12-20T09:45:37.052Z"
   }
  },
  {
@@ -237413,7 +237424,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:52.883Z"
+   "checkedAt": "2026-12-20T09:46:02.519Z"
   }
  },
  {
@@ -237513,7 +237524,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:39:52.883Z"
+   "checkedAt": "2026-12-20T09:46:02.519Z"
   }
  },
  {
@@ -241637,7 +241648,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:40:37.675Z"
+   "checkedAt": "2026-12-20T09:46:48.934Z"
   }
  },
  {
@@ -242424,7 +242435,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:38:55.622Z"
+   "checkedAt": "2026-12-20T09:45:00.049Z"
   }
  },
  {
@@ -244403,7 +244414,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:40.382Z"
+   "checkedAt": "2026-12-20T09:46:51.746Z"
   }
  },
  {
@@ -248034,7 +248045,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:40:50.532Z"
+   "checkedAt": "2026-12-20T09:47:03.561Z"
   }
  },
  {
@@ -251414,7 +251425,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:54.404Z"
+   "checkedAt": "2026-12-20T09:47:04.457Z"
   }
  },
  {
@@ -253692,7 +253703,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:08.269Z"
+   "checkedAt": "2026-12-20T09:47:19.272Z"
   }
  },
  {
@@ -255931,7 +255942,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:13.647Z"
+   "checkedAt": "2026-12-20T09:47:27.061Z"
   }
  },
  {
@@ -255967,7 +255978,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:41:13.647Z"
+   "checkedAt": "2026-12-20T09:47:27.061Z"
   }
  },
  {
@@ -269116,7 +269127,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:09.539Z"
+   "checkedAt": "2026-12-20T09:48:25.204Z"
   }
  },
  {
@@ -273388,7 +273399,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:39:17.239Z"
+   "checkedAt": "2026-12-20T09:45:20.787Z"
   }
  },
  {
@@ -276117,7 +276128,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:45.306Z"
+   "checkedAt": "2026-12-20T09:45:51.928Z"
   }
  },
  {
@@ -277736,7 +277747,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:39:52.883Z"
+   "checkedAt": "2026-12-20T09:46:02.519Z"
   }
  },
  {
@@ -279286,7 +279297,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:15.177Z"
+   "checkedAt": "2026-12-20T09:46:24.435Z"
   }
  },
  {
@@ -284154,7 +284165,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:40:37.675Z"
+   "checkedAt": "2026-12-20T09:46:48.934Z"
   }
  },
  {
@@ -285009,7 +285020,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:37.675Z"
+   "checkedAt": "2026-12-20T09:46:51.746Z"
   }
  },
  {
@@ -286692,7 +286703,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:40:40.382Z"
+   "checkedAt": "2026-12-20T09:46:51.746Z"
   }
  },
  {
@@ -286800,7 +286811,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:40.382Z"
+   "checkedAt": "2026-12-20T09:46:51.746Z"
   }
  },
  {
@@ -291111,7 +291122,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:40:54.404Z"
+   "checkedAt": "2026-12-20T09:47:19.272Z"
   }
  },
  {
@@ -293577,7 +293588,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:08.269Z"
+   "checkedAt": "2026-12-20T09:47:19.273Z"
   }
  },
  {
@@ -293977,7 +293988,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:08.269Z"
+   "checkedAt": "2026-12-20T09:47:27.060Z"
   }
  },
  {
@@ -295234,7 +295245,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:13.647Z"
+   "checkedAt": "2026-12-20T09:47:39.347Z"
   }
  },
  {
@@ -300848,7 +300859,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:24.178Z"
+   "checkedAt": "2026-12-20T09:47:46.544Z"
   }
  },
  {
@@ -302183,7 +302194,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:32.401Z"
+   "checkedAt": "2026-12-20T09:47:57.229Z"
   }
  },
  {
@@ -304922,7 +304933,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:41:49.241Z"
+   "checkedAt": "2026-12-20T09:48:12.164Z"
   }
  },
  {
@@ -309190,7 +309201,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:09.539Z"
+   "checkedAt": "2026-12-20T09:48:29.214Z"
   }
  },
  {
@@ -312396,7 +312407,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:39:52.883Z"
+   "checkedAt": "2026-12-20T09:46:13.681Z"
   }
  },
  {
@@ -318236,7 +318247,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:42.026Z"
+   "checkedAt": "2026-12-20T09:47:57.229Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -318321,7 +318332,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:38:55.622Z"
+   "checkedAt": "2026-12-20T09:45:00.049Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -322555,7 +322566,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:41:24.178Z"
+   "checkedAt": "2026-12-20T09:47:39.347Z"
   }
  },
  {
@@ -329559,7 +329570,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:41:32.401Z"
+   "checkedAt": "2026-12-20T09:47:46.544Z"
   }
  },
  {
@@ -344633,7 +344644,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:40:15.177Z"
+   "checkedAt": "2026-12-20T09:46:24.435Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -345443,7 +345454,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:45.306Z"
+   "checkedAt": "2026-12-20T09:46:02.519Z"
   }
  },
  {
@@ -347053,7 +347064,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:40:26.809Z"
+   "checkedAt": "2026-12-20T09:46:48.934Z"
   }
  },
  {
@@ -350271,7 +350282,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:41:49.241Z"
+   "checkedAt": "2026-12-20T09:47:59.843Z"
   }
  },
  {
@@ -352326,7 +352337,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:42:00.430Z"
+   "checkedAt": "2026-12-20T09:48:12.165Z"
   }
  },
  {
@@ -353632,7 +353643,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:42:09.539Z"
+   "checkedAt": "2026-12-20T09:48:25.204Z"
   }
  },
  {
@@ -355555,7 +355566,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:38:44.035Z"
+   "checkedAt": "2026-12-20T09:44:46.683Z"
   }
  },
  {
@@ -357032,7 +357043,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:39:05.151Z"
+   "checkedAt": "2026-12-20T09:45:11.602Z"
   }
  },
  {
@@ -358029,7 +358040,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:39:17.239Z"
+   "checkedAt": "2026-12-20T09:45:20.787Z"
   }
  },
  {
@@ -359156,7 +359167,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:38:44.035Z"
+   "checkedAt": "2026-12-20T09:44:46.683Z"
   }
  },
  {
@@ -365602,7 +365613,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:38:44.035Z"
+   "checkedAt": "2026-12-20T09:44:46.683Z"
   }
  },
  {
@@ -366489,7 +366500,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:39:28.736Z"
+   "checkedAt": "2026-12-20T09:45:37.052Z"
   }
  },
  {
@@ -366768,7 +366779,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-19T09:39:28.736Z"
+   "checkedAt": "2026-12-20T09:45:37.052Z"
   }
  },
  {
@@ -368259,7 +368270,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:28.736Z"
+   "checkedAt": "2026-12-20T09:45:41.424Z"
   }
  },
  {
@@ -370965,7 +370976,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:38:55.622Z"
+   "checkedAt": "2026-12-20T09:45:00.049Z"
   }
  },
  {
@@ -371061,7 +371072,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:38:44.035Z"
+   "checkedAt": "2026-12-20T09:45:00.049Z"
   }
  },
  {
@@ -373490,7 +373501,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-19T09:39:32.552Z"
+   "checkedAt": "2026-12-20T09:45:51.928Z"
   }
  },
  {
@@ -378102,7 +378113,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:38:55.622Z"
+   "checkedAt": "2026-12-20T09:45:11.601Z"
   }
  },
  {
@@ -380060,7 +380071,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-credits",
-   "checkedAt": "2026-12-19T09:39:05.151Z"
+   "checkedAt": "2026-12-20T09:45:11.602Z"
   }
  },
  {
@@ -384234,7 +384245,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-19T09:39:05.151Z"
+   "checkedAt": "2026-12-20T09:45:20.787Z"
   }
  },
  {
@@ -384322,7 +384333,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-19T09:39:17.239Z"
+   "checkedAt": "2026-12-20T09:45:37.051Z"
   }
  },
  {
@@ -397726,10 +397737,10 @@
     "url": "https://play.onestream.today/stream/page/104547"
    }
   ],
-  "poster": "",
+  "poster": "https://image.tmdb.org/t/p/w500/fqzTTgJYiUZDylp8LKYcahg98Ty.jpg",
   "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "tmdbId": 1886493,
+  "imdbId": "tt39978615",
   "addedAt": "2026-12-18T19:13:19.302Z",
   "sourceMetadata": {
    "available": true,
@@ -397741,16 +397752,26 @@
    "cast": []
   },
   "category": "tamil-movie",
-  "categorySource": "site",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 3
   },
   "metadataVerification": {
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "checkedAt": "2026-12-19T05:34:53.436Z"
-  }
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-20T09:44:46.683Z",
+   "tmdbId": 1886493,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1886493"
+   ]
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Flag",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-20T09:44:46.683Z"
  },
  {
   "id": "ray-gunn-2026",
@@ -397942,7 +397963,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-19T23:56:37.772Z"
+   "checkedAt": "2026-12-20T09:48:29.215Z"
   }
  },
  {
