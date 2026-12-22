@@ -51805,7 +51805,7 @@
   "ene-repeat-2026": "2026-12-17T06:15:20.615Z",
   "mutiny-2026": "2026-12-21T11:16:15.811Z",
   "pulli-2023": "2026-12-21T15:41:35.467Z",
-  "maria-save-moscow-2021": "2026-12-22T02:48:23.533Z"
+  "maria-save-moscow-2021": "2026-12-22T10:47:24.506Z"
  },
  "metadata": {
   "epic-2026": {
@@ -88476,9 +88476,9 @@
    "identity": "8589f06f7f3fac4ccd51",
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "attempts": 10,
-   "checkedAt": "2026-12-21T06:03:22.062Z",
-   "nextRetryAt": "2026-12-22T06:03:22.062Z",
+   "attempts": 11,
+   "checkedAt": "2026-12-22T10:47:24.506Z",
+   "nextRetryAt": "2026-12-23T10:47:24.506Z",
    "requests": 120,
    "notes": [
     {
@@ -96791,9 +96791,9 @@
    "identity": "c31f621ea28ab031786c",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 4,
-   "checkedAt": "2026-12-21T06:03:22.062Z",
-   "nextRetryAt": "2026-12-22T06:03:22.062Z",
+   "attempts": 5,
+   "checkedAt": "2026-12-22T10:47:24.506Z",
+   "nextRetryAt": "2026-12-23T10:47:24.506Z",
    "requests": 2,
    "notes": [
     {
@@ -96874,9 +96874,9 @@
    "identity": "7f94cf59394fbe842795",
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "attempts": 1,
-   "checkedAt": "2026-12-22T02:48:23.533Z",
-   "nextRetryAt": "2026-12-22T08:48:23.533Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-22T10:47:24.506Z",
+   "nextRetryAt": "2026-12-23T10:47:24.506Z",
    "requests": 4,
    "notes": [
     {
@@ -96908,6 +96908,29 @@
    "checkedAt": "2026-12-22T02:48:23.533Z",
    "nextRetryAt": "2027-01-21T02:48:23.533Z",
    "requests": 3
+  },
+  "police-police-2026": {
+   "version": 2,
+   "identity": "8afc9062285e05542831",
+   "status": "unavailable",
+   "reason": "scoped-search-needs-credits",
+   "attempts": 1,
+   "checkedAt": "2026-12-22T10:47:24.505Z",
+   "nextRetryAt": "2026-12-22T11:47:24.505Z",
+   "requests": 33,
+   "notes": [
+    {
+     "reason": "tv-search-year-scoped",
+     "year": 2026
+    },
+    {
+     "reason": "tv-search-year-scoped",
+     "year": 2026
+    },
+    {
+     "reason": "scoped-search-needs-credits"
+    }
+   ]
   }
  }
 }

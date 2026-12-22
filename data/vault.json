@@ -380931,7 +380931,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-21T06:03:22.062Z"
+   "checkedAt": "2026-12-22T10:47:24.506Z"
   }
  },
  {
@@ -398041,7 +398041,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-21T06:03:22.062Z"
+   "checkedAt": "2026-12-22T10:47:24.506Z"
   }
  },
  {
@@ -398250,7 +398250,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-22T02:48:23.533Z"
+   "checkedAt": "2026-12-22T10:47:24.506Z"
   }
  },
  {
@@ -398434,6 +398434,11 @@
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "metadataVerification": {
+   "status": "unavailable",
+   "reason": "scoped-search-needs-credits",
+   "checkedAt": "2026-12-22T10:47:24.505Z"
   }
  }
 ]
