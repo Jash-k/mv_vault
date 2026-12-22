@@ -52886,9 +52886,9 @@
    "identity": "9b818035e01f91ab9da8",
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "attempts": 26,
-   "checkedAt": "2026-12-21T15:41:34.996Z",
-   "nextRetryAt": "2026-12-22T15:41:34.996Z",
+   "attempts": 27,
+   "checkedAt": "2026-12-22T21:01:44.991Z",
+   "nextRetryAt": "2026-12-23T21:01:44.991Z",
    "requests": 39,
    "notes": [
     {
@@ -53176,9 +53176,9 @@
    "identity": "5463065368f9f0f8e510",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 26,
-   "checkedAt": "2026-12-21T15:41:35.467Z",
-   "nextRetryAt": "2026-12-22T15:41:35.467Z",
+   "attempts": 27,
+   "checkedAt": "2026-12-22T21:01:44.991Z",
+   "nextRetryAt": "2026-12-23T21:01:44.991Z",
    "requests": 2,
    "notes": [
     {
@@ -82820,9 +82820,9 @@
    "identity": "9b1870004d1a58db91c3",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 26,
-   "checkedAt": "2026-12-21T15:41:34.995Z",
-   "nextRetryAt": "2026-12-22T15:41:34.995Z",
+   "attempts": 27,
+   "checkedAt": "2026-12-22T21:01:44.991Z",
+   "nextRetryAt": "2026-12-23T21:01:44.991Z",
    "requests": 58,
    "notes": [
     {
@@ -83982,9 +83982,9 @@
    "identity": "1ede9b61b1f5fd0cc67b",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 24,
-   "checkedAt": "2026-12-21T15:41:34.996Z",
-   "nextRetryAt": "2026-12-22T15:41:34.996Z",
+   "attempts": 25,
+   "checkedAt": "2026-12-22T21:01:44.991Z",
+   "nextRetryAt": "2026-12-23T21:01:44.991Z",
    "requests": 1,
    "notes": [
     {
@@ -96930,15 +96930,11 @@
    "identity": "8afc9062285e05542831",
    "status": "unavailable",
    "reason": "scoped-search-needs-credits",
-   "attempts": 2,
-   "checkedAt": "2026-12-22T14:27:19.240Z",
-   "nextRetryAt": "2026-12-22T20:27:19.240Z",
-   "requests": 33,
+   "attempts": 3,
+   "checkedAt": "2026-12-22T21:01:47.537Z",
+   "nextRetryAt": "2026-12-23T21:01:47.537Z",
+   "requests": 32,
    "notes": [
-    {
-     "reason": "tv-search-year-scoped",
-     "year": 2026
-    },
     {
      "reason": "tv-search-year-scoped",
      "year": 2026
