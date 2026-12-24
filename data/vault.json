@@ -398288,7 +398288,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-21T15:41:35.467Z"
+   "checkedAt": "2026-12-24T20:51:56.226Z"
   }
  },
  {
@@ -398612,7 +398612,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-24T14:16:12.941Z"
+   "checkedAt": "2026-12-24T20:51:56.226Z"
   }
  },
  {
@@ -399007,10 +399007,10 @@
     "url": "https://play.onestream.today/stream/page/104708"
    }
   ],
-  "poster": "https://moviesda.ski/uploads/posters/haiwaan-2026.jpg",
-  "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "poster": "https://image.tmdb.org/t/p/w500/ykXYDPPvoPhTaBeQ90OibCaCOWX.jpg",
+  "rating": 4,
+  "tmdbId": 1475799,
+  "imdbId": "tt32378175",
   "addedAt": "2026-12-24T19:10:37.661Z",
   "sourceMetadata": {
    "available": true,
@@ -399027,11 +399027,27 @@
     "Saiyami Kher"
    ]
   },
-  "category": "tamil-movie",
-  "categorySource": "site",
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "hi",
+  "tmdbTitle": "Haiwaan",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-24T20:51:56.225Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-24T20:51:56.225Z",
+   "tmdbId": 1475799,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1475799",
+    "https://moviesda36.com/haiwaan-2026-tamil-movie/"
+   ]
   }
  }
 ]

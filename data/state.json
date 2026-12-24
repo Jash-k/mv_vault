@@ -51874,7 +51874,7 @@
   "mr-and-mrs-office-2026": "2026-12-21T22:44:28.147Z",
   "ene-repeat-2026": "2026-12-24T06:26:30.374Z",
   "mutiny-2026": "2026-12-24T14:16:12.941Z",
-  "pulli-2023": "2026-12-21T15:41:35.467Z",
+  "pulli-2023": "2026-12-24T20:51:56.226Z",
   "maria-save-moscow-2021": "2026-12-23T10:56:09.257Z"
  },
  "metadata": {
@@ -96885,9 +96885,9 @@
    "identity": "302f65e3afc544f137fb",
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "attempts": 3,
-   "checkedAt": "2026-12-21T15:41:35.467Z",
-   "nextRetryAt": "2026-12-24T15:41:35.467Z",
+   "attempts": 4,
+   "checkedAt": "2026-12-24T20:51:56.226Z",
+   "nextRetryAt": "2026-12-31T20:51:56.226Z",
    "requests": 13,
    "notes": [
     {
@@ -96956,9 +96956,9 @@
    "identity": "15544a757987b6486eed",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 1,
-   "checkedAt": "2026-12-24T14:16:12.941Z",
-   "nextRetryAt": "2026-12-24T15:16:12.941Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T20:51:56.226Z",
+   "nextRetryAt": "2026-12-25T02:51:56.226Z",
    "requests": 62,
    "notes": [
     {
@@ -97042,6 +97042,16 @@
    "checkedAt": "2026-12-24T14:16:12.941Z",
    "nextRetryAt": "2027-01-23T14:16:12.941Z",
    "requests": 3
+  },
+  "haiwaan-2026": {
+   "version": 2,
+   "identity": "a91e63912b806a354fcb",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-24T20:51:56.225Z",
+   "nextRetryAt": "2027-01-23T20:51:56.225Z",
+   "requests": 4
   }
  }
 }
