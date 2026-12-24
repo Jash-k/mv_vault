@@ -6533,7 +6533,7 @@
    "embeds": 1
   },
   "https://moviesda34.com/karuvanam-2024-tamil-movie/": {
-   "at": "2026-12-24T06:16:13.454Z",
+   "at": "2026-12-24T14:07:12.796Z",
    "embeds": 24,
    "kind": "series",
    "v": 4
@@ -10180,7 +10180,7 @@
    "embeds": 2
   },
   "https://moviesda34.com/nadu-center-2025-tamil-movie/": {
-   "at": "2026-12-24T06:24:04.683Z",
+   "at": "2026-12-24T14:15:42.985Z",
    "embeds": 17,
    "kind": "series",
    "v": 4
@@ -11438,7 +11438,7 @@
    "embeds": 3
   },
   "https://moviesda34.com/police-police-2025-tamil-movie/": {
-   "at": "2026-12-24T06:09:13.971Z",
+   "at": "2026-12-24T13:59:31.903Z",
    "embeds": 100,
    "kind": "series",
    "v": 4
@@ -11539,7 +11539,7 @@
    "embeds": 3
   },
   "https://moviesda34.com/parachute-2024-tamil-movie/": {
-   "at": "2026-12-24T06:24:23.925Z",
+   "at": "2026-12-24T14:16:02.072Z",
    "embeds": 5,
    "kind": "series",
    "v": 4
@@ -19059,25 +19059,25 @@
    "kind": "movie"
   },
   "https://moviesda34.com/90s-a-middle-class-biopic-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:18:23.183Z",
+   "at": "2026-12-24T14:09:31.354Z",
    "embeds": 6,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/air-all-india-rankers-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:20:24.654Z",
+   "at": "2026-12-24T14:11:33.700Z",
    "embeds": 7,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/mrs-deshpande-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:22:56.486Z",
+   "at": "2026-12-24T14:14:28.565Z",
    "embeds": 6,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/pharma-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:22:39.554Z",
+   "at": "2026-12-24T14:14:10.327Z",
    "embeds": 8,
    "kind": "series",
    "v": 4
@@ -19089,19 +19089,22 @@
    "v": 4
   },
   "https://moviesda34.com/heartiley-battery-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:24:42.226Z",
-   "embeds": 6,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-24T14:16:06.998Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-24T15:46:06.998Z",
+   "lastError": "series walk paused by budget; retry required"
   },
   "https://moviesda34.com/lbw-love-beyond-wicket-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:05:54.309Z",
+   "at": "2026-12-24T13:56:01.703Z",
    "embeds": 120,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/dhoolpet-police-station-2025-tamil-web-series/": {
-   "at": "2026-12-24T06:10:39.296Z",
+   "at": "2026-12-24T14:01:08.513Z",
    "embeds": 50,
    "kind": "series",
    "v": 4
@@ -19165,7 +19168,7 @@
    "v": 4
   },
   "https://moviesda34.com/bigg-boss-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:14:51.767Z",
+   "at": "2026-12-24T14:05:41.526Z",
    "embeds": 104,
    "kind": "series",
    "v": 4
@@ -49203,7 +49206,7 @@
    "v": 4
   },
   "https://moviesda34.com/manglik-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:23:32.070Z",
+   "at": "2026-12-24T14:15:05.913Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
@@ -49475,7 +49478,7 @@
    "v": 3
   },
   "https://moviesda34.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:22:18.891Z",
+   "at": "2026-12-24T14:13:44.969Z",
    "embeds": 41,
    "kind": "series",
    "v": 4
@@ -49493,7 +49496,7 @@
    "v": 4
   },
   "https://moviesda34.com/octopus-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:21:01.864Z",
+   "at": "2026-12-24T14:12:18.156Z",
    "embeds": 14,
    "kind": "series",
    "v": 4
@@ -49511,25 +49514,25 @@
    "v": 3
   },
   "https://moviesda36.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:22:18.891Z",
+   "at": "2026-12-24T14:13:44.969Z",
    "embeds": 41,
    "kind": "series",
    "v": 4
   },
   "https://moviesda36.com/octopus-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:21:01.864Z",
+   "at": "2026-12-24T14:12:18.156Z",
    "embeds": 14,
    "kind": "series",
    "v": 4
   },
   "https://moviesda36.com/raathiri-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:20:00.826Z",
+   "at": "2026-12-24T14:11:11.457Z",
    "embeds": 8,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/raathiri-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:20:00.826Z",
+   "at": "2026-12-24T14:11:11.457Z",
    "embeds": 8,
    "kind": "series",
    "v": 4
@@ -49553,7 +49556,7 @@
    "v": 4
   },
   "https://moviesda34.com/dhai-chaal-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:19:29.013Z",
+   "at": "2026-12-24T14:10:37.571Z",
    "embeds": 32,
    "kind": "series",
    "v": 4
@@ -49572,19 +49575,19 @@
    "v": 4
   },
   "https://moviesda34.com/melbourne-mates-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:18:05.363Z",
+   "at": "2026-12-24T14:09:11.672Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
   },
   "https://moviesda36.com/bloodlines-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:17:29.699Z",
+   "at": "2026-12-24T14:08:33.998Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/bloodlines-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:17:29.699Z",
+   "at": "2026-12-24T14:08:33.998Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
@@ -49638,7 +49641,7 @@
    "v": 4
   },
   "https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:16:55.031Z",
+   "at": "2026-12-24T14:07:55.897Z",
    "embeds": 14,
    "kind": "series",
    "v": 4
@@ -49665,7 +49668,7 @@
    "incomplete": false
   },
   "https://moviesda36.com/o-saathi-re-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:15:24.319Z",
+   "at": "2026-12-24T14:06:19.962Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
@@ -49678,7 +49681,7 @@
    "incomplete": false
   },
   "https://moviesda34.com/o-saathi-re-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:15:24.319Z",
+   "at": "2026-12-24T14:06:19.962Z",
    "embeds": 12,
    "kind": "series",
    "v": 4
@@ -49853,7 +49856,7 @@
    "v": 4
   },
   "https://moviesda34.com/kireedam-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:11:59.453Z",
+   "at": "2026-12-24T14:02:36.911Z",
    "embeds": 10,
    "kind": "series",
    "v": 4
@@ -49946,7 +49949,7 @@
    "v": 4
   },
   "https://moviesda36.com/call-me-bae-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:11:21.400Z",
+   "at": "2026-12-24T14:01:57.118Z",
    "embeds": 16,
    "kind": "series",
    "v": 4
@@ -49959,7 +49962,7 @@
    "incomplete": false
   },
   "https://moviesda34.com/call-me-bae-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:11:21.400Z",
+   "at": "2026-12-24T14:01:57.118Z",
    "embeds": 16,
    "kind": "series",
    "v": 4
@@ -50054,13 +50057,13 @@
    "v": 4
   },
   "https://moviesda36.com/police-police-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:06:25.473Z",
+   "at": "2026-12-24T13:56:35.755Z",
    "embeds": 8,
    "kind": "series",
    "v": 4
   },
   "https://moviesda34.com/police-police-2026-tamil-web-series/": {
-   "at": "2026-12-24T06:06:25.473Z",
+   "at": "2026-12-24T13:56:35.755Z",
    "embeds": 8,
    "kind": "series",
    "v": 4
@@ -51863,7 +51866,7 @@
   "reminiscence-2021": "2026-12-21T15:41:34.995Z",
   "mr-and-mrs-office-2026": "2026-12-21T22:44:28.147Z",
   "ene-repeat-2026": "2026-12-24T06:26:30.374Z",
-  "mutiny-2026": "2026-12-21T11:16:15.811Z",
+  "mutiny-2026": "2026-12-24T14:16:12.941Z",
   "pulli-2023": "2026-12-21T15:41:35.467Z",
   "maria-save-moscow-2021": "2026-12-23T10:56:09.257Z"
  },
@@ -61929,10 +61932,10 @@
    "identity": "7c5a0b60bd2f2972dcf3",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:37:09.932Z",
-   "nextRetryAt": "2026-12-24T13:37:09.932Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.345Z",
+   "nextRetryAt": "2027-01-23T14:16:24.345Z",
+   "requests": 1
   },
   "rudra-and-return-of-king-makoonga-2024": {
    "version": 2,
@@ -69711,10 +69714,10 @@
    "identity": "68930c0e85486d8df35d",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:38:24.952Z",
-   "nextRetryAt": "2026-12-24T13:38:24.952Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.550Z",
+   "nextRetryAt": "2027-01-23T14:16:24.550Z",
+   "requests": 1
   },
   "back-to-the-future-1-1985": {
    "version": 2,
@@ -78239,10 +78242,10 @@
    "identity": "df4bb20edc235ec9fc80",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:38:12.738Z",
-   "nextRetryAt": "2026-12-24T13:38:12.738Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.550Z",
+   "nextRetryAt": "2027-01-23T14:16:24.550Z",
+   "requests": 1
   },
   "thunder-3-2026": {
    "version": 2,
@@ -78309,10 +78312,10 @@
    "identity": "5649f44bee6378cf7d54",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:38:43.153Z",
-   "nextRetryAt": "2026-12-24T13:38:43.153Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.639Z",
+   "nextRetryAt": "2027-01-23T14:16:24.639Z",
+   "requests": 1
   },
   "nishaanchi-2025": {
    "version": 2,
@@ -78455,10 +78458,10 @@
    "identity": "29c4b9135c17d85f6d71",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:37:59.962Z",
-   "nextRetryAt": "2026-12-24T13:37:59.962Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.550Z",
+   "nextRetryAt": "2027-01-23T14:16:24.550Z",
+   "requests": 1
   },
   "its-a-medical-miracle-2026": {
    "version": 2,
@@ -78475,10 +78478,10 @@
    "identity": "48c062789cb152b345b1",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:37:58.683Z",
-   "nextRetryAt": "2026-12-24T13:37:58.683Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.345Z",
+   "nextRetryAt": "2027-01-23T14:16:24.345Z",
+   "requests": 1
   },
   "dhoomakethu-2026": {
    "version": 2,
@@ -78809,10 +78812,10 @@
    "identity": "ba83facc5a2f19d7ff36",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:37:59.962Z",
-   "nextRetryAt": "2026-12-24T13:37:59.962Z",
-   "requests": 2
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.550Z",
+   "nextRetryAt": "2027-01-23T14:16:24.550Z",
+   "requests": 1
   },
   "avarachan-and-sons-2026": {
    "version": 2,
@@ -79103,9 +79106,9 @@
    "identity": "fa28996adce011cda170",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:35:57.089Z",
-   "nextRetryAt": "2026-12-24T13:35:57.089Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:23.948Z",
+   "nextRetryAt": "2027-01-23T14:16:23.948Z",
    "requests": 1
   },
   "1920-evil-returns-2012": {
@@ -79166,9 +79169,9 @@
    "identity": "d38d270c4723249ac204",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:06.940Z",
-   "nextRetryAt": "2026-12-24T13:36:06.940Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:23.948Z",
+   "nextRetryAt": "2027-01-23T14:16:23.948Z",
    "requests": 1
   },
   "50-first-dates-2004": {
@@ -79206,9 +79209,9 @@
    "identity": "a2747c3fc57de179626a",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:08.445Z",
-   "nextRetryAt": "2026-12-24T13:36:08.445Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:23.948Z",
+   "nextRetryAt": "2027-01-23T14:16:23.948Z",
    "requests": 1
   },
   "40-days-and-nights-2012": {
@@ -79246,9 +79249,9 @@
    "identity": "03d5588445ce6543757e",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:15.632Z",
-   "nextRetryAt": "2026-12-24T13:36:15.632Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.159Z",
+   "nextRetryAt": "2027-01-23T14:16:24.159Z",
    "requests": 1
   },
   "90-minutes-in-heaven-2015": {
@@ -79313,9 +79316,9 @@
    "identity": "67977aeff826321c0ed5",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:22.274Z",
-   "nextRetryAt": "2026-12-24T13:36:22.274Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.159Z",
+   "nextRetryAt": "2027-01-23T14:16:24.159Z",
    "requests": 1
   },
   "power-rangers-movie-2017": {
@@ -79377,9 +79380,9 @@
    "identity": "00f36cc8054b7861164d",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:24.975Z",
-   "nextRetryAt": "2026-12-24T13:36:24.975Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.160Z",
+   "nextRetryAt": "2027-01-23T14:16:24.160Z",
    "requests": 1
   },
   "365-repeat-the-year-2020": {
@@ -79417,9 +79420,9 @@
    "identity": "e6df7e97767be092c414",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:34.292Z",
-   "nextRetryAt": "2026-12-24T13:36:34.292Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.160Z",
+   "nextRetryAt": "2027-01-23T14:16:24.160Z",
    "requests": 1
   },
   "6-hours-away-2024": {
@@ -79447,9 +79450,9 @@
    "identity": "26c0000a7efd92f6d00b",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:35.700Z",
-   "nextRetryAt": "2026-12-24T13:36:35.700Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.252Z",
+   "nextRetryAt": "2027-01-23T14:16:24.252Z",
    "requests": 1
   },
   "28-years-later-2025": {
@@ -79541,9 +79544,9 @@
    "identity": "aaff5097eb6492875e9d",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:45.356Z",
-   "nextRetryAt": "2026-12-24T13:36:45.356Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.252Z",
+   "nextRetryAt": "2027-01-23T14:16:24.252Z",
    "requests": 1
   },
   "fear-the-walking-dead": {
@@ -79601,9 +79604,9 @@
    "identity": "08010201e42fa874bd7f",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:54.680Z",
-   "nextRetryAt": "2026-12-24T13:36:54.680Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.252Z",
+   "nextRetryAt": "2027-01-23T14:16:24.252Z",
    "requests": 1
   },
   "cult-2026": {
@@ -79643,9 +79646,9 @@
    "identity": "4efa5093342bd2311ab5",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:57.128Z",
-   "nextRetryAt": "2026-12-24T13:36:57.128Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.252Z",
+   "nextRetryAt": "2027-01-23T14:16:24.252Z",
    "requests": 1
   },
   "the-grandmaster-2026": {
@@ -79653,9 +79656,9 @@
    "identity": "29b1cf6e1ffa32a5cfac",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:36:59.617Z",
-   "nextRetryAt": "2026-12-24T13:36:59.617Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.345Z",
+   "nextRetryAt": "2027-01-23T14:16:24.345Z",
    "requests": 1
   },
   "tula-pahta-2026": {
@@ -79663,9 +79666,9 @@
    "identity": "1625dabc2217a024e840",
    "status": "matched",
    "reason": "stored-id",
-   "attempts": 1,
-   "checkedAt": "2026-11-24T13:37:00.771Z",
-   "nextRetryAt": "2026-12-24T13:37:00.771Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-24T14:16:24.345Z",
+   "nextRetryAt": "2027-01-23T14:16:24.345Z",
    "requests": 1
   },
   "avatar-the-last-airbender-2026": {
@@ -88522,9 +88525,9 @@
    "identity": "8589f06f7f3fac4ccd51",
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "attempts": 12,
-   "checkedAt": "2026-12-23T10:56:09.257Z",
-   "nextRetryAt": "2026-12-24T10:56:09.257Z",
+   "attempts": 13,
+   "checkedAt": "2026-12-24T14:16:23.948Z",
+   "nextRetryAt": "2026-12-25T14:16:23.948Z",
    "requests": 120,
    "notes": [
     {
@@ -96823,9 +96826,9 @@
    "identity": "c31f621ea28ab031786c",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 6,
-   "checkedAt": "2026-12-23T10:55:58.061Z",
-   "nextRetryAt": "2026-12-24T10:55:58.061Z",
+   "attempts": 7,
+   "checkedAt": "2026-12-24T14:16:12.941Z",
+   "nextRetryAt": "2026-12-25T14:16:12.941Z",
    "requests": 2,
    "notes": [
     {
@@ -96854,9 +96857,9 @@
    "identity": "9970f88d7b628579d7cc",
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "attempts": 3,
-   "checkedAt": "2026-12-21T11:16:15.811Z",
-   "nextRetryAt": "2026-12-24T11:16:15.811Z",
+   "attempts": 4,
+   "checkedAt": "2026-12-24T14:16:12.941Z",
+   "nextRetryAt": "2026-12-31T14:16:12.941Z",
    "requests": 17,
    "notes": [
     {
@@ -96943,13 +96946,13 @@
   },
   "police-police-2026": {
    "version": 2,
-   "identity": "8afc9062285e05542831",
+   "identity": "15544a757987b6486eed",
    "status": "unavailable",
-   "reason": "scoped-search-needs-credits",
-   "attempts": 4,
-   "checkedAt": "2026-12-24T00:28:58.549Z",
-   "nextRetryAt": "2026-12-25T00:28:58.549Z",
-   "requests": 32,
+   "reason": "scoped-search-needs-review",
+   "attempts": 1,
+   "checkedAt": "2026-12-24T14:16:12.941Z",
+   "nextRetryAt": "2026-12-24T15:16:12.941Z",
+   "requests": 62,
    "notes": [
     {
      "reason": "tv-search-year-scoped",
@@ -96957,6 +96960,9 @@
     },
     {
      "reason": "scoped-search-needs-credits"
+    },
+    {
+     "reason": "scoped-search-needs-review"
     }
    ]
   },
@@ -97018,6 +97024,16 @@
    "attempts": 1,
    "checkedAt": "2026-12-24T06:26:30.374Z",
    "nextRetryAt": "2027-01-23T06:26:30.374Z",
+   "requests": 3
+  },
+  "chitukurinji-2026": {
+   "version": 2,
+   "identity": "8853245f38eed9334930",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-24T14:16:12.941Z",
+   "nextRetryAt": "2027-01-23T14:16:12.941Z",
    "requests": 3
   }
  }
