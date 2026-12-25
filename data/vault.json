@@ -2626,7 +2626,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:30.552Z"
+   "checkedAt": "2026-12-25T14:09:31.038Z"
   }
  },
  {
@@ -3083,7 +3083,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:40.094Z"
+   "checkedAt": "2026-12-25T14:11:04.076Z"
   }
  },
  {
@@ -3136,7 +3136,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:40.094Z"
+   "checkedAt": "2026-12-25T14:11:04.075Z"
   }
  },
  {
@@ -3354,7 +3354,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:42.956Z"
+   "checkedAt": "2026-12-25T14:11:06.945Z"
   }
  },
  {
@@ -3491,7 +3491,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:32.832Z"
+   "checkedAt": "2026-12-25T14:09:33.901Z"
   }
  },
  {
@@ -3897,7 +3897,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:42.956Z"
+   "checkedAt": "2026-12-25T14:11:06.945Z"
   }
  },
  {
@@ -4324,7 +4324,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:42.956Z"
+   "checkedAt": "2026-12-25T14:11:09.744Z"
   }
  },
  {
@@ -4741,7 +4741,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:30.552Z"
+   "checkedAt": "2026-12-25T14:09:31.038Z"
   }
  },
  {
@@ -5031,7 +5031,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:36.316Z"
+   "checkedAt": "2026-12-25T14:11:01.128Z"
   }
  },
  {
@@ -5113,7 +5113,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:30.552Z"
+   "checkedAt": "2026-12-25T14:09:33.901Z"
   }
  },
  {
@@ -5595,7 +5595,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:42.956Z"
+   "checkedAt": "2026-12-25T14:11:06.945Z"
   }
  },
  {
@@ -5785,7 +5785,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:40.094Z"
+   "checkedAt": "2026-12-25T14:11:06.945Z"
   }
  },
  {
@@ -5813,7 +5813,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:30.552Z"
+   "checkedAt": "2026-12-25T14:09:31.038Z"
   }
  },
  {
@@ -5841,7 +5841,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:28.578Z"
+   "checkedAt": "2026-12-25T14:09:28.200Z"
   }
  },
  {
@@ -6058,7 +6058,7 @@
   "title": "Ambasamudram Ambani",
   "year": 2010,
   "category": "tamil-movie",
-  "categorySource": "site",
+  "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/ambasamudram-ambani-2010-movie/",
   "embeds": [
    {
@@ -6070,16 +6070,27 @@
     "url": "https://play.onestream.today/stream/page/58287"
    }
   ],
-  "poster": "https://moviezda.net/uploads/posters/ambasamudram-ambani-2010.jpg",
-  "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "poster": "https://image.tmdb.org/t/p/w500/hPzfgv8khBhHLbRXPQBM3xeOAAZ.jpg",
+  "rating": 7,
+  "tmdbId": 99105,
+  "imdbId": "tt4317606",
   "addedAt": "2026-09-27T14:50:23.660Z",
   "metadataVerification": {
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:40.094Z"
-  }
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-25T14:11:04.075Z",
+   "tmdbId": 99105,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/99105",
+    "https://moviesda.ski/ambasamudram-ambani-2010-movie/"
+   ]
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Ambasamudram Ambani",
+  "originalYear": 2010,
+  "updatedAt": "2026-12-25T14:11:04.075Z"
  },
  {
   "id": "aayirathil-oruvan-2010",
@@ -6151,7 +6162,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:44.810Z"
+   "checkedAt": "2026-12-25T14:11:09.744Z"
   }
  },
  {
@@ -7953,7 +7964,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:32.833Z"
+   "checkedAt": "2026-12-25T14:09:33.901Z"
   }
  },
  {
@@ -7985,7 +7996,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:44.810Z"
+   "checkedAt": "2026-12-25T14:11:09.744Z"
   }
  },
  {
@@ -8094,7 +8105,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:32.833Z"
+   "checkedAt": "2026-12-25T14:09:33.901Z"
   }
  },
  {
@@ -8664,7 +8675,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:34.760Z"
+   "checkedAt": "2026-12-25T14:09:36.814Z"
   }
  },
  {
@@ -9343,7 +9354,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:34.760Z"
+   "checkedAt": "2026-12-25T14:09:36.814Z"
   }
  },
  {
@@ -9371,7 +9382,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:32.833Z"
+   "checkedAt": "2026-12-25T14:09:36.813Z"
   }
  },
  {
@@ -9656,7 +9667,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:44.810Z"
+   "checkedAt": "2026-12-25T14:11:12.586Z"
   }
  },
  {
@@ -9742,7 +9753,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:44.810Z"
+   "checkedAt": "2026-12-25T14:11:09.744Z"
   }
  },
  {
@@ -9808,7 +9819,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:38.224Z"
+   "checkedAt": "2026-12-25T14:09:39.875Z"
   }
  },
  {
@@ -10144,7 +10155,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:34.760Z"
+   "checkedAt": "2026-12-25T14:09:36.814Z"
   }
  },
  {
@@ -10256,7 +10267,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:34.761Z"
+   "checkedAt": "2026-12-25T14:09:39.875Z"
   }
  },
  {
@@ -12075,7 +12086,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:47.698Z"
+   "checkedAt": "2026-12-25T14:11:12.586Z"
   }
  },
  {
@@ -12170,7 +12181,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:47.698Z"
+   "checkedAt": "2026-12-25T14:11:12.586Z"
   }
  },
  {
@@ -12581,7 +12592,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:38.224Z"
+   "checkedAt": "2026-12-25T14:09:39.875Z"
   }
  },
  {
@@ -12674,7 +12685,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:38.224Z"
+   "checkedAt": "2026-12-25T14:09:42.767Z"
   }
  },
  {
@@ -13041,7 +13052,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:47.698Z"
+   "checkedAt": "2026-12-25T14:11:12.586Z"
   }
  },
  {
@@ -13103,7 +13114,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:40.549Z"
+   "checkedAt": "2026-12-25T14:09:42.767Z"
   }
  },
  {
@@ -13834,7 +13845,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:38.224Z"
+   "checkedAt": "2026-12-25T14:09:39.875Z"
   }
  },
  {
@@ -15817,7 +15828,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:49.573Z"
+   "checkedAt": "2026-12-25T14:11:15.393Z"
   }
  },
  {
@@ -15874,7 +15885,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:47.698Z"
+   "checkedAt": "2026-12-25T14:11:15.393Z"
   }
  },
  {
@@ -16152,7 +16163,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:49.573Z"
+   "checkedAt": "2026-12-25T14:11:15.393Z"
   }
  },
  {
@@ -17149,7 +17160,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:40.549Z"
+   "checkedAt": "2026-12-25T14:09:42.767Z"
   }
  },
  {
@@ -17256,7 +17267,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:49.573Z"
+   "checkedAt": "2026-12-25T14:11:15.393Z"
   }
  },
  {
@@ -18428,7 +18439,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:40.549Z"
+   "checkedAt": "2026-12-25T14:09:45.674Z"
   }
  },
  {
@@ -18696,7 +18707,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:40.549Z"
+   "checkedAt": "2026-12-25T14:09:42.767Z"
   }
  },
  {
@@ -18779,7 +18790,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:43.064Z"
+   "checkedAt": "2026-12-25T14:09:45.674Z"
   }
  },
  {
@@ -19098,7 +19109,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:52.179Z"
+   "checkedAt": "2026-12-25T14:11:18.030Z"
   }
  },
  {
@@ -19494,7 +19505,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:52.179Z"
+   "checkedAt": "2026-12-25T14:11:18.030Z"
   }
  },
  {
@@ -19784,7 +19795,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:52.179Z"
+   "checkedAt": "2026-12-25T14:11:18.030Z"
   }
  },
  {
@@ -19936,7 +19947,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:49.573Z"
+   "checkedAt": "2026-12-25T14:11:18.030Z"
   }
  },
  {
@@ -20495,7 +20506,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:43.064Z"
+   "checkedAt": "2026-12-25T14:09:45.674Z"
   }
  },
  {
@@ -21951,7 +21962,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:58.204Z"
+   "checkedAt": "2026-12-25T14:11:24.982Z"
   }
  },
  {
@@ -22025,7 +22036,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:58.204Z"
+   "checkedAt": "2026-12-25T14:11:24.982Z"
   }
  },
  {
@@ -22997,7 +23008,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:52.179Z"
+   "checkedAt": "2026-12-25T14:11:24.982Z"
   }
  },
  {
@@ -24989,7 +25000,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:43.064Z"
+   "checkedAt": "2026-12-25T14:09:45.674Z"
   }
  },
  {
@@ -25480,7 +25491,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:00.511Z"
+   "checkedAt": "2026-12-25T14:11:27.904Z"
   }
  },
  {
@@ -25508,7 +25519,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:03.201Z"
+   "checkedAt": "2026-12-25T14:11:30.888Z"
   }
  },
  {
@@ -25721,7 +25732,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:43.064Z"
+   "checkedAt": "2026-12-25T14:09:48.506Z"
   }
  },
  {
@@ -26050,7 +26061,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:00.511Z"
+   "checkedAt": "2026-12-25T14:11:27.904Z"
   }
  },
  {
@@ -26163,7 +26174,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:58.204Z"
+   "checkedAt": "2026-12-25T14:11:27.904Z"
   }
  },
  {
@@ -26335,7 +26346,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:00.511Z"
+   "checkedAt": "2026-12-25T14:11:30.888Z"
   }
  },
  {
@@ -26363,7 +26374,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:00.511Z"
+   "checkedAt": "2026-12-25T14:11:27.904Z"
   }
  },
  {
@@ -26532,7 +26543,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:58.204Z"
+   "checkedAt": "2026-12-25T14:11:24.982Z"
   }
  },
  {
@@ -27055,7 +27066,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:45.648Z"
+   "checkedAt": "2026-12-25T14:09:48.506Z"
   }
  },
  {
@@ -27145,7 +27156,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:03.201Z"
+   "checkedAt": "2026-12-25T14:11:30.888Z"
   }
  },
  {
@@ -27426,7 +27437,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:45.648Z"
+   "checkedAt": "2026-12-25T14:09:48.506Z"
   }
  },
  {
@@ -28130,7 +28141,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:45.648Z"
+   "checkedAt": "2026-12-25T14:09:48.506Z"
   }
  },
  {
@@ -28574,7 +28585,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:47.419Z"
+   "checkedAt": "2026-12-25T14:09:51.206Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -29658,7 +29669,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:06.168Z"
+   "checkedAt": "2026-12-25T14:11:33.948Z"
   }
  },
  {
@@ -29838,7 +29849,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:06.168Z"
+   "checkedAt": "2026-12-25T14:11:36.660Z"
   }
  },
  {
@@ -30975,7 +30986,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:06.168Z"
+   "checkedAt": "2026-12-25T14:11:33.948Z"
   }
  },
  {
@@ -31167,7 +31178,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:51.611Z"
+   "checkedAt": "2026-12-25T14:09:56.924Z"
   }
  },
  {
@@ -32067,7 +32078,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:47.419Z"
+   "checkedAt": "2026-12-25T14:09:51.206Z"
   }
  },
  {
@@ -32800,7 +32811,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:47.419Z"
+   "checkedAt": "2026-12-25T14:09:51.206Z"
   }
  },
  {
@@ -33330,7 +33341,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:10:06.167Z"
+   "checkedAt": "2026-12-25T14:11:33.948Z"
   }
  },
  {
@@ -33424,7 +33435,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:45.648Z"
+   "checkedAt": "2026-12-25T14:09:51.206Z"
   }
  },
  {
@@ -33631,7 +33642,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:49.286Z"
+   "checkedAt": "2026-12-25T14:09:56.923Z"
   }
  },
  {
@@ -33821,7 +33832,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:10:03.201Z"
+   "checkedAt": "2026-12-25T14:11:33.948Z"
   }
  },
  {
@@ -34444,7 +34455,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:49.286Z"
+   "checkedAt": "2026-12-25T14:09:54.004Z"
   }
  },
  {
@@ -35393,7 +35404,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:49.286Z"
+   "checkedAt": "2026-12-25T14:09:54.004Z"
   }
  },
  {
@@ -35429,7 +35440,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:49.286Z"
+   "checkedAt": "2026-12-25T14:09:54.004Z"
   }
  },
  {
@@ -35566,7 +35577,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:47.419Z"
+   "checkedAt": "2026-12-25T14:09:54.004Z"
   }
  },
  {
@@ -36715,7 +36726,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:51.611Z"
+   "checkedAt": "2026-12-25T14:09:56.924Z"
   }
  },
  {
@@ -37328,7 +37339,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:51.611Z"
+   "checkedAt": "2026-12-25T14:09:56.924Z"
   }
  },
  {
@@ -37767,7 +37778,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:51.611Z"
+   "checkedAt": "2026-12-25T14:09:59.685Z"
   }
  },
  {
@@ -40150,7 +40161,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:59.142Z"
+   "checkedAt": "2026-12-25T14:10:05.379Z"
   }
  },
  {
@@ -42052,7 +42063,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:54.426Z"
+   "checkedAt": "2026-12-25T14:09:59.686Z"
   }
  },
  {
@@ -42102,7 +42113,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:59.142Z"
+   "checkedAt": "2026-12-25T14:10:05.379Z"
   }
  },
  {
@@ -42180,7 +42191,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:54.426Z"
+   "checkedAt": "2026-12-25T14:09:59.686Z"
   }
  },
  {
@@ -42341,7 +42352,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:57.216Z"
+   "checkedAt": "2026-12-25T14:10:02.623Z"
   }
  },
  {
@@ -42523,7 +42534,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:59.142Z"
+   "checkedAt": "2026-12-25T14:10:05.379Z"
   }
  },
  {
@@ -43270,7 +43281,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:57.216Z"
+   "checkedAt": "2026-12-25T14:10:05.379Z"
   }
  },
  {
@@ -44304,7 +44315,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:57.216Z"
+   "checkedAt": "2026-12-25T14:10:02.623Z"
   }
  },
  {
@@ -44677,7 +44688,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:54.426Z"
+   "checkedAt": "2026-12-25T14:10:02.623Z"
   }
  },
  {
@@ -45378,7 +45389,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:54.426Z"
+   "checkedAt": "2026-12-25T14:09:59.686Z"
   }
  },
  {
@@ -45431,7 +45442,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:57.216Z"
+   "checkedAt": "2026-12-25T14:10:02.623Z"
   }
  },
  {
@@ -46882,7 +46893,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:00.953Z"
+   "checkedAt": "2026-12-25T14:10:08.194Z"
   }
  },
  {
@@ -46940,7 +46951,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:00.952Z"
+   "checkedAt": "2026-12-25T14:10:08.194Z"
   }
  },
  {
@@ -48213,7 +48224,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:59.142Z"
+   "checkedAt": "2026-12-25T14:10:08.194Z"
   }
  },
  {
@@ -50818,7 +50829,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:00.953Z"
+   "checkedAt": "2026-12-25T14:10:11.088Z"
   }
  },
  {
@@ -50867,7 +50878,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:03.011Z"
+   "checkedAt": "2026-12-25T14:10:11.088Z"
   }
  },
  {
@@ -52063,7 +52074,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:03.011Z"
+   "checkedAt": "2026-12-25T14:10:11.088Z"
   }
  },
  {
@@ -52319,7 +52330,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:04.741Z"
+   "checkedAt": "2026-12-25T14:10:13.859Z"
   }
  },
  {
@@ -53384,7 +53395,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:04.741Z"
+   "checkedAt": "2026-12-25T14:10:13.859Z"
   }
  },
  {
@@ -54816,7 +54827,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:03.011Z"
+   "checkedAt": "2026-12-25T14:10:13.859Z"
   }
  },
  {
@@ -55436,7 +55447,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:04.741Z"
+   "checkedAt": "2026-12-25T14:10:23.143Z"
   }
  },
  {
@@ -56120,7 +56131,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:03.011Z"
+   "checkedAt": "2026-12-25T14:10:11.088Z"
   }
  },
  {
@@ -56691,7 +56702,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:04.741Z"
+   "checkedAt": "2026-12-25T14:10:13.859Z"
   }
  },
  {
@@ -57989,7 +58000,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:15.896Z"
+   "checkedAt": "2026-12-25T14:10:31.415Z"
   }
  },
  {
@@ -58564,7 +58575,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:10.660Z"
+   "checkedAt": "2026-12-25T14:10:31.415Z"
   }
  },
  {
@@ -58646,7 +58657,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:10.660Z"
+   "checkedAt": "2026-12-25T14:10:23.144Z"
   }
  },
  {
@@ -59015,7 +59026,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:15.895Z"
+   "checkedAt": "2026-12-25T14:10:31.415Z"
   }
  },
  {
@@ -59851,7 +59862,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:10.660Z"
+   "checkedAt": "2026-12-25T14:10:23.144Z"
   }
  },
  {
@@ -59965,7 +59976,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:15.896Z"
+   "checkedAt": "2026-12-25T14:10:31.415Z"
   }
  },
  {
@@ -60053,7 +60064,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:10.660Z"
+   "checkedAt": "2026-12-25T14:10:23.144Z"
   }
  },
  {
@@ -61205,7 +61216,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:17.820Z"
+   "checkedAt": "2026-12-25T14:10:34.587Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -61581,7 +61592,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:21.722Z"
+   "checkedAt": "2026-12-25T14:10:43.088Z"
   }
  },
  {
@@ -62134,7 +62145,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:28.578Z"
+   "checkedAt": "2026-12-25T14:09:31.038Z"
   }
  },
  {
@@ -63575,7 +63586,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:19.828Z"
+   "checkedAt": "2026-12-25T14:10:37.499Z"
   }
  },
  {
@@ -63850,7 +63861,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:19.828Z"
+   "checkedAt": "2026-12-25T14:10:40.299Z"
   }
  },
  {
@@ -65090,7 +65101,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:21.722Z"
+   "checkedAt": "2026-12-25T14:10:40.299Z"
   }
  },
  {
@@ -65840,7 +65851,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:15.896Z"
+   "checkedAt": "2026-12-25T14:10:34.587Z"
   }
  },
  {
@@ -66026,7 +66037,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:19.828Z"
+   "checkedAt": "2026-12-25T14:10:37.499Z"
   }
  },
  {
@@ -66054,7 +66065,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:17.820Z"
+   "checkedAt": "2026-12-25T14:10:34.587Z"
   }
  },
  {
@@ -66260,7 +66271,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:21.722Z"
+   "checkedAt": "2026-12-25T14:10:40.299Z"
   }
  },
  {
@@ -66800,7 +66811,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:19.828Z"
+   "checkedAt": "2026-12-25T14:10:37.499Z"
   }
  },
  {
@@ -66920,7 +66931,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:17.820Z"
+   "checkedAt": "2026-12-25T14:10:37.499Z"
   }
  },
  {
@@ -67025,7 +67036,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:17.820Z"
+   "checkedAt": "2026-12-25T14:10:34.587Z"
   }
  },
  {
@@ -67129,7 +67140,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:21.722Z"
+   "checkedAt": "2026-12-25T14:10:40.299Z"
   }
  },
  {
@@ -71914,7 +71925,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:23.916Z"
+   "checkedAt": "2026-12-25T14:10:43.088Z"
   }
  },
  {
@@ -72560,7 +72571,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:23.916Z"
+   "checkedAt": "2026-12-25T14:10:43.088Z"
   }
  },
  {
@@ -72832,7 +72843,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:23.916Z"
+   "checkedAt": "2026-12-25T14:10:43.088Z"
   }
  },
  {
@@ -74381,7 +74392,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:23.916Z"
+   "checkedAt": "2026-12-25T14:10:45.739Z"
   }
  },
  {
@@ -75794,7 +75805,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:36.316Z"
+   "checkedAt": "2026-12-25T14:11:01.128Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -76226,7 +76237,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:28.114Z"
+   "checkedAt": "2026-12-25T14:11:01.128Z"
   }
  },
  {
@@ -76788,7 +76799,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:28.114Z"
+   "checkedAt": "2026-12-25T14:10:48.571Z"
   }
  },
  {
@@ -78226,7 +78237,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:25.745Z"
+   "checkedAt": "2026-12-25T14:10:45.739Z"
   }
  },
  {
@@ -78503,7 +78514,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:28.114Z"
+   "checkedAt": "2026-12-25T14:10:48.571Z"
   }
  },
  {
@@ -78692,7 +78703,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:25.745Z"
+   "checkedAt": "2026-12-25T14:10:45.739Z"
   }
  },
  {
@@ -78746,7 +78757,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:25.745Z"
+   "checkedAt": "2026-12-25T14:10:48.571Z"
   }
  },
  {
@@ -78999,7 +79010,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:25.745Z"
+   "checkedAt": "2026-12-25T14:10:45.739Z"
   }
  },
  {
@@ -81252,7 +81263,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:09:36.316Z"
+   "checkedAt": "2026-12-25T14:11:04.075Z"
   }
  },
  {
@@ -101624,7 +101635,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:00.953Z"
+   "checkedAt": "2026-12-25T14:10:08.194Z"
   }
  },
  {
@@ -103940,7 +103951,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:28.114Z"
+   "checkedAt": "2026-12-25T14:10:48.571Z"
   }
  },
  {
@@ -104242,7 +104253,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:08:28.578Z"
+   "checkedAt": "2026-12-25T14:09:28.200Z"
   }
  },
  {
@@ -109864,7 +109875,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/90s-a-middle-class-biopic-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:07:06.872Z",
+   "fetchedAt": "2026-12-25T13:59:17.764Z",
    "sourceTitle": "90s A Middle Class Biopic (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -110022,7 +110033,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/air-all-india-rankers-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:07:36.321Z",
+   "fetchedAt": "2026-12-25T14:00:14.200Z",
    "sourceTitle": "AIR All India Rankers (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -110152,7 +110163,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mrs-deshpande-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:09:13.140Z",
+   "fetchedAt": "2026-12-25T14:03:50.446Z",
    "sourceTitle": "Mrs Deshpande (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -110312,7 +110323,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pharma-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:09:00.822Z",
+   "fetchedAt": "2026-12-25T14:01:51.231Z",
    "sourceTitle": "Pharma (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -110442,7 +110453,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/single-papa-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:11:19.853Z",
+   "fetchedAt": "2026-12-25T14:07:40.748Z",
    "sourceTitle": "Single Papa (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -110572,7 +110583,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/heartiley-battery-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:10:59.653Z",
+   "fetchedAt": "2026-12-25T14:05:45.678Z",
    "sourceTitle": "Heartiley Battery (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -112424,7 +112435,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/lbw-love-beyond-wicket-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T05:58:50.614Z",
+   "fetchedAt": "2026-12-25T13:45:40.110Z",
    "sourceTitle": "LBW Love Beyond Wicket (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -113229,7 +113240,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhoolpet-police-station-2025-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:02:25.172Z",
+   "fetchedAt": "2026-12-25T13:51:45.257Z",
    "sourceTitle": "Dhoolpet Police Station (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -113434,7 +113445,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/matsya-kaand-2021-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:12:18.362Z",
+   "fetchedAt": "2026-12-25T14:08:57.276Z",
    "sourceTitle": "Matsya Kaand (2021)",
    "sourceYear": 2021,
    "directors": [
@@ -122608,7 +122619,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-18T13:08:28.578Z"
+   "checkedAt": "2026-12-25T14:09:28.200Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -124290,7 +124301,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/police-police-2025-tamil-movie/",
-   "fetchedAt": "2026-12-25T06:00:47.029Z",
+   "fetchedAt": "2026-12-25T13:48:59.395Z",
    "sourceTitle": "Police Police (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -124691,7 +124702,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/karuvanam-2024-tamil-movie/",
-   "fetchedAt": "2026-12-25T06:05:58.807Z",
+   "fetchedAt": "2026-12-25T13:57:58.690Z",
    "sourceTitle": "Karuvanam (2024)",
    "sourceYear": 2024,
    "directors": [],
@@ -124817,7 +124828,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/parachute-2024-tamil-movie/",
-   "fetchedAt": "2026-12-25T06:10:04.156Z",
+   "fetchedAt": "2026-12-25T14:04:43.556Z",
    "sourceTitle": "Parachute (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -125112,7 +125123,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/nadu-center-2025-tamil-movie/",
-   "fetchedAt": "2026-12-25T06:09:44.430Z",
+   "fetchedAt": "2026-12-25T14:04:10.001Z",
    "sourceTitle": "Nadu Center (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -125242,7 +125253,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/vikkatakavi-2024-tamil-movie/",
-   "fetchedAt": "2026-12-25T06:11:09.913Z",
+   "fetchedAt": "2026-12-25T14:06:04.170Z",
    "sourceTitle": "Vikkatakavi (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -125418,7 +125429,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/waack-girls-2024-tamil-movie/",
-   "fetchedAt": "2026-12-25T06:11:49.113Z",
+   "fetchedAt": "2026-12-25T14:08:33.907Z",
    "sourceTitle": "Waack Girls (2024)",
    "sourceYear": 2024,
    "directors": [
@@ -134538,7 +134549,7 @@
   "poster": "https://image.tmdb.org/t/p/w500/2GMN4CWP9yesg5IR1oo7ZC28zVK.jpg",
   "rating": 6.6,
   "tmdbId": 133953,
-  "imdbId": "",
+  "imdbId": "tt22001186",
   "addedAt": "2026-10-07T20:26:16.611Z",
   "seasons": [
    {
@@ -134727,19 +134738,18 @@
     ]
    }
   ],
-  "updatedAt": "2026-11-13T09:28:36.148Z",
+  "updatedAt": "2026-12-25T14:09:28.200Z",
   "tmdbType": "tv",
   "tmdbTitle": "Be My Princess",
   "originalYear": 2022,
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-24T12:23:51.716Z",
+   "checkedAt": "2026-12-25T14:09:28.200Z",
    "tmdbId": 133953,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/133953",
-    "https://isaidub.green/movie/be-my-princess-2022-tamil-dubbed-web-series/"
+    "https://www.themoviedb.org/tv/133953"
    ]
   }
  },
@@ -248131,7 +248141,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:10:03.201Z"
+   "checkedAt": "2026-12-25T14:11:30.888Z"
   }
  },
  {
@@ -331681,7 +331691,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bigg-boss-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:04:16.369Z",
+   "fetchedAt": "2026-12-25T13:55:01.067Z",
    "sourceTitle": "Bigg Boss (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -345955,7 +345965,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/manglik-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:11:29.632Z",
+   "fetchedAt": "2026-12-25T14:07:59.334Z",
    "sourceTitle": "Manglik (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -346799,7 +346809,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-corroborated-match",
-   "checkedAt": "2026-12-18T13:09:36.316Z"
+   "checkedAt": "2026-12-25T14:11:01.128Z"
   }
  },
  {
@@ -348221,7 +348231,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/octopus-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:09:22.981Z",
+   "fetchedAt": "2026-12-25T14:05:01.585Z",
    "sourceTitle": "Octopus (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -348834,7 +348844,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:10:13.817Z",
+   "fetchedAt": "2026-12-25T14:06:23.437Z",
    "sourceTitle": "Notebook 90s Kadhal Flashback (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -392214,7 +392224,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/raathiri-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:08:44.221Z",
+   "fetchedAt": "2026-12-25T14:03:21.758Z",
    "sourceTitle": "Raathiri (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -392964,7 +392974,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhai-chaal-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:08:07.573Z",
+   "fetchedAt": "2026-12-25T14:02:12.844Z",
    "sourceTitle": "Dhai Chaal (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -393290,7 +393300,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/melbourne-mates-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:07:48.225Z",
+   "fetchedAt": "2026-12-25T14:01:13.074Z",
    "sourceTitle": "Melbourne Mates (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -393491,7 +393501,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bloodlines-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:07:16.892Z",
+   "fetchedAt": "2026-12-25T14:00:35.680Z",
    "sourceTitle": "Bloodlines (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -394425,7 +394435,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:06:45.329Z",
+   "fetchedAt": "2026-12-25T13:59:34.416Z",
    "sourceTitle": "Chaalchitra The Sacred Frame (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -394803,7 +394813,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/o-saathi-re-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:06:25.627Z",
+   "fetchedAt": "2026-12-25T13:58:43.334Z",
    "sourceTitle": "O Saathi Re (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -397008,7 +397018,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kireedam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:03:57.539Z",
+   "fetchedAt": "2026-12-25T13:54:22.928Z",
    "sourceTitle": "Kireedam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -398012,7 +398022,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/call-me-bae-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:03:33.640Z",
+   "fetchedAt": "2026-12-25T13:53:42.384Z",
    "sourceTitle": "Call Me Bae (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -398891,7 +398901,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/police-police-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-25T06:03:16.679Z",
+   "fetchedAt": "2026-12-25T13:53:12.959Z",
    "sourceTitle": "Police Police (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -399913,7 +399923,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-25T11:05:30.322Z"
+   "checkedAt": "2026-12-25T14:11:36.660Z"
   }
  }
 ]
