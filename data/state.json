@@ -18319,10 +18319,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/aakali-rajyam-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:18:59.529Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:14.083Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:14.083Z",
+   "lastError": "fetch failed (https://moviesda34.com/aakali-rajyam-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/fighter-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:11.498Z",
@@ -18330,28 +18333,40 @@
    "kind": "movie"
   },
   "https://moviesda34.com/chumbak-2026-tamil-web-series/": {
-   "at": "2026-12-20T22:55:25.990Z",
-   "embeds": 32,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:21.310Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:21.310Z",
+   "lastError": "fetch failed (https://moviesda34.com/chumbak-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/desi-bling-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:53:12.785Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:15.736Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:15.736Z",
+   "lastError": "fetch failed (https://moviesda34.com/desi-bling-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/exam-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:53:43.556Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:25.773Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:25.773Z",
+   "lastError": "fetch failed (https://moviesda34.com/exam-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:48:18.154Z",
-   "embeds": 80,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:41.808Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:41.808Z",
+   "lastError": "fetch failed (https://moviesda34.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/half-stories-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:33.147Z",
@@ -18359,16 +18374,22 @@
    "kind": "movie"
   },
   "https://moviesda34.com/gullak-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:54:30.014Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:41.454Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:41.454Z",
+   "lastError": "fetch failed (https://moviesda34.com/gullak-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/gurthukosthunnayi-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:54:14.685Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:36.469Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:36.469Z",
+   "lastError": "fetch failed (https://moviesda34.com/gurthukosthunnayi-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/indhuvadhana-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:47.018Z",
@@ -18376,10 +18397,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/glory-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:54:49.920Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:46.747Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:46.747Z",
+   "lastError": "fetch failed (https://moviesda34.com/glory-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/isaac-newton-so-philipose-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:53.238Z",
@@ -18387,16 +18411,22 @@
    "kind": "movie"
   },
   "https://moviesda34.com/brothers-and-sisters-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:23:04.149Z",
-   "embeds": 200,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:25.185Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:25.185Z",
+   "lastError": "fetch failed (https://moviesda34.com/brothers-and-sisters-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/batchmates-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:44:56.346Z",
-   "embeds": 168,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:49.251Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:49.251Z",
+   "lastError": "fetch failed (https://moviesda34.com/batchmates-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/ipl-its-pure-love-2023-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:57.015Z",
@@ -18404,10 +18434,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/cousins-kalyanams-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:52:52.869Z",
-   "embeds": 120,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:10.255Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:10.255Z",
+   "lastError": "fetch failed (https://moviesda34.com/cousins-kalyanams-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/jetty-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:00.406Z",
@@ -18420,10 +18453,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/isakapatnam-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:55:27.585Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:02.590Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:02.590Z",
+   "lastError": "fetch failed (https://moviesda34.com/isakapatnam-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/janvi-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:02.962Z",
@@ -18436,40 +18472,58 @@
    "kind": "movie"
   },
   "https://moviesda34.com/kasba-singhai-kheri-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:57:02.039Z",
-   "embeds": 6,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:29.612Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:29.612Z",
+   "lastError": "fetch failed (https://moviesda34.com/kasba-singhai-kheri-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/inspector-avinash-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:55:51.833Z",
-   "embeds": 20,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:08.088Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:08.088Z",
+   "lastError": "fetch failed (https://moviesda34.com/inspector-avinash-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/jagamae-sangeetham-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:56:13.660Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:13.413Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:13.413Z",
+   "lastError": "fetch failed (https://moviesda34.com/jagamae-sangeetham-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/kaakee-circus-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:57:21.976Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:34.813Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:34.813Z",
+   "lastError": "fetch failed (https://moviesda34.com/kaakee-circus-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/muthassi-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:58:21.922Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:55.020Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:55.020Z",
+   "lastError": "fetch failed (https://moviesda34.com/muthassi-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/lingam-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:57:53.150Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:44.732Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:44.732Z",
+   "lastError": "fetch failed (https://moviesda34.com/lingam-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/mrp-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:35.838Z",
@@ -18482,16 +18536,22 @@
    "kind": "movie"
   },
   "https://moviesda34.com/musafir-cafe-2026-tamil-web-series/": {
-   "at": "2026-12-24T00:11:39.142Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:31.311Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:31.311Z",
+   "lastError": "fetch failed (https://moviesda34.com/musafir-cafe-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/heart-beat-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:20:28.281Z",
-   "embeds": 176,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:09.703Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:09.703Z",
+   "lastError": "fetch failed (https://moviesda34.com/heart-beat-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/mardini-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:41.642Z",
@@ -18499,10 +18559,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/made-in-india-a-titan-story-2026-tamil-web-series/": {
-   "at": "2026-12-24T00:12:15.249Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:36.632Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:36.632Z",
+   "lastError": "fetch failed (https://moviesda34.com/made-in-india-a-titan-story-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/munjya-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:42.265Z",
@@ -18515,10 +18578,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/mammattiyaan-stars-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:58:54.351Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:52.279Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:52.279Z",
+   "lastError": "fetch failed (https://moviesda34.com/mammattiyaan-stars-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/meter-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:45.347Z",
@@ -18551,10 +18617,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/matka-king-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:59:18.645Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:57.241Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:57.241Z",
+   "lastError": "fetch failed (https://moviesda34.com/matka-king-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/rc-brothers-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:05.503Z",
@@ -18567,22 +18636,31 @@
    "kind": "movie"
   },
   "https://moviesda34.com/operation-safed-sagar-the-untold-story-of-the-kargil-war-2026-tamil-web-series/": {
-   "at": "2026-12-25T00:02:37.364Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:18.140Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:18.140Z",
+   "lastError": "fetch failed (https://moviesda34.com/operation-safed-sagar-the-untold-story-of-the-kargil-war-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/pochamma-2026-tamil-web-series/": {
-   "at": "2026-12-25T00:05:42.362Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:33.273Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:33.273Z",
+   "lastError": "fetch failed (https://moviesda34.com/pochamma-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/pritam-and-pedro-2026-tamil-web-series/": {
-   "at": "2026-12-25T00:05:22.704Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:28.253Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:28.253Z",
+   "lastError": "fetch failed (https://moviesda34.com/pritam-and-pedro-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/swarasiyam-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:14.282Z",
@@ -18605,10 +18683,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/raakh-2026-tamil-web-series/": {
-   "at": "2026-12-25T00:06:34.409Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:38.614Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:38.614Z",
+   "lastError": "fetch failed (https://moviesda34.com/raakh-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/sundaram-master-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:26.625Z",
@@ -18616,10 +18697,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/second-love-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:13:21.988Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:31.550Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:31.550Z",
+   "lastError": "fetch failed (https://moviesda34.com/second-love-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/simbaa-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:29.198Z",
@@ -18627,10 +18711,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/prince-of-mollywood-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:59:58.233Z",
-   "embeds": 104,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:00.226Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:00.226Z",
+   "lastError": "fetch failed (https://moviesda34.com/prince-of-mollywood-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/sri-bharatha-baahubali-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:31.516Z",
@@ -18643,10 +18730,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/super-subbu-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:13:48.730Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:36.874Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:36.874Z",
+   "lastError": "fetch failed (https://moviesda34.com/super-subbu-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/thoppur-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:37.463Z",
@@ -18654,10 +18744,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/save-the-tigers-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:14:14.551Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:41.916Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:41.916Z",
+   "lastError": "fetch failed (https://moviesda34.com/save-the-tigers-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/visudha-mejo-2022-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:43.892Z",
@@ -18670,16 +18763,22 @@
    "kind": "movie"
   },
   "https://moviesda34.com/the-legend-of-karna-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:23:26.968Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:30.602Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:30.602Z",
+   "lastError": "fetch failed (https://moviesda34.com/the-legend-of-karna-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/part-timers-2026-tamil-web-series/": {
-   "at": "2026-12-25T00:04:41.968Z",
-   "embeds": 110,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:23.228Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:23.228Z",
+   "lastError": "fetch failed (https://moviesda34.com/part-timers-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/varadha-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:56.137Z",
@@ -18697,16 +18796,22 @@
    "kind": "movie"
   },
   "https://moviesda34.com/veerappan-the-bandit-king-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:27:19.410Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:02.188Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:02.188Z",
+   "lastError": "fetch failed (https://moviesda34.com/veerappan-the-bandit-king-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/undekhi-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:26:26.689Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:51.981Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:51.981Z",
+   "lastError": "fetch failed (https://moviesda34.com/undekhi-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/60-vayathu-maaniram-2018-movie/": {
    "at": "2026-09-29T08:31:09.513Z",
@@ -18719,10 +18824,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/vadhandhi-the-mystery-of-mani-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:26:55.936Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:57.087Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:57.087Z",
+   "lastError": "fetch failed (https://moviesda34.com/vadhandhi-the-mystery-of-mani-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/oththa-seruppu-size-7-2019-movie/": {
    "at": "2026-09-29T08:31:12.652Z",
@@ -18780,10 +18888,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/warrant-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:40:32.762Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:44.069Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:44.069Z",
+   "lastError": "fetch failed (https://moviesda34.com/warrant-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/420-ipc-2021-movie/": {
    "at": "2026-09-29T08:31:34.652Z",
@@ -18801,10 +18912,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/the-court-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:18:35.444Z",
-   "embeds": 128,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:08.909Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:08.909Z",
+   "lastError": "fetch failed (https://moviesda34.com/the-court-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/30-naatkalil-kaadhalippadhu-eppadi-2022-tamil-movie/": {
    "at": "2026-09-29T08:31:37.784Z",
@@ -18892,10 +19006,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/thukra-ke-mera-pyaar-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:25:19.960Z",
-   "embeds": 90,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:35.990Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:35.990Z",
+   "lastError": "fetch failed (https://moviesda34.com/thukra-ke-mera-pyaar-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/madhurey-2004-tamil-movie/": {
    "at": "2026-09-29T08:32:01.307Z",
@@ -18998,10 +19115,13 @@
    "kind": "movie"
   },
   "https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:53:28.591Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:47.096Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:47.096Z",
+   "lastError": "fetch failed (https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/3-2012-tamil-movie/": {
    "at": "2026-09-29T08:33:23.688Z",
@@ -19131,10 +19251,13 @@
    "v": 4
   },
   "https://moviesda34.com/cooku-with-comali-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:50:54.713Z",
-   "embeds": 44,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:59.743Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:59.743Z",
+   "lastError": "fetch failed (https://moviesda34.com/cooku-with-comali-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/iru-dhuruvam-2019-tamil-web-series/": {
    "at": "2026-12-25T06:13:41.094Z",
@@ -19159,125 +19282,184 @@
    "v": 4
   },
   "https://moviesda34.com/love-2026-tamil-web-series/": {
-   "at": "2026-12-20T22:00:36.623Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:10.717Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:10.717Z",
+   "lastError": "fetch failed (https://moviesda34.com/love-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/bigg-boss-2026-tamil-web-series/": {
-   "at": "2026-12-25T13:57:55.006Z",
-   "embeds": 104,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:42.317Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:42.317Z",
+   "lastError": "fetch failed (https://moviesda34.com/bigg-boss-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/resort-2026-tamil-web-series/": {
-   "at": "2026-12-25T00:08:13.700Z",
-   "embeds": 100,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:43.762Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:43.762Z",
+   "lastError": "fetch failed (https://moviesda34.com/resort-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/vikram-on-duty-2026-tamil-web-series/": {
-   "at": "2026-12-19T23:10:01.012Z",
-   "embeds": 92,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:07.286Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:07.286Z",
+   "lastError": "fetch failed (https://moviesda34.com/vikram-on-duty-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/sshhh-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:14:35.049Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:47.172Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:47.172Z",
+   "lastError": "fetch failed (https://moviesda34.com/sshhh-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/jolly-o-gymkhana-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:56:35.380Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:18.451Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:18.451Z",
+   "lastError": "fetch failed (https://moviesda34.com/jolly-o-gymkhana-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/maamla-legal-hai-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:59:31.001Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:02.110Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:02.110Z",
+   "lastError": "fetch failed (https://moviesda34.com/maamla-legal-hai-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/ma-ka-sum-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:59:43.397Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:07.537Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:07.537Z",
+   "lastError": "fetch failed (https://moviesda34.com/ma-ka-sum-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/muthu-alias-kaattaan-2026-tamil-web-series/": {
-   "at": "2026-12-24T23:59:57.929Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:12.837Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:12.837Z",
+   "lastError": "fetch failed (https://moviesda34.com/muthu-alias-kaattaan-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/sangamarmar-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:15:46.257Z",
-   "embeds": 47,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:58.041Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:58.041Z",
+   "lastError": "fetch failed (https://moviesda34.com/sangamarmar-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/chiraiya-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:51:03.962Z",
-   "embeds": 6,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:05.070Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:05.070Z",
+   "lastError": "fetch failed (https://moviesda34.com/chiraiya-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/jazz-city-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:56:48.619Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:23.575Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:23.575Z",
+   "lastError": "fetch failed (https://moviesda34.com/jazz-city-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/aspirants-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:19:11.238Z",
-   "embeds": 5,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:19.591Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:19.591Z",
+   "lastError": "fetch failed (https://moviesda34.com/aspirants-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/local-times-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:58:04.028Z",
-   "embeds": 7,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:49.747Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:49.747Z",
+   "lastError": "fetch failed (https://moviesda34.com/local-times-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/hello-bachhon-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:54:58.766Z",
-   "embeds": 5,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:52.176Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:52.176Z",
+   "lastError": "fetch failed (https://moviesda34.com/hello-bachhon-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/thadayam-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:25:43.280Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:41.052Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:41.052Z",
+   "lastError": "fetch failed (https://moviesda34.com/thadayam-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/secret-stories-roslin-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:14:47.064Z",
-   "embeds": 6,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:52.530Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:52.530Z",
+   "lastError": "fetch failed (https://moviesda34.com/secret-stories-roslin-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/3-roses-2026-tamil-web-series/": {
-   "at": "2026-12-20T22:00:40.998Z",
+   "at": "2026-12-25T22:58:16.031Z",
    "empty": true,
-   "retries": 1,
    "v": 4,
-   "incomplete": true
+   "retries": 1,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:16.031Z",
+   "lastError": "fetch failed (https://moviesda34.com/3-roses-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/bandwaale-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:45:15.628Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:54.450Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:54.450Z",
+   "lastError": "fetch failed (https://moviesda34.com/bandwaale-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/kohrra-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:57:31.113Z",
-   "embeds": 6,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:57:39.723Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:27:39.723Z",
+   "lastError": "fetch failed (https://moviesda34.com/kohrra-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/kohrra-2023-tamil-web-series/": {
    "at": "2026-12-20T23:04:30.440Z",
@@ -19286,38 +19468,53 @@
    "v": 4
   },
   "https://moviesda34.com/honeymoon-se-hatya-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:55:07.685Z",
-   "embeds": 5,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:57.461Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:57.461Z",
+   "lastError": "fetch failed (https://moviesda34.com/honeymoon-se-hatya-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/45-2025-tamil-movie/": {
    "at": "2026-10-02T20:00:06.771Z",
    "embeds": 3
   },
   "https://moviesda34.com/daldal-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:53:23.696Z",
-   "embeds": 7,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:20.617Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:20.617Z",
+   "lastError": "fetch failed (https://moviesda34.com/daldal-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/space-gen-chandrayaan-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:15:58.472Z",
-   "embeds": 5,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:03.564Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:03.564Z",
+   "lastError": "fetch failed (https://moviesda34.com/space-gen-chandrayaan-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/taskaree-the-smugglers-web-2026-tamil-web-series/": {
-   "at": "2026-12-19T17:25:58.011Z",
-   "embeds": 7,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:54:46.737Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:24:46.737Z",
+   "lastError": "fetch failed (https://moviesda34.com/taskaree-the-smugglers-web-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/freedom-at-midnight-2026-tamil-web-series/": {
-   "at": "2026-12-20T21:53:54.739Z",
-   "embeds": 7,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:56:31.298Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:26:31.298Z",
+   "lastError": "fetch failed (https://moviesda34.com/freedom-at-midnight-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/2025-tamil-movie/": {
    "at": "2026-10-02T20:00:54.256Z",
@@ -48447,11 +48644,13 @@
    "v": 3
   },
   "https://moviesda34.com/bigg-boss-season-10-web-series/": {
-   "at": "2026-12-16T08:57:08.342Z",
-   "embeds": 26,
-   "kind": "series",
+   "at": "2026-12-25T22:53:24.003Z",
+   "empty": true,
    "v": 4,
-   "incomplete": true
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:24.003Z",
+   "lastError": "fetch failed (https://moviesda34.com/bigg-boss-season-10-web-series/)"
   },
   "https://moviesda34.com/bigg-boss-season-09-web-series/": {
    "at": "2026-10-18T04:41:15.941Z",
@@ -48460,10 +48659,13 @@
    "v": 3
   },
   "https://moviesda34.com/eyes-2026-tamil-web-series/": {
-   "at": "2026-12-20T22:00:18.605Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:05.253Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:05.253Z",
+   "lastError": "fetch failed (https://moviesda34.com/eyes-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/reporting-live-2026-tamil-dubbed-movie/": {
    "at": "2026-10-10T01:39:23.058Z",
@@ -48478,10 +48680,13 @@
    "v": 3
   },
   "https://moviesda34.com/least-eligible-bachelor-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:39:54.767Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:38.687Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:38.687Z",
+   "lastError": "fetch failed (https://moviesda34.com/least-eligible-bachelor-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/life-today-2026-tamil-movie/": {
    "at": "2026-10-10T06:14:52.200Z",
@@ -48514,10 +48719,13 @@
    "v": 3
   },
   "https://moviesda34.com/the-ordinary-jackpot-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:39:24.008Z",
-   "embeds": 20,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:33.421Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:33.421Z",
+   "lastError": "fetch failed (https://moviesda34.com/the-ordinary-jackpot-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/take-charge-of-my-heart-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-02T16:55:16.880Z",
@@ -48562,10 +48770,13 @@
    "v": 4
   },
   "https://moviesda34.com/kappi-squad-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:38:40.932Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:28.251Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:28.251Z",
+   "lastError": "fetch failed (https://moviesda34.com/kappi-squad-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/jailer-2-2026-tamil-movie/": {
    "at": "2026-10-21T21:47:31.223Z",
@@ -48658,10 +48869,13 @@
    "v": 3
   },
   "https://moviesda34.com/celebrity-master-chef-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:35:41.628Z",
-   "embeds": 43,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:12.807Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:12.807Z",
+   "lastError": "fetch failed (https://moviesda34.com/celebrity-master-chef-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/nishaanchi-2025-tamil-movie/": {
    "at": "2026-10-21T21:46:47.978Z",
@@ -48718,16 +48932,22 @@
    "v": 3
   },
   "https://moviesda34.com/the-legend-of-hanuman-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:37:04.645Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:18.061Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:18.061Z",
+   "lastError": "fetch failed (https://moviesda34.com/the-legend-of-hanuman-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/sattamum-needhiyum-2026-tamil-web-series/": {
-   "at": "2026-12-20T17:37:55.343Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:55:22.966Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:25:22.966Z",
+   "lastError": "fetch failed (https://moviesda34.com/sattamum-needhiyum-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/lupin-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-11T11:00:14.261Z",
@@ -48772,10 +48992,13 @@
    "v": 3
   },
   "https://moviesda34.com/varam-2026-tamil-web-series/": {
-   "at": "2026-12-22T02:21:44.603Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:58:26.447Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:28:26.447Z",
+   "lastError": "fetch failed (https://moviesda34.com/varam-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/418-2026-tamil-movie/": {
    "at": "2026-11-20T07:25:31.319Z",
@@ -48796,11 +49019,13 @@
    "v": 3
   },
   "https://moviesda34.com/madam-inspector-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:23:02.593Z",
+   "at": "2026-12-25T23:00:25.432Z",
    "empty": true,
-   "retries": 1,
    "v": 4,
-   "incomplete": true
+   "retries": 1,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:25.432Z",
+   "lastError": "fetch failed (https://moviesda34.com/madam-inspector-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/blue-box-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-15T15:37:23.705Z",
@@ -48845,16 +49070,22 @@
    "v": 3
   },
   "https://moviesda34.com/love-always-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:21:14.123Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:14.972Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:14.972Z",
+   "lastError": "fetch failed (https://moviesda34.com/love-always-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/akka-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:21:44.957Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:19.984Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:19.984Z",
+   "lastError": "fetch failed (https://moviesda34.com/akka-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/dead-end-job-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-17T01:55:08.595Z",
@@ -48996,10 +49227,13 @@
    "v": 4
   },
   "https://moviesda34.com/kauriburir-the-cursed-temple-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:15:53.974Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:04.380Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:04.380Z",
+   "lastError": "fetch failed (https://moviesda34.com/kauriburir-the-cursed-temple-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/campus-drivers-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-24T01:38:23.474Z",
@@ -49044,10 +49278,13 @@
    "v": 3
   },
   "https://moviesda34.com/pushpaka-vimanam-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:14:53.700Z",
-   "embeds": 56,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:54.174Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:54.174Z",
+   "lastError": "fetch failed (https://moviesda34.com/pushpaka-vimanam-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/cold-storage-2026-tamil-dubbed-movie/": {
    "at": "2026-11-13T01:59:16.480Z",
@@ -49056,10 +49293,13 @@
    "v": 3
   },
   "https://moviesda34.com/student-of-the-year-after-dark-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:15:22.886Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:59.196Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:59.196Z",
+   "lastError": "fetch failed (https://moviesda34.com/student-of-the-year-after-dark-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/sandakari-2026-tamil-movie/": {
    "at": "2026-11-13T19:41:10.549Z",
@@ -49134,10 +49374,13 @@
    "v": 2
   },
   "https://moviesda34.com/mr-mrs-office-2026-tamil-web-series/": {
-   "at": "2026-12-25T06:13:14.225Z",
-   "embeds": 40,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:59:49.065Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:29:49.065Z",
+   "lastError": "fetch failed (https://moviesda34.com/mr-mrs-office-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/guarding-stars-2026-tamil-dubbed-movie/": {
    "at": "2026-11-19T02:41:15.943Z",
@@ -49200,10 +49443,13 @@
    "v": 4
   },
   "https://moviesda34.com/manglik-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:08:29.621Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:01:14.551Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:31:14.551Z",
+   "lastError": "fetch failed (https://moviesda34.com/manglik-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/steps-2026-tamil-dubbed-movie/": {
    "at": "2026-11-21T02:37:31.845Z",
@@ -49508,22 +49754,31 @@
    "v": 3
   },
   "https://moviesda36.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:07:37.031Z",
-   "embeds": 41,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:01:08.536Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:31:08.536Z",
+   "lastError": "fetch failed (https://moviesda36.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/octopus-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:05:41.016Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:01:06.734Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:31:06.734Z",
+   "lastError": "fetch failed (https://moviesda36.com/octopus-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/raathiri-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:03:45.868Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:01:04.862Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:31:04.862Z",
+   "lastError": "fetch failed (https://moviesda36.com/raathiri-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/raathiri-2026-tamil-web-series/": {
    "at": "2026-12-25T14:03:45.868Z",
@@ -49550,10 +49805,13 @@
    "v": 4
   },
   "https://moviesda34.com/dhai-chaal-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:03:17.883Z",
-   "embeds": 32,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:01:02.568Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:31:02.568Z",
+   "lastError": "fetch failed (https://moviesda34.com/dhai-chaal-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/hanuman-ansh-2026-tamil-movie/": {
    "at": "2026-11-29T00:48:03.344Z",
@@ -49569,16 +49827,22 @@
    "v": 4
   },
   "https://moviesda34.com/melbourne-mates-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:01:47.090Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:56.811Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:56.811Z",
+   "lastError": "fetch failed (https://moviesda34.com/melbourne-mates-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/bloodlines-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:01:08.893Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:51.578Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:51.578Z",
+   "lastError": "fetch failed (https://moviesda36.com/bloodlines-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/bloodlines-2026-tamil-web-series/": {
    "at": "2026-12-25T14:01:08.893Z",
@@ -49635,10 +49899,13 @@
    "v": 4
   },
   "https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:00:10.502Z",
-   "embeds": 14,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:49.327Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:49.327Z",
+   "lastError": "fetch failed (https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/summer-holidays-2026-tamil-movie/": {
    "at": "2026-12-04T09:16:16.858Z",
@@ -49662,10 +49929,13 @@
    "incomplete": false
   },
   "https://moviesda36.com/o-saathi-re-2026-tamil-web-series/": {
-   "at": "2026-12-25T13:59:13.596Z",
-   "embeds": 12,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:44.187Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:44.187Z",
+   "lastError": "fetch failed (https://moviesda36.com/o-saathi-re-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/modern-missamma-2026-tamil-movie/": {
    "at": "2026-12-04T18:18:33.017Z",
@@ -49759,10 +50029,13 @@
    "incomplete": false
   },
   "https://moviesda36.com/maxton-hall-2026-tamil-web-series/": {
-   "at": "2026-12-16T21:04:31.854Z",
-   "embeds": 4,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T22:53:26.230Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:23:26.230Z",
+   "lastError": "fetch failed (https://moviesda36.com/maxton-hall-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/bhogi-2026-tamil-movie/": {
    "at": "2026-12-11T03:47:33.750Z",
@@ -49850,10 +50123,13 @@
    "v": 4
   },
   "https://moviesda34.com/kireedam-2026-tamil-web-series/": {
-   "at": "2026-12-25T13:54:56.225Z",
-   "embeds": 10,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:36.805Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:36.805Z",
+   "lastError": "fetch failed (https://moviesda34.com/kireedam-2026-tamil-web-series/)"
   },
   "https://isaidub.green/movie/moon-crash-2022-tamil-dubbed-movie/": {
    "at": "2026-12-15T15:36:34.208Z",
@@ -49937,19 +50213,22 @@
    "incomplete": false
   },
   "https://moviesda34.com/mr-and-mrs-office-2026-tamil-web-series/": {
-   "at": "2026-12-25T14:09:25.210Z",
+   "at": "2026-12-25T23:01:19.966Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 2,
+   "retryAfter": "2026-12-26T02:01:19.966Z",
+   "lastError": "fetch failed (https://moviesda34.com/mr-and-mrs-office-2026-tamil-web-series/)"
+  },
+  "https://moviesda36.com/call-me-bae-2026-tamil-web-series/": {
+   "at": "2026-12-25T23:00:29.877Z",
    "empty": true,
    "v": 4,
    "retries": 0,
    "failures": 1,
-   "retryAfter": "2026-12-25T15:39:25.210Z",
-   "lastError": "series walk paused by budget; retry required"
-  },
-  "https://moviesda36.com/call-me-bae-2026-tamil-web-series/": {
-   "at": "2026-12-25T13:54:18.308Z",
-   "embeds": 16,
-   "kind": "series",
-   "v": 4
+   "retryAfter": "2026-12-26T00:30:29.877Z",
+   "lastError": "fetch failed (https://moviesda36.com/call-me-bae-2026-tamil-web-series/)"
   },
   "https://moviesda36.com/chor-nikal-ke-bhaga-2-2026-tamil-movie/": {
    "at": "2026-12-17T16:53:15.695Z",
@@ -50054,10 +50333,13 @@
    "v": 4
   },
   "https://moviesda36.com/police-police-2026-tamil-web-series/": {
-   "at": "2026-12-25T13:53:37.329Z",
-   "embeds": 8,
-   "kind": "series",
-   "v": 4
+   "at": "2026-12-25T23:00:27.774Z",
+   "empty": true,
+   "v": 4,
+   "retries": 0,
+   "failures": 1,
+   "retryAfter": "2026-12-26T00:30:27.774Z",
+   "lastError": "fetch failed (https://moviesda36.com/police-police-2026-tamil-web-series/)"
   },
   "https://moviesda34.com/police-police-2026-tamil-web-series/": {
    "at": "2026-12-25T13:53:37.329Z",
@@ -50321,7 +50603,6 @@
   "critical-keerthanai-2023": "2026-12-25T14:09:42.767Z",
   "chennai-to-bangkok-2020": "2026-11-24T13:37:51.145Z",
   "chinna-mani-1995": "2026-12-25T14:09:39.875Z",
-  "double-dhamaka-2025": "2026-12-18T22:24:13.244Z",
   "dd-next-level-2025": "2026-10-03T06:46:01.203Z",
   "daaku-mahaaraj-2025": "2026-12-25T14:11:15.393Z",
   "dei-kannaa-2022": "2026-10-03T06:46:04.084Z",
@@ -50342,7 +50623,6 @@
   "geethanjali-2023": "2026-10-03T06:46:14.181Z",
   "galatta-kalyaanam-2021": "2026-10-03T06:46:14.608Z",
   "hot-spot-2-much-2026": "2026-10-03T06:46:16.465Z",
-  "idhu-vaaliba-vayasu-2026": "2026-12-18T22:24:50.762Z",
   "idhu-ennoda-jilla-2018": "2026-12-25T14:09:45.674Z",
   "iru-vizhi-oru-paarvai-2024": "2026-12-25T14:11:27.904Z",
   "ippadikku-kadhal-2024": "2026-12-25T14:09:48.506Z",
@@ -50357,7 +50637,6 @@
   "jai-senai-2024": "2026-12-25T14:09:48.506Z",
   "jairam-2004": "2026-12-25T14:09:48.506Z",
   "kadhal-oru-kannamoochi-2026": "2026-12-25T14:09:51.206Z",
-  "knock-out-nachi-2025": "2026-12-18T22:25:12.228Z",
   "kangalal-kaithu-sei-2004": "2026-12-25T14:11:36.660Z",
   "kuppan-2024": "2026-12-25T14:09:56.924Z",
   "kottukkaali-2024": "2026-10-03T06:46:31.510Z",
@@ -50460,9 +50739,6 @@
   "vaanga-maapillai-vaanga-2019": "2026-12-25T14:10:45.739Z",
   "yaar-indha-mani-2019": "2026-12-25T14:11:04.075Z",
   "anarkali-2024": "2026-10-03T06:48:16.082Z",
-  "ipl-2023": "2026-12-18T22:25:04.682Z",
-  "jackson-bazaar-pasanga-2023": "2026-12-18T22:25:07.374Z",
-  "kalai-kaaviyam-2024": "2026-12-18T22:25:09.959Z",
   "mudal-kadal-mariyadai-2024": "2026-12-18T23:26:09.640Z",
   "nee-irukum-varai-2024": "2026-12-18T23:26:12.259Z",
   "niyayathipathi-2024": "2026-12-18T23:26:13.955Z",
@@ -50484,7 +50760,6 @@
   "thanthirakkaaran-2026": "2026-12-18T23:26:59.821Z",
   "bigg-boss-2025": "2026-10-03T06:48:24.165Z",
   "bigg-boss-season-10": "2026-10-03T06:48:24.321Z",
-  "chengalpattu-2024": "2026-12-18T22:23:35.565Z",
   "iru-dhuruvam-2-2023": "2026-12-23T10:54:35.242Z",
   "cooku-with-comali-2026": "2026-10-03T06:48:25.223Z",
   "bhaukaal-2022": "2026-10-03T06:48:25.376Z",
@@ -50499,35 +50774,6 @@
   "heart-beat-2025": "2026-10-03T06:48:27.539Z",
   "predator-1987": "2026-12-18T23:26:30.574Z",
   "the-story-session-1": "2026-12-18T23:27:37.225Z",
-  "black-heart-white-mountain": "2026-12-18T22:23:14.957Z",
-  "bogota-city-of-the-lost-2025": "2026-12-18T22:23:26.680Z",
-  "boonie-bears-guardian-code-2024": "2026-12-18T22:23:26.680Z",
-  "breaking-dawn-2-2012": "2026-12-18T22:23:28.553Z",
-  "breathe": "2026-12-18T22:23:28.553Z",
-  "catching-fire-2013": "2026-12-18T22:23:31.014Z",
-  "chinese-wrestling-legend-of-the-hundred-fist-2020": "2026-12-18T22:23:37.279Z",
-  "convergence-2015": "2026-12-18T22:23:41.211Z",
-  "den-of-thieves-2-pantera-2025-2025": "2026-12-18T22:23:43.730Z",
-  "destruction-los-angels-2017": "2026-12-18T22:23:51.301Z",
-  "doctor-dolittle-1-1998": "2026-12-18T22:23:54.803Z",
-  "doomed-to-dance-2021": "2026-12-18T22:24:05.476Z",
-  "ecks-vs-sever-2002": "2026-12-18T22:24:15.105Z",
-  "fierce-battle-2004": "2026-12-18T22:24:20.403Z",
-  "gangs-of-new-york-remastered-2002": "2026-12-18T22:24:29.780Z",
-  "gen-z-2024": "2026-12-18T22:24:29.780Z",
-  "good-decisions-bad-results": "2026-12-18T22:24:34.913Z",
-  "guru-and-bhole-as-gladiators-2018": "2026-12-18T22:24:35.858Z",
-  "honey-bunny-in-double-impact-2018": "2026-12-18T22:24:42.499Z",
-  "hooded-angels-2000": "2026-12-18T22:24:43.445Z",
-  "howl-2015": "2026-12-18T22:24:47.927Z",
-  "indiana-jones-1989": "2026-12-18T22:24:58.584Z",
-  "inspired-by-a-true-story-2005": "2026-12-18T22:24:58.584Z",
-  "journey-the-kingdom-of-gods-2019": "2026-12-18T22:25:09.959Z",
-  "judge-archer-2012": "2026-12-18T22:25:09.959Z",
-  "king-of-serpant-2021": "2026-12-18T22:25:12.228Z",
-  "lethal-sword-2021": "2026-12-18T22:25:14.873Z",
-  "mercenary-absolution-2015-2015": "2026-12-18T22:25:18.154Z",
-  "missing-2023": "2026-12-18T22:25:25.980Z",
   "mysterious-island-2-2005": "2026-12-18T23:26:10.920Z",
   "nightingale-sings-no-more": "2026-12-18T23:26:12.259Z",
   "opening-bid": "2026-12-18T23:26:15.988Z",
@@ -50571,37 +50817,6 @@
   "xplore-spain": "2026-12-19T00:46:25.645Z",
   "you-are-cordially-invited-2025": "2026-12-19T00:46:25.645Z",
   "young-heroes-of-chaotic-time-2022": "2026-12-19T00:46:25.645Z",
-  "birth-of-the-dragon-2016": "2026-12-18T22:23:14.957Z",
-  "blink-nat-geo-2024": "2026-12-18T22:23:25.640Z",
-  "blood-wings-1993": "2026-12-18T22:23:25.641Z",
-  "boy-genius-2001": "2026-12-18T22:23:28.553Z",
-  "breaking-dawn-1-2011": "2026-12-18T22:23:28.553Z",
-  "burial-2022": "2026-12-18T22:23:31.014Z",
-  "changan-swordsmen-3-twelve-warriors-2017": "2026-12-18T22:23:31.886Z",
-  "day-of-destruction-2004": "2026-12-18T22:23:43.730Z",
-  "descendants-1-2015": "2026-12-18T22:23:43.730Z",
-  "desert-child-2026": "2026-12-18T22:23:51.301Z",
-  "detective-dee-dragon-palace-2020": "2026-12-18T22:23:51.301Z",
-  "diamond-sword-2016": "2026-12-18T22:23:54.803Z",
-  "drive-2019": "2026-12-18T22:24:13.244Z",
-  "excommunication-and-loyalty": "2026-12-18T22:24:18.181Z",
-  "fast-furious-hobbs-shaw-2019": "2026-12-18T22:24:18.181Z",
-  "first-american-pope-in-history": "2026-12-18T22:24:22.389Z",
-  "fists-power-2021": "2026-12-18T22:24:22.390Z",
-  "fong-sai-yuk-the-beginning-2020": "2026-12-18T22:24:24.844Z",
-  "growling-tiger-roaring-wind-2019": "2026-12-18T22:24:35.858Z",
-  "guru-and-bhole-as-alien-busters-2018": "2026-12-18T22:24:35.858Z",
-  "heart-of-stone-2023": "2026-12-18T22:24:40.935Z",
-  "honey-bunny-in-space-adventure-2018": "2026-12-18T22:24:43.445Z",
-  "hong-kong-warriors-2025": "2026-12-18T22:24:43.445Z",
-  "how-to-have-2023": "2026-12-18T22:24:47.927Z",
-  "i-choose-you-2017": "2026-12-18T22:24:50.762Z",
-  "jesus-he-lived-among-us-2011": "2026-12-18T22:25:07.374Z",
-  "kasaragod-embassy-2026": "2026-12-18T22:25:09.959Z",
-  "la-unidad-kabul-2023": "2026-12-18T22:25:13.509Z",
-  "land-shark-2020-2020": "2026-12-18T22:25:14.873Z",
-  "mando-1985": "2026-12-18T22:25:18.154Z",
-  "motu-patlu-and-the-secret-of-devils-heart-2022": "2026-12-18T22:25:26.765Z",
   "mysterious-island-1-2005": "2026-12-18T23:26:09.640Z",
   "new-beginnings": "2026-12-18T23:26:12.259Z",
   "now-you-dont-2025": "2026-12-18T23:26:13.955Z",
@@ -50634,36 +50849,7 @@
   "welcome-to-the-jungle-2017": "2026-12-19T00:46:16.439Z",
   "wrath-of-the-dragon-god-2005": "2026-12-19T00:46:21.555Z",
   "wrecker-2017": "2026-12-19T00:46:24.246Z",
-  "birth-of-a-legend-2016": "2026-12-18T22:23:14.957Z",
-  "blood-valentine-2021": "2026-12-18T22:23:25.641Z",
-  "born-to-defense-1986": "2026-12-18T22:23:26.680Z",
-  "chinese-zodiac-cz12-2012": "2026-12-18T22:23:37.279Z",
-  "cloudy-with-a-chance-of-meatballs-1-2009": "2026-12-18T22:23:37.279Z",
-  "creepy-crawly-2023": "2026-12-18T22:23:41.211Z",
-  "damocles-2021": "2026-12-18T22:23:43.730Z",
-  "detective-dee-2010": "2026-12-18T22:23:51.301Z",
-  "devil-20-2017": "2026-12-18T22:23:54.803Z",
-  "enter-the-fist-2002": "2026-12-18T22:24:15.105Z",
-  "evil-dead-1-1981": "2026-12-18T22:24:15.105Z",
-  "family-matters-2025": "2026-12-18T22:24:18.181Z",
-  "fight-to-the-death-1993": "2026-12-18T22:24:22.389Z",
-  "full-of-grace-2015": "2026-12-18T22:24:24.844Z",
-  "fury-road-2015": "2026-12-18T22:24:24.844Z",
-  "game-of-thrones-2023": "2026-12-18T22:24:29.780Z",
-  "ghost-war-2026": "2026-12-18T22:24:34.913Z",
-  "heart-of-a-dragon-1985": "2026-12-18T22:24:40.935Z",
-  "home-alone-1-1990": "2026-12-18T22:24:42.499Z",
-  "honey-bunny-in-plane-hijack-2018": "2026-12-18T22:24:43.445Z",
-  "i-belonged-to-your-world-2024": "2026-12-18T22:24:47.927Z",
-  "into-the-deep-2025-2025": "2026-12-18T22:25:00.322Z",
-  "ip-man-the-awakening-2022": "2026-12-18T22:25:04.681Z",
-  "is-it-cake-valentines-2026": "2026-12-18T22:25:04.682Z",
-  "jaws-1-1975": "2026-12-18T22:25:07.374Z",
   "jurassic-world-2025": "2026-12-25T14:11:30.888Z",
-  "kingdom-of-storms-2024": "2026-12-18T22:25:12.228Z",
-  "lake-consequence-1993": "2026-12-18T22:25:13.509Z",
-  "money-heist-season-2021": "2026-12-18T22:25:25.981Z",
-  "motu-patlu-and-mission-kung-fu-kid-2024": "2026-12-18T22:25:25.981Z",
   "mummy-is-back-2021": "2026-12-18T23:26:09.640Z",
   "ne-zha-2021": "2026-12-18T23:26:12.259Z",
   "peerless-hero-2018": "2026-12-04T13:52:46.704Z",
@@ -50699,34 +50885,6 @@
   "whiteout-2023": "2026-12-19T00:46:18.113Z",
   "wolverine-2009": "2026-12-19T00:46:21.555Z",
   "year-of-the-dance-2019": "2026-12-19T00:46:25.645Z",
-  "bird-flu-in-america-2006": "2026-12-18T22:23:14.956Z",
-  "calm-down-master-2018": "2026-12-18T22:23:31.014Z",
-  "caught-in-the-eye-of-the-storm-1998": "2026-12-18T22:23:31.014Z",
-  "chang-an-fog-monster-2020": "2026-12-18T22:23:31.886Z",
-  "changan-swordsmen-mystery-of-gods-wrath-2016": "2026-12-18T22:23:35.564Z",
-  "china-cry-a-true-story-1990": "2026-12-18T22:23:35.565Z",
-  "confidential-assignment-2-2022": "2026-12-18T22:23:37.279Z",
-  "corridor-of-uncertainty": "2026-12-18T22:23:41.211Z",
-  "dhoom-1-2004": "2026-12-18T22:23:54.803Z",
-  "dungeons-and-dragons-2023": "2026-12-18T22:24:13.244Z",
-  "evil-dead-4-2013": "2026-12-18T22:24:15.105Z",
-  "fight-the-future-1998": "2026-12-18T22:24:20.404Z",
-  "fly-me-to-the-moon-3d-2008": "2026-12-18T22:24:22.390Z",
-  "force-of-eagles-claw": "2026-12-18T22:24:24.844Z",
-  "gods-and-kings-2014": "2026-12-18T22:24:34.913Z",
-  "half-step-distance-2021": "2026-12-18T22:24:35.858Z",
-  "hammer-price": "2026-12-18T22:24:40.935Z",
-  "honey-bunny-in-himalayan-car-rally-2018": "2026-12-18T22:24:42.499Z",
-  "how-to-train-your-dragon-1-2010": "2026-12-18T22:24:47.927Z",
-  "i-will-do-anything-1994": "2026-12-18T22:24:50.762Z",
-  "indian-predator-2022": "2026-12-18T22:24:58.584Z",
-  "into-the-spider-verse-2018": "2026-12-18T22:25:00.322Z",
-  "kris-in-ande-ka-funda-2023": "2026-12-18T22:25:13.509Z",
-  "leopard-stalks-in-snow": "2026-12-18T22:25:14.873Z",
-  "longling-mystery-grottos-2022": "2026-12-18T22:25:14.873Z",
-  "meteor-part-2-2010": "2026-12-18T22:25:18.154Z",
-  "miracles-and-confessions": "2026-12-18T22:25:18.154Z",
-  "monkey-leaps-through-mist": "2026-12-18T22:25:25.981Z",
   "my-lethal-man-2024": "2026-12-18T23:26:09.640Z",
   "mystery-of-the-flamingos-2008": "2026-12-18T23:26:10.920Z",
   "nothing-but-the-whole-truth": "2026-12-18T23:26:13.955Z",
@@ -50812,11 +50970,9 @@
   "kadhal-enbathu-podhu-udamai-2025": "2026-12-25T14:11:33.948Z",
   "kadavul-padaitha-manithargal-2022": "2026-12-25T14:11:33.948Z",
   "kaathal-ithu-kaathal-2018": "2026-12-25T14:11:33.948Z",
-  "isaac-newton-so-philipose-2024": "2026-12-18T22:25:04.682Z",
   "swarasiyam-2024": "2026-12-18T23:26:57.162Z",
   "vaa-vaa-2024": "2026-12-19T00:46:13.355Z",
   "hostages-2020": "2026-11-13T09:52:35.563Z",
-  "into-the-badlands-2017": "2026-12-18T22:25:00.322Z",
   "a-nice-indian-boy-2024": "2026-11-13T09:52:35.669Z",
   "adrift-2018": "2026-11-13T09:52:35.669Z",
   "aladdin-the-return-of-jafar-1994": "2026-11-13T09:52:35.669Z",
@@ -50844,15 +51000,12 @@
   "black-dawn-2005": "2026-11-13T09:52:39.257Z",
   "bloodrayne-2-deliverance-2007": "2026-11-13T09:52:39.257Z",
   "bloody-mary-3d-2011": "2026-11-13T09:52:39.257Z",
-  "bommi-and-friends": "2026-12-18T22:23:26.680Z",
   "bone-lake-2024": "2026-11-13T09:52:40.151Z",
   "boy-kills-world-2023": "2026-11-13T09:52:40.151Z",
   "bridgerton-2026": "2026-11-13T09:52:40.151Z",
   "captain-america-2011": "2026-11-13T09:52:40.151Z",
   "carry-on-2024": "2026-11-13T09:52:40.272Z",
-  "changan-swordsmen-4-the-pomegranate-beauty-2018": "2026-12-18T22:23:31.886Z",
   "charlottes-web-2006": "2026-11-13T09:52:40.272Z",
-  "chhota-bheem-adventure-of-persia-2023": "2026-12-18T22:23:35.565Z",
   "cinderella-3-a-twist-in-time-2007": "2026-11-13T09:52:40.272Z",
   "crawl-2019": "2026-11-13T09:52:40.697Z",
   "crime-and-punishment-1935": "2026-11-13T09:52:40.697Z",
@@ -50868,7 +51021,6 @@
   "dogman-2023": "2026-11-13T09:52:42.853Z",
   "dont-breathe-2016": "2026-11-13T09:52:42.853Z",
   "dont-speak-2020": "2026-11-13T09:52:42.853Z",
-  "doraemon-2017": "2026-12-18T22:24:05.476Z",
   "doraemon-nobitas-sky-utopia-2023": "2026-11-13T09:52:44.070Z",
   "dude-where-is-my-dog-2014": "2026-11-13T09:52:44.070Z",
   "dungeons-and-dragons-2000": "2026-11-13T09:52:44.070Z",
@@ -50881,10 +51033,8 @@
   "f6-twister-2012": "2026-11-13T09:52:44.176Z",
   "falling-down-1993": "2026-11-13T09:52:44.176Z",
   "fallout-2025": "2026-11-13T09:52:45.051Z",
-  "fantastic-2020": "2026-12-18T22:24:18.181Z",
   "fast-and-furious-6-2013": "2026-11-13T09:52:45.051Z",
   "fear-the-walking-dead-2023": "2026-11-13T09:52:45.051Z",
-  "fear-the-walking-dead-2022": "2026-12-18T22:24:20.403Z",
   "frankenstein-2025": "2026-11-13T09:52:45.162Z",
   "frozen-2-2019": "2026-11-13T09:52:45.162Z",
   "g-i-joe-rise-of-cobra-2009": "2026-11-13T09:52:45.162Z",
@@ -51020,7 +51170,6 @@
   "black-hawk-down-2002": "2026-11-13T09:53:00.868Z",
   "black-sheep-2006": "2026-11-13T09:53:00.868Z",
   "blade-2-2002": "2026-11-13T09:53:00.978Z",
-  "blood-brother-2015": "2026-12-18T22:23:25.640Z",
   "cartels-2016": "2026-11-13T09:53:00.978Z",
   "cats-and-dogs-the-revenge-of-kitty-galore-2010": "2026-11-13T09:53:00.978Z",
   "charlies-angels-full-throttle-2003": "2026-11-13T09:53:00.978Z",
@@ -51031,12 +51180,10 @@
   "cracked-2022": "2026-11-13T09:53:01.085Z",
   "creators-the-past-2019": "2026-11-13T09:53:01.194Z",
   "cross-2011": "2026-11-13T09:53:01.194Z",
-  "cry-havoc-2019": "2026-12-18T22:23:41.211Z",
   "destruction-las-vegas-2013": "2026-11-13T09:53:01.194Z",
   "dont-breathe-2-2021": "2026-11-13T09:53:03.084Z",
   "dont-say-good-luck-2026": "2026-11-13T09:53:03.084Z",
   "doraemon-nobitas-new-dinosaur-2020": "2026-11-13T09:53:03.084Z",
-  "ducktales-woo-oo-2017": "2026-12-18T22:24:13.244Z",
   "dungeons-and-dragons-wrath-of-the-dragon-god-2005": "2026-11-13T09:53:03.187Z",
   "echoes-of-fear-2018": "2026-11-13T09:53:03.187Z",
   "el-mariachi-1992": "2026-11-13T09:53:03.187Z",
@@ -51064,7 +51211,6 @@
   "hollow-man-2-2006": "2026-11-13T09:53:06.063Z",
   "home-alone-2-1992": "2026-11-13T09:53:06.063Z",
   "indiana-jones-1984": "2026-11-13T09:53:06.169Z",
-  "ip-man-and-four-kings-2021": "2026-12-18T22:25:00.322Z",
   "iron-man-1-2008": "2026-11-13T09:53:06.169Z",
   "its-a-boy-girl-thing-2006": "2026-11-13T09:53:07.476Z",
   "jack-ryan-2023": "2026-11-13T09:53:07.476Z",
@@ -51191,7 +51337,6 @@
   "butchers-crossing-2022": "2026-11-13T09:53:23.408Z",
   "cabin-fever-2002": "2026-11-13T09:53:23.408Z",
   "cats-and-dogs-2001": "2026-11-13T09:53:23.512Z",
-  "changan-swordsmen-2-strange-murder-2016": "2026-12-18T22:23:31.886Z",
   "chaos-2005": "2026-11-13T09:53:23.512Z",
   "charlies-angels-2019": "2026-11-13T09:53:23.512Z",
   "chawz-2009": "2026-11-13T09:53:23.512Z",
@@ -51222,15 +51367,11 @@
   "escape-room-2017": "2026-11-13T09:53:25.567Z",
   "et-the-extra-terrestrial-1982": "2026-11-13T09:53:25.567Z",
   "follow-me-2020": "2026-11-13T09:53:25.567Z",
-  "get-millie-black-2025": "2026-12-18T22:24:29.780Z",
   "ghostquake-2012": "2026-11-13T09:53:26.550Z",
-  "groupie-2010": "2026-12-18T22:24:34.913Z",
   "guardians-of-the-galaxy-2-2017": "2026-11-13T09:53:26.550Z",
   "hansel-and-gretel-witch-hunters-2013": "2026-11-13T09:53:26.550Z",
-  "hard-hit-2021": "2026-12-18T22:24:40.935Z",
   "harlan-cobens-lazarus-2025": "2026-11-13T09:53:26.682Z",
   "heist-2015": "2026-11-13T09:53:26.682Z",
-  "hercules-in-new-york-1969": "2026-12-18T22:24:42.499Z",
   "ihostage-2025": "2026-11-13T09:53:27.595Z",
   "indiana-jones-1981": "2026-11-13T09:53:27.595Z",
   "inmate-zero-2020": "2026-11-13T09:53:27.595Z",
@@ -51238,11 +51379,9 @@
   "iron-protector-2016": "2026-11-13T09:53:27.595Z",
   "joes-college-road-trip-2026": "2026-11-13T09:53:27.595Z",
   "kill-zone-2-2015": "2026-11-13T09:53:27.702Z",
-  "killing-crisis-2021": "2026-12-18T22:25:12.228Z",
   "king-lear-2018": "2026-11-13T09:53:27.702Z",
   "kiss-kiss-2019": "2026-11-13T09:53:27.702Z",
   "knock-knock-2015": "2026-11-13T09:53:27.702Z",
-  "kris-in-bollywood-2024": "2026-12-18T22:25:13.509Z",
   "la-femme-nikita-1990": "2026-11-13T09:53:28.143Z",
   "leanne-2026": "2026-11-13T09:53:28.143Z",
   "left-behind-2014": "2026-11-13T09:53:28.282Z",
@@ -51254,7 +51393,6 @@
   "mercy-2026": "2026-11-13T09:53:29.018Z",
   "mission-impossible-2-2000": "2026-11-13T09:53:29.018Z",
   "mission-impossible-7-2023": "2026-11-13T09:53:29.018Z",
-  "motu-patlu-in-the-metal-world-2023": "2026-12-18T22:25:26.765Z",
   "mr-and-mrs-smith-2005": "2026-11-13T09:53:29.121Z",
   "mr-harrigans-phone-2022": "2026-11-13T09:53:29.121Z",
   "my-beloved-bodyguard-2016": "2026-11-13T09:53:29.121Z",
@@ -51357,10 +51495,8 @@
   "desert-warrior-2025": "2026-11-13T09:53:41.091Z",
   "die-hard-3-1995": "2026-11-13T09:53:41.198Z",
   "doctor-dolittle-2-2001": "2026-11-13T09:53:41.198Z",
-  "dong-hai-chuan-of-the-hundred-boxing-2018": "2026-12-18T22:24:05.476Z",
   "dont-knock-twice-2016": "2026-11-13T09:53:41.198Z",
   "dont-turn-out-the-lights-2024": "2026-11-13T09:53:41.198Z",
-  "doraemon-nobita-and-the-castle-of-the-undersea-devil-2026": "2026-12-18T22:24:05.476Z",
   "doraemon-nobitas-treasure-island-2018": "2026-11-13T09:53:41.828Z",
   "dracula-1992": "2026-11-13T09:53:41.828Z",
   "dream-horse-2020": "2026-11-13T09:53:41.828Z",
@@ -51374,7 +51510,6 @@
   "everythings-going-to-be-great-2025": "2026-11-13T09:53:43.457Z",
   "f9-the-fast-saga-2021": "2026-11-13T09:53:43.457Z",
   "fast-and-furious-tokyo-drift-2006": "2026-11-13T09:53:43.566Z",
-  "fearless-kung-fu-king-2020": "2026-12-18T22:24:20.403Z",
   "final-score-2019": "2026-11-13T09:53:43.566Z",
   "first-strike-1996": "2026-11-13T09:53:43.566Z",
   "flight-risk-2025": "2026-11-13T09:53:43.566Z",
@@ -51391,11 +51526,8 @@
   "hot-stuff-1979": "2026-11-13T09:53:44.794Z",
   "house-of-the-dragon-2026": "2026-11-13T09:53:44.794Z",
   "in-gods-hands-1998": "2026-11-13T09:53:45.803Z",
-  "in-the-spider-web-2007": "2026-12-18T22:24:50.762Z",
   "incision-2020": "2026-11-13T09:53:45.803Z",
-  "indiana-jones-2008": "2026-12-18T22:24:58.584Z",
   "iron-golem-2011": "2026-11-13T09:53:46.269Z",
-  "janet-planet-2023": "2026-12-18T22:25:07.374Z",
   "king-2022": "2026-11-13T09:53:46.269Z",
   "last-kung-fu-monk-2010": "2026-11-13T09:53:46.375Z",
   "lee-cronins-the-mummy-2026": "2026-11-13T09:53:46.375Z",
@@ -53762,12 +53894,12 @@
   "chengalpattu-2024": {
    "version": 2,
    "identity": "decd4eee5e2e9a8fbb5a",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:35.565Z",
-   "nextRetryAt": "2026-12-25T22:23:35.565Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:41.281Z",
+   "nextRetryAt": "2026-12-26T23:01:41.281Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -53778,8 +53910,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -54362,11 +54493,11 @@
   "double-dhamaka-2025": {
    "version": 2,
    "identity": "74a7482de1c384d21be9",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:13.244Z",
-   "nextRetryAt": "2026-12-25T22:24:13.244Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:05.990Z",
+   "nextRetryAt": "2026-12-26T23:02:05.990Z",
    "requests": 4,
    "notes": [
     {
@@ -54376,6 +54507,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -55061,11 +55195,11 @@
   "idhu-vaaliba-vayasu-2026": {
    "version": 2,
    "identity": "e8600f79e79d0149c8e3",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:50.762Z",
-   "nextRetryAt": "2026-12-25T22:24:50.762Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:43.722Z",
+   "nextRetryAt": "2026-12-26T23:02:43.722Z",
    "requests": 4,
    "notes": [
     {
@@ -55075,6 +55209,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -55334,12 +55471,12 @@
   "ipl-2023": {
    "version": 2,
    "identity": "8de7dd266af99e3420f0",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:04.682Z",
-   "nextRetryAt": "2026-12-25T22:25:04.682Z",
-   "requests": 18,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:52.880Z",
+   "nextRetryAt": "2026-12-26T23:02:52.880Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -55350,8 +55487,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -55617,12 +55753,12 @@
   "isaac-newton-so-philipose-2024": {
    "version": 2,
    "identity": "ef1bc7cc6dce8fccb15d",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:04.682Z",
-   "nextRetryAt": "2026-12-25T22:25:04.682Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:52.880Z",
+   "nextRetryAt": "2026-12-26T23:02:52.880Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -55633,8 +55769,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -55767,12 +55902,12 @@
   "jackson-bazaar-pasanga-2023": {
    "version": 2,
    "identity": "a4e4d181f7b6217cb114",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:07.374Z",
-   "nextRetryAt": "2026-12-25T22:25:07.374Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:56.603Z",
+   "nextRetryAt": "2026-12-26T23:02:56.603Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -55783,8 +55918,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -56467,12 +56601,12 @@
   "kalai-kaaviyam-2024": {
    "version": 2,
    "identity": "c314f10f415bb749d662",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:09.959Z",
-   "nextRetryAt": "2026-12-25T22:25:09.959Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:59.865Z",
+   "nextRetryAt": "2026-12-26T23:02:59.865Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -56483,8 +56617,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -56980,11 +57113,11 @@
   "knock-out-nachi-2025": {
    "version": 2,
    "identity": "14ce3f2bc22f240c0190",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:12.228Z",
-   "nextRetryAt": "2026-12-25T22:25:12.228Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:03.010Z",
+   "nextRetryAt": "2026-12-26T23:03:03.010Z",
    "requests": 4,
    "notes": [
     {
@@ -56994,6 +57127,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -63579,11 +63715,11 @@
   "motu-patlu-in-the-metal-world-2023": {
    "version": 2,
    "identity": "290eaa4cccc79da35617",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:26.765Z",
-   "nextRetryAt": "2026-12-25T22:25:26.765Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:23.594Z",
+   "nextRetryAt": "2026-12-26T23:03:23.594Z",
    "requests": 4,
    "notes": [
     {
@@ -63593,18 +63729,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "motu-patlu-and-mission-kung-fu-kid-2024": {
    "version": 2,
    "identity": "90f279658e38a119406e",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:25.981Z",
-   "nextRetryAt": "2026-12-25T22:25:25.981Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:20.964Z",
+   "nextRetryAt": "2026-12-26T23:03:20.964Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -63615,8 +63754,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -63733,16 +63871,19 @@
   "money-heist-season-2021": {
    "version": 2,
    "identity": "d4e5125ee608464688c1",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:25.981Z",
-   "nextRetryAt": "2026-12-25T22:25:25.981Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:20.964Z",
+   "nextRetryAt": "2026-12-26T23:03:20.964Z",
    "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64140,12 +64281,12 @@
   "motu-patlu-and-the-secret-of-devils-heart-2022": {
    "version": 2,
    "identity": "d95aa0ac4b29933fa8e6",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:26.765Z",
-   "nextRetryAt": "2026-12-25T22:25:26.765Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:23.594Z",
+   "nextRetryAt": "2026-12-26T23:03:23.594Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -64156,8 +64297,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64276,11 +64416,11 @@
   "monkey-leaps-through-mist": {
    "version": 2,
    "identity": "32302b8ad0988bc07297",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:25.981Z",
-   "nextRetryAt": "2026-12-25T22:25:25.981Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:20.964Z",
+   "nextRetryAt": "2026-12-26T23:03:20.964Z",
    "requests": 4,
    "notes": [
     {
@@ -64290,6 +64430,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64401,27 +64544,30 @@
   "miracles-and-confessions": {
    "version": 2,
    "identity": "3dcb51d74832bd5fa608",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:18.154Z",
-   "nextRetryAt": "2026-12-25T22:25:18.154Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:12.137Z",
+   "nextRetryAt": "2026-12-26T23:03:12.137Z",
    "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "missing-2023": {
    "version": 2,
    "identity": "47e1a370b5ae8ca34c0b",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:25.980Z",
-   "nextRetryAt": "2026-12-25T22:25:25.980Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:20.964Z",
+   "nextRetryAt": "2026-12-26T23:03:20.964Z",
    "requests": 73,
    "notes": [
     {
@@ -64440,6 +64586,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64540,12 +64689,12 @@
   "meteor-part-2-2010": {
    "version": 2,
    "identity": "bbf4f917c3a31cbf6e3e",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:18.154Z",
-   "nextRetryAt": "2026-12-25T22:25:18.154Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:12.137Z",
+   "nextRetryAt": "2026-12-26T23:03:12.137Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -64556,8 +64705,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64662,12 +64810,12 @@
   "mercenary-absolution-2015-2015": {
    "version": 2,
    "identity": "df93bb285a2dc9f202d8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:18.154Z",
-   "nextRetryAt": "2026-12-25T22:25:18.154Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:12.137Z",
+   "nextRetryAt": "2026-12-26T23:03:12.137Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -64678,8 +64826,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64703,11 +64850,11 @@
   "mando-1985": {
    "version": 2,
    "identity": "56bce3b2f3d90ce66bd0",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:18.154Z",
-   "nextRetryAt": "2026-12-25T22:25:18.154Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:12.137Z",
+   "nextRetryAt": "2026-12-26T23:03:12.137Z",
    "requests": 25,
    "notes": [
     {
@@ -64717,6 +64864,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64799,12 +64949,12 @@
   "longling-mystery-grottos-2022": {
    "version": 2,
    "identity": "b4fb9492fe9bed266dda",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:14.873Z",
-   "nextRetryAt": "2026-12-25T22:25:14.873Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:07.897Z",
+   "nextRetryAt": "2026-12-26T23:03:07.897Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -64815,8 +64965,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64844,12 +64993,12 @@
   "lake-consequence-1993": {
    "version": 2,
    "identity": "f69fdccfc433402f9a1a",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:13.509Z",
-   "nextRetryAt": "2026-12-25T22:25:13.509Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:05.405Z",
+   "nextRetryAt": "2026-12-26T23:03:05.405Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -64860,8 +65009,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -64922,11 +65070,11 @@
   "leopard-stalks-in-snow": {
    "version": 2,
    "identity": "f7a90c63cf89a0071e63",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:14.873Z",
-   "nextRetryAt": "2026-12-25T22:25:14.873Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:07.897Z",
+   "nextRetryAt": "2026-12-26T23:03:07.897Z",
    "requests": 4,
    "notes": [
     {
@@ -64936,6 +65084,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65039,11 +65190,11 @@
   "lethal-sword-2021": {
    "version": 2,
    "identity": "096b67a96576f99cec39",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:14.873Z",
-   "nextRetryAt": "2026-12-25T22:25:14.873Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:07.897Z",
+   "nextRetryAt": "2026-12-26T23:03:07.897Z",
    "requests": 4,
    "notes": [
     {
@@ -65053,18 +65204,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "kris-in-bollywood-2024": {
    "version": 2,
    "identity": "9199aaf000a929b790ee",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:13.509Z",
-   "nextRetryAt": "2026-12-25T22:25:13.509Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:05.405Z",
+   "nextRetryAt": "2026-12-26T23:03:05.405Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65075,20 +65229,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "kingdom-of-storms-2024": {
    "version": 2,
    "identity": "0cbe7fea96e4303a6a29",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:12.228Z",
-   "nextRetryAt": "2026-12-25T22:25:12.228Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:03.010Z",
+   "nextRetryAt": "2026-12-26T23:03:03.010Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65099,8 +65252,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65192,11 +65344,11 @@
   "killing-crisis-2021": {
    "version": 2,
    "identity": "0f40338ad4e4f9044290",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:12.228Z",
-   "nextRetryAt": "2026-12-25T22:25:12.228Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:03.010Z",
+   "nextRetryAt": "2026-12-26T23:03:03.010Z",
    "requests": 4,
    "notes": [
     {
@@ -65206,6 +65358,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65232,12 +65387,12 @@
   "kris-in-ande-ka-funda-2023": {
    "version": 2,
    "identity": "6e69d7f8182f710b3bb8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:13.509Z",
-   "nextRetryAt": "2026-12-25T22:25:13.509Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:05.405Z",
+   "nextRetryAt": "2026-12-26T23:03:05.405Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65248,8 +65403,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65332,12 +65486,12 @@
   "land-shark-2020-2020": {
    "version": 2,
    "identity": "7255a7c80264ee33addc",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:14.873Z",
-   "nextRetryAt": "2026-12-25T22:25:14.873Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:07.897Z",
+   "nextRetryAt": "2026-12-26T23:03:07.897Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65348,28 +65502,26 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "la-unidad-kabul-2023": {
    "version": 2,
    "identity": "61c73293389569e9d877",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:13.509Z",
-   "nextRetryAt": "2026-12-25T22:25:13.509Z",
-   "requests": 4,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:05.405Z",
+   "nextRetryAt": "2026-12-26T23:03:05.405Z",
+   "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "tv"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65386,12 +65538,12 @@
   "king-of-serpant-2021": {
    "version": 2,
    "identity": "bba99e0aa7bf33ee8608",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:12.228Z",
-   "nextRetryAt": "2026-12-25T22:25:12.228Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:03:03.010Z",
+   "nextRetryAt": "2026-12-26T23:03:03.010Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65402,20 +65554,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "jaws-1-1975": {
    "version": 2,
    "identity": "51b0b96ccbed6571dc6c",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:07.374Z",
-   "nextRetryAt": "2026-12-25T22:25:07.374Z",
-   "requests": 12,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:56.603Z",
+   "nextRetryAt": "2026-12-26T23:02:56.603Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65426,8 +65577,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65485,20 +65635,19 @@
   "is-it-cake-valentines-2026": {
    "version": 2,
    "identity": "7aa24481d5687b9cc542",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:04.682Z",
-   "nextRetryAt": "2026-12-25T22:25:04.682Z",
-   "requests": 4,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:52.880Z",
+   "nextRetryAt": "2026-12-26T23:02:52.880Z",
+   "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "tv"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65539,12 +65688,12 @@
   "judge-archer-2012": {
    "version": 2,
    "identity": "c79a5e200c384d444d9f",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:09.959Z",
-   "nextRetryAt": "2026-12-25T22:25:09.959Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:59.865Z",
+   "nextRetryAt": "2026-12-26T23:02:59.865Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65555,20 +65704,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "journey-the-kingdom-of-gods-2019": {
    "version": 2,
    "identity": "ad2c7d74c806513f7341",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:09.959Z",
-   "nextRetryAt": "2026-12-25T22:25:09.959Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:59.865Z",
+   "nextRetryAt": "2026-12-26T23:02:59.865Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65579,20 +65727,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "ip-man-the-awakening-2022": {
    "version": 2,
    "identity": "f7070eb2bff4f57ce2e7",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:04.681Z",
-   "nextRetryAt": "2026-12-25T22:25:04.681Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:52.880Z",
+   "nextRetryAt": "2026-12-26T23:02:52.880Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65603,8 +65750,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65621,27 +65767,30 @@
   "kasaragod-embassy-2026": {
    "version": 2,
    "identity": "f06061729bd7053d4255",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:09.959Z",
-   "nextRetryAt": "2026-12-25T22:25:09.959Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:59.865Z",
+   "nextRetryAt": "2026-12-26T23:02:59.865Z",
    "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "into-the-deep-2025-2025": {
    "version": 2,
    "identity": "d45d5142cb536882be25",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:00.322Z",
-   "nextRetryAt": "2026-12-25T22:25:00.322Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:49.083Z",
+   "nextRetryAt": "2026-12-26T23:02:49.083Z",
    "requests": 4,
    "notes": [
     {
@@ -65651,6 +65800,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65698,11 +65850,11 @@
   "janet-planet-2023": {
    "version": 2,
    "identity": "77766af844d8beff53b3",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:07.374Z",
-   "nextRetryAt": "2026-12-25T22:25:07.374Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:56.603Z",
+   "nextRetryAt": "2026-12-26T23:02:56.603Z",
    "requests": 4,
    "notes": [
     {
@@ -65712,17 +65864,20 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "jesus-he-lived-among-us-2011": {
    "version": 2,
    "identity": "860099df1da0edf6ebb4",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:07.374Z",
-   "nextRetryAt": "2026-12-25T22:25:07.374Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:56.603Z",
+   "nextRetryAt": "2026-12-26T23:02:56.603Z",
    "requests": 4,
    "notes": [
     {
@@ -65732,6 +65887,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65748,11 +65906,11 @@
   "into-the-spider-verse-2018": {
    "version": 2,
    "identity": "4adfb3c0cfb9822a3449",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:00.322Z",
-   "nextRetryAt": "2026-12-25T22:25:00.322Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:49.083Z",
+   "nextRetryAt": "2026-12-26T23:02:49.083Z",
    "requests": 5,
    "notes": [
     {
@@ -65762,6 +65920,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65789,12 +65950,12 @@
   "inspired-by-a-true-story-2005": {
    "version": 2,
    "identity": "997fb018dbbfe342befd",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:58.584Z",
-   "nextRetryAt": "2026-12-25T22:24:58.584Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:46.637Z",
+   "nextRetryAt": "2026-12-26T23:02:46.637Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65805,8 +65966,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65823,12 +65983,12 @@
   "ip-man-and-four-kings-2021": {
    "version": 2,
    "identity": "5d185437e1b2cf072f64",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:00.322Z",
-   "nextRetryAt": "2026-12-25T22:25:00.322Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:49.083Z",
+   "nextRetryAt": "2026-12-26T23:02:49.083Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65839,8 +65999,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65863,20 +66022,19 @@
   "i-belonged-to-your-world-2024": {
    "version": 2,
    "identity": "fad0ce18f6afa1640bfc",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:47.927Z",
-   "nextRetryAt": "2026-12-25T22:24:47.927Z",
-   "requests": 5,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:40.199Z",
+   "nextRetryAt": "2026-12-26T23:02:40.199Z",
+   "requests": 3,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "tv"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65893,12 +66051,12 @@
   "indiana-jones-1989": {
    "version": 2,
    "identity": "fc46bbfb89733a3ee1a6",
-   "status": "unresolved",
-   "reason": "ambiguous-source-credits",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:58.584Z",
-   "nextRetryAt": "2026-12-25T22:24:58.584Z",
-   "requests": 66,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:46.637Z",
+   "nextRetryAt": "2026-12-26T23:02:46.637Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65909,21 +66067,19 @@
      "type": "tv"
     },
     {
-     "reason": "ambiguous-source-credits",
-     "count": 2,
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "indiana-jones-2008": {
    "version": 2,
    "identity": "0565baaf972d0dd8decf",
-   "status": "unresolved",
-   "reason": "ambiguous-source-credits",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:58.584Z",
-   "nextRetryAt": "2026-12-25T22:24:58.584Z",
-   "requests": 71,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:46.637Z",
+   "nextRetryAt": "2026-12-26T23:02:46.637Z",
+   "requests": 12,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -65934,25 +66090,26 @@
      "type": "tv"
     },
     {
-     "reason": "ambiguous-source-credits",
-     "count": 2,
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "indian-predator-2022": {
    "version": 2,
    "identity": "c523533068ca67d81979",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:58.584Z",
-   "nextRetryAt": "2026-12-25T22:24:58.584Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:46.637Z",
+   "nextRetryAt": "2026-12-26T23:02:46.637Z",
    "requests": 6,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -65969,11 +66126,11 @@
   "honey-bunny-in-plane-hijack-2018": {
    "version": 2,
    "identity": "5e6c32fc5f1f00cf77e0",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:43.445Z",
-   "nextRetryAt": "2026-12-25T22:24:43.445Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:36.542Z",
+   "nextRetryAt": "2026-12-26T23:02:36.542Z",
    "requests": 4,
    "notes": [
     {
@@ -65983,18 +66140,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "i-choose-you-2017": {
    "version": 2,
    "identity": "53de8dc2dde4ce15a7ff",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:50.762Z",
-   "nextRetryAt": "2026-12-25T22:24:50.762Z",
-   "requests": 12,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:43.722Z",
+   "nextRetryAt": "2026-12-26T23:02:43.722Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66005,20 +66165,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "i-will-do-anything-1994": {
    "version": 2,
    "identity": "660a2d6375b00ce74aa5",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:50.762Z",
-   "nextRetryAt": "2026-12-25T22:24:50.762Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:43.722Z",
+   "nextRetryAt": "2026-12-26T23:02:43.722Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66029,8 +66188,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66047,11 +66205,11 @@
   "howl-2015": {
    "version": 2,
    "identity": "9b5498eef45aedde2d1b",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:47.927Z",
-   "nextRetryAt": "2026-12-25T22:24:47.927Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:40.199Z",
+   "nextRetryAt": "2026-12-26T23:02:40.199Z",
    "requests": 21,
    "notes": [
     {
@@ -66062,18 +66220,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "home-alone-1-1990": {
    "version": 2,
    "identity": "6e72ca5b0f6e02d6b7a9",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:42.499Z",
-   "nextRetryAt": "2026-12-25T22:24:42.499Z",
-   "requests": 10,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:34.105Z",
+   "nextRetryAt": "2026-12-26T23:02:34.105Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66084,8 +66245,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66125,11 +66285,11 @@
   "hercules-in-new-york-1969": {
    "version": 2,
    "identity": "a1e80dd4c86107445be7",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:42.499Z",
-   "nextRetryAt": "2026-12-25T22:24:42.499Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:34.105Z",
+   "nextRetryAt": "2026-12-26T23:02:34.105Z",
    "requests": 4,
    "notes": [
     {
@@ -66139,18 +66299,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "how-to-have-2023": {
    "version": 2,
    "identity": "de32b98ec3e8afc6b6e8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:47.927Z",
-   "nextRetryAt": "2026-12-25T22:24:47.927Z",
-   "requests": 37,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:40.199Z",
+   "nextRetryAt": "2026-12-26T23:02:40.199Z",
+   "requests": 8,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66161,20 +66324,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "hooded-angels-2000": {
    "version": 2,
    "identity": "c33d97395f4423264bef",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:43.445Z",
-   "nextRetryAt": "2026-12-25T22:24:43.445Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:36.542Z",
+   "nextRetryAt": "2026-12-26T23:02:36.542Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66185,8 +66347,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66224,11 +66385,11 @@
   "honey-bunny-in-double-impact-2018": {
    "version": 2,
    "identity": "51666032364620308a8e",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:42.499Z",
-   "nextRetryAt": "2026-12-25T22:24:42.499Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:34.105Z",
+   "nextRetryAt": "2026-12-26T23:02:34.105Z",
    "requests": 4,
    "notes": [
     {
@@ -66238,18 +66399,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "heart-of-a-dragon-1985": {
    "version": 2,
    "identity": "1549cc257f2a6711b57d",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:40.935Z",
-   "nextRetryAt": "2026-12-25T22:24:40.935Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:31.590Z",
+   "nextRetryAt": "2026-12-26T23:02:31.590Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66260,8 +66424,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66278,12 +66441,12 @@
   "how-to-train-your-dragon-1-2010": {
    "version": 2,
    "identity": "18dca2a4d9d4435f12ea",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:47.927Z",
-   "nextRetryAt": "2026-12-25T22:24:47.927Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:40.199Z",
+   "nextRetryAt": "2026-12-26T23:02:40.199Z",
+   "requests": 6,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66294,43 +66457,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "hong-kong-warriors-2025": {
    "version": 2,
    "identity": "0bc03f4a8533ba18eecd",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:43.445Z",
-   "nextRetryAt": "2026-12-25T22:24:43.445Z",
-   "requests": 7,
-   "notes": [
-    {
-     "reason": "no-title-year-match",
-     "type": "movie"
-    },
-    {
-     "reason": "no-title-year-match",
-     "type": "tv"
-    },
-    {
-     "reason": "no-corroborated-match",
-     "type": "movie"
-    }
-   ]
-  },
-  "honey-bunny-in-space-adventure-2018": {
-   "version": 2,
-   "identity": "f6ff9c41d0da744f6925",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:43.445Z",
-   "nextRetryAt": "2026-12-25T22:24:43.445Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:36.542Z",
+   "nextRetryAt": "2026-12-26T23:02:36.542Z",
    "requests": 4,
    "notes": [
     {
@@ -66340,6 +66478,32 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
+    }
+   ]
+  },
+  "honey-bunny-in-space-adventure-2018": {
+   "version": 2,
+   "identity": "f6ff9c41d0da744f6925",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:36.542Z",
+   "nextRetryAt": "2026-12-26T23:02:36.542Z",
+   "requests": 4,
+   "notes": [
+    {
+     "reason": "no-title-year-match",
+     "type": "movie"
+    },
+    {
+     "reason": "no-title-year-match",
+     "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66356,12 +66520,12 @@
   "hard-hit-2021": {
    "version": 2,
    "identity": "319c9258c6284410406e",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:40.935Z",
-   "nextRetryAt": "2026-12-25T22:24:40.935Z",
-   "requests": 33,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:31.590Z",
+   "nextRetryAt": "2026-12-26T23:02:31.590Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "ambiguous-title-year",
@@ -66373,19 +66537,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "honey-bunny-in-himalayan-car-rally-2018": {
    "version": 2,
    "identity": "6b09d7b2c02c4d9ae1e3",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:42.499Z",
-   "nextRetryAt": "2026-12-25T22:24:42.499Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:34.105Z",
+   "nextRetryAt": "2026-12-26T23:02:34.105Z",
    "requests": 4,
    "notes": [
     {
@@ -66395,17 +66558,20 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "heart-of-stone-2023": {
    "version": 2,
    "identity": "48be834b308ba17bf200",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:40.935Z",
-   "nextRetryAt": "2026-12-25T22:24:40.935Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:31.590Z",
+   "nextRetryAt": "2026-12-26T23:02:31.590Z",
    "requests": 11,
    "notes": [
     {
@@ -66416,6 +66582,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66452,11 +66621,11 @@
   "guru-and-bhole-as-gladiators-2018": {
    "version": 2,
    "identity": "6de8aea11a5ba61e30ae",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:35.858Z",
-   "nextRetryAt": "2026-12-25T22:24:35.858Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:28.881Z",
+   "nextRetryAt": "2026-12-26T23:02:28.881Z",
    "requests": 4,
    "notes": [
     {
@@ -66466,6 +66635,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66506,11 +66678,11 @@
   "guru-and-bhole-as-alien-busters-2018": {
    "version": 2,
    "identity": "d9e100bbe61f36cda874",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:35.858Z",
-   "nextRetryAt": "2026-12-25T22:24:35.858Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:28.881Z",
+   "nextRetryAt": "2026-12-26T23:02:28.881Z",
    "requests": 4,
    "notes": [
     {
@@ -66520,34 +66692,40 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "good-decisions-bad-results": {
    "version": 2,
    "identity": "3c71a2969224caa16018",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:34.913Z",
-   "nextRetryAt": "2026-12-25T22:24:34.913Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:26.297Z",
+   "nextRetryAt": "2026-12-26T23:02:26.297Z",
    "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "growling-tiger-roaring-wind-2019": {
    "version": 2,
    "identity": "0750f7d76eda61970479",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:35.858Z",
-   "nextRetryAt": "2026-12-25T22:24:35.858Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:28.881Z",
+   "nextRetryAt": "2026-12-26T23:02:28.881Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66558,8 +66736,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66576,12 +66753,12 @@
   "ghost-war-2026": {
    "version": 2,
    "identity": "a5ae4ec416ddeb2768bf",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:34.913Z",
-   "nextRetryAt": "2026-12-25T22:24:34.913Z",
-   "requests": 41,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:26.297Z",
+   "nextRetryAt": "2026-12-26T23:02:26.297Z",
+   "requests": 8,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66592,19 +66769,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "hammer-price": {
    "version": 2,
    "identity": "3cc6b0d8863aa4d12dc9",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:40.935Z",
-   "nextRetryAt": "2026-12-25T22:24:40.935Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:31.590Z",
+   "nextRetryAt": "2026-12-26T23:02:31.590Z",
    "requests": 4,
    "notes": [
     {
@@ -66614,17 +66790,20 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "half-step-distance-2021": {
    "version": 2,
    "identity": "3d066bcc17516c90137e",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:35.858Z",
-   "nextRetryAt": "2026-12-25T22:24:35.858Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:28.881Z",
+   "nextRetryAt": "2026-12-26T23:02:28.881Z",
    "requests": 4,
    "notes": [
     {
@@ -66634,6 +66813,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66650,28 +66832,31 @@
   "get-millie-black-2025": {
    "version": 2,
    "identity": "129f3d718da1f9a4af98",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:29.780Z",
-   "nextRetryAt": "2026-12-25T22:24:29.780Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:23.400Z",
+   "nextRetryAt": "2026-12-26T23:02:23.400Z",
    "requests": 3,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "game-of-thrones-2023": {
    "version": 2,
    "identity": "98b5399ae6c7c43df665",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:29.780Z",
-   "nextRetryAt": "2026-12-25T22:24:29.780Z",
-   "requests": 27,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:23.400Z",
+   "nextRetryAt": "2026-12-26T23:02:23.400Z",
+   "requests": 11,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66682,20 +66867,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "fury-road-2015": {
    "version": 2,
    "identity": "51afc819b7448c374125",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:24.844Z",
-   "nextRetryAt": "2026-12-25T22:24:24.844Z",
-   "requests": 18,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:19.925Z",
+   "nextRetryAt": "2026-12-26T23:02:19.925Z",
+   "requests": 6,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66706,8 +66890,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66724,12 +66907,12 @@
   "full-of-grace-2015": {
    "version": 2,
    "identity": "79cbd6f307bb5b3a2551",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:24.844Z",
-   "nextRetryAt": "2026-12-25T22:24:24.844Z",
-   "requests": 12,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:19.925Z",
+   "nextRetryAt": "2026-12-26T23:02:19.925Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66740,28 +66923,26 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "gen-z-2024": {
    "version": 2,
    "identity": "3b66ab775c0ab93dc4f3",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:29.780Z",
-   "nextRetryAt": "2026-12-25T22:24:29.780Z",
-   "requests": 40,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:23.400Z",
+   "nextRetryAt": "2026-12-26T23:02:23.400Z",
+   "requests": 21,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "tv"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66799,12 +66980,12 @@
   "gangs-of-new-york-remastered-2002": {
    "version": 2,
    "identity": "069aad5843cd285ff3ee",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:29.780Z",
-   "nextRetryAt": "2026-12-25T22:24:29.780Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:23.400Z",
+   "nextRetryAt": "2026-12-26T23:02:23.400Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66815,20 +66996,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "gods-and-kings-2014": {
    "version": 2,
    "identity": "25546001ddfeb777aa81",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:34.913Z",
-   "nextRetryAt": "2026-12-25T22:24:34.913Z",
-   "requests": 14,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:26.297Z",
+   "nextRetryAt": "2026-12-26T23:02:26.297Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66839,8 +67019,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66867,12 +67046,12 @@
   "fight-to-the-death-1993": {
    "version": 2,
    "identity": "01a4623c3a5578548b9b",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:22.389Z",
-   "nextRetryAt": "2026-12-25T22:24:22.389Z",
-   "requests": 13,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:17.253Z",
+   "nextRetryAt": "2026-12-26T23:02:17.253Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66883,8 +67062,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66915,12 +67093,12 @@
   "fierce-battle-2004": {
    "version": 2,
    "identity": "26613e6ef96478b4153a",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:20.403Z",
-   "nextRetryAt": "2026-12-25T22:24:20.403Z",
-   "requests": 17,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:14.846Z",
+   "nextRetryAt": "2026-12-26T23:02:14.846Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -66931,8 +67109,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -66968,11 +67145,11 @@
   "force-of-eagles-claw": {
    "version": 2,
    "identity": "1c0d729e5704c383b0e6",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:24.844Z",
-   "nextRetryAt": "2026-12-25T22:24:24.844Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:19.925Z",
+   "nextRetryAt": "2026-12-26T23:02:19.925Z",
    "requests": 4,
    "notes": [
     {
@@ -66982,22 +67159,28 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "fear-the-walking-dead-2022": {
    "version": 2,
    "identity": "0587a88cac5102cfcb9a",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:20.403Z",
-   "nextRetryAt": "2026-12-25T22:24:20.403Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:14.846Z",
+   "nextRetryAt": "2026-12-26T23:02:14.846Z",
    "requests": 6,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67014,12 +67197,12 @@
   "fong-sai-yuk-the-beginning-2020": {
    "version": 2,
    "identity": "9a08cf932681c9f7c2fa",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:24.844Z",
-   "nextRetryAt": "2026-12-25T22:24:24.844Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:19.925Z",
+   "nextRetryAt": "2026-12-26T23:02:19.925Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67030,8 +67213,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67058,12 +67240,12 @@
   "fly-me-to-the-moon-3d-2008": {
    "version": 2,
    "identity": "8df81e6d6e1bb6f5bba6",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:22.390Z",
-   "nextRetryAt": "2026-12-25T22:24:22.390Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:17.253Z",
+   "nextRetryAt": "2026-12-26T23:02:17.253Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67074,8 +67256,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67092,11 +67273,11 @@
   "fists-power-2021": {
    "version": 2,
    "identity": "dd4b953199c307d6b0c5",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:22.390Z",
-   "nextRetryAt": "2026-12-25T22:24:22.390Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:17.253Z",
+   "nextRetryAt": "2026-12-26T23:02:17.253Z",
    "requests": 4,
    "notes": [
     {
@@ -67106,26 +67287,28 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "family-matters-2025": {
    "version": 2,
    "identity": "06b9fc8177bf3ed8fabf",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:18.181Z",
-   "nextRetryAt": "2026-12-25T22:24:18.181Z",
-   "requests": 21,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:12.235Z",
+   "nextRetryAt": "2026-12-26T23:02:12.235Z",
+   "requests": 11,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "tv"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67165,16 +67348,19 @@
   "first-american-pope-in-history": {
    "version": 2,
    "identity": "a2d64173c1cc24cdf9cc",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:22.389Z",
-   "nextRetryAt": "2026-12-25T22:24:22.389Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:17.253Z",
+   "nextRetryAt": "2026-12-26T23:02:17.253Z",
    "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67191,12 +67377,12 @@
   "fight-the-future-1998": {
    "version": 2,
    "identity": "12a0f4b21b19136b38b8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:20.404Z",
-   "nextRetryAt": "2026-12-25T22:24:20.404Z",
-   "requests": 15,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:14.846Z",
+   "nextRetryAt": "2026-12-26T23:02:14.846Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67207,8 +67393,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67225,12 +67410,12 @@
   "fearless-kung-fu-king-2020": {
    "version": 2,
    "identity": "1c7bc8dae152dcc02ade",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:20.403Z",
-   "nextRetryAt": "2026-12-25T22:24:20.403Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:14.846Z",
+   "nextRetryAt": "2026-12-26T23:02:14.846Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67241,20 +67426,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "evil-dead-1-1981": {
    "version": 2,
    "identity": "98fb19e6a6a2b2b04e36",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:15.105Z",
-   "nextRetryAt": "2026-12-25T22:24:15.105Z",
-   "requests": 10,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:08.856Z",
+   "nextRetryAt": "2026-12-26T23:02:08.856Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67265,8 +67449,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67293,12 +67476,12 @@
   "enter-the-fist-2002": {
    "version": 2,
    "identity": "2b6a80446d790c887fec",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:15.105Z",
-   "nextRetryAt": "2026-12-25T22:24:15.105Z",
-   "requests": 12,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:08.856Z",
+   "nextRetryAt": "2026-12-26T23:02:08.856Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67309,20 +67492,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "fast-furious-hobbs-shaw-2019": {
    "version": 2,
    "identity": "68be42fad4575bcb4203",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:18.181Z",
-   "nextRetryAt": "2026-12-25T22:24:18.181Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:12.235Z",
+   "nextRetryAt": "2026-12-26T23:02:12.235Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67333,19 +67515,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "fantastic-2020": {
    "version": 2,
    "identity": "44d1b23afd2b173f2e59",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:18.181Z",
-   "nextRetryAt": "2026-12-25T22:24:18.181Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:12.235Z",
+   "nextRetryAt": "2026-12-26T23:02:12.235Z",
    "requests": 18,
    "notes": [
     {
@@ -67359,6 +67540,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67394,28 +67578,31 @@
   "excommunication-and-loyalty": {
    "version": 2,
    "identity": "4756afac1b8212170a0b",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:18.181Z",
-   "nextRetryAt": "2026-12-25T22:24:18.181Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:12.235Z",
+   "nextRetryAt": "2026-12-26T23:02:12.235Z",
    "requests": 2,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "evil-dead-4-2013": {
    "version": 2,
    "identity": "0c00ea7d9600dd1ce202",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:15.105Z",
-   "nextRetryAt": "2026-12-25T22:24:15.105Z",
-   "requests": 9,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:08.856Z",
+   "nextRetryAt": "2026-12-26T23:02:08.856Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67426,8 +67613,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67467,12 +67653,12 @@
   "ecks-vs-sever-2002": {
    "version": 2,
    "identity": "d7ce846bc55d056f0637",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:15.105Z",
-   "nextRetryAt": "2026-12-25T22:24:15.105Z",
-   "requests": 9,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:08.856Z",
+   "nextRetryAt": "2026-12-26T23:02:08.856Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67483,20 +67669,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "ducktales-woo-oo-2017": {
    "version": 2,
    "identity": "6b32faea040c7f01224d",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:13.244Z",
-   "nextRetryAt": "2026-12-25T22:24:13.244Z",
-   "requests": 6,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:05.990Z",
+   "nextRetryAt": "2026-12-26T23:02:05.990Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67507,8 +67692,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67525,12 +67709,12 @@
   "devil-20-2017": {
    "version": 2,
    "identity": "e92749e94f8d716d3556",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:54.803Z",
-   "nextRetryAt": "2026-12-25T22:23:54.803Z",
-   "requests": 29,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:54.678Z",
+   "nextRetryAt": "2026-12-26T23:01:54.678Z",
+   "requests": 6,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67541,19 +67725,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "drive-2019": {
    "version": 2,
    "identity": "605af60e2d4122eaa704",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:13.244Z",
-   "nextRetryAt": "2026-12-25T22:24:13.244Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:05.990Z",
+   "nextRetryAt": "2026-12-26T23:02:05.990Z",
    "requests": 69,
    "notes": [
     {
@@ -67572,18 +67755,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "detective-dee-2010": {
    "version": 2,
    "identity": "4f49222c11028a304105",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:51.301Z",
-   "nextRetryAt": "2026-12-25T22:23:51.301Z",
-   "requests": 64,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:51.987Z",
+   "nextRetryAt": "2026-12-26T23:01:51.987Z",
+   "requests": 8,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67594,8 +67780,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67612,12 +67797,12 @@
   "dungeons-and-dragons-2023": {
    "version": 2,
    "identity": "993f6c57bddcb34006c8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:13.244Z",
-   "nextRetryAt": "2026-12-25T22:24:13.244Z",
-   "requests": 14,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:05.990Z",
+   "nextRetryAt": "2026-12-26T23:02:05.990Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67628,20 +67813,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "doraemon-2017": {
    "version": 2,
    "identity": "136b60b6651041996534",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:05.476Z",
-   "nextRetryAt": "2026-12-25T22:24:05.476Z",
-   "requests": 103,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:57.600Z",
+   "nextRetryAt": "2026-12-26T23:01:57.600Z",
+   "requests": 10,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67652,20 +67836,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "doomed-to-dance-2021": {
    "version": 2,
    "identity": "f5a91cc2d2dffc97798f",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:05.476Z",
-   "nextRetryAt": "2026-12-25T22:24:05.476Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:57.600Z",
+   "nextRetryAt": "2026-12-26T23:01:57.600Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67676,8 +67859,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67704,12 +67886,12 @@
   "doctor-dolittle-1-1998": {
    "version": 2,
    "identity": "2ad0767d08a0b2e0cf9c",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:54.803Z",
-   "nextRetryAt": "2026-12-25T22:23:54.803Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:54.678Z",
+   "nextRetryAt": "2026-12-26T23:01:54.678Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67720,8 +67902,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67785,11 +67966,11 @@
   "doraemon-nobita-and-the-castle-of-the-undersea-devil-2026": {
    "version": 2,
    "identity": "231dbaa2a705e0cc4d9c",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:05.476Z",
-   "nextRetryAt": "2026-12-25T22:24:05.476Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:57.600Z",
+   "nextRetryAt": "2026-12-26T23:01:57.600Z",
    "requests": 5,
    "notes": [
     {
@@ -67799,17 +67980,20 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "dong-hai-chuan-of-the-hundred-boxing-2018": {
    "version": 2,
    "identity": "fff3a3f60b4a865cb5cf",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:05.476Z",
-   "nextRetryAt": "2026-12-25T22:24:05.476Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:57.600Z",
+   "nextRetryAt": "2026-12-26T23:01:57.600Z",
    "requests": 4,
    "notes": [
     {
@@ -67819,6 +68003,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67835,12 +68022,12 @@
   "damocles-2021": {
    "version": 2,
    "identity": "b3e5f7a1f536ed1463eb",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:43.730Z",
-   "nextRetryAt": "2026-12-25T22:23:43.730Z",
-   "requests": 13,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:49.121Z",
+   "nextRetryAt": "2026-12-26T23:01:49.121Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67851,8 +68038,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67883,12 +68069,12 @@
   "destruction-los-angels-2017": {
    "version": 2,
    "identity": "8a64dbe9420a71e7429c",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:51.301Z",
-   "nextRetryAt": "2026-12-25T22:23:51.301Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:51.987Z",
+   "nextRetryAt": "2026-12-26T23:01:51.987Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67899,8 +68085,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67917,12 +68102,12 @@
   "den-of-thieves-2-pantera-2025-2025": {
    "version": 2,
    "identity": "fb173e0ee9abcf358d31",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:43.730Z",
-   "nextRetryAt": "2026-12-25T22:23:43.730Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:49.122Z",
+   "nextRetryAt": "2026-12-26T23:01:49.122Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -67933,19 +68118,41 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "dhoom-1-2004": {
    "version": 2,
    "identity": "3d47edb0a0f4d9b81a3c",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:54.803Z",
-   "nextRetryAt": "2026-12-25T22:23:54.803Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:54.678Z",
+   "nextRetryAt": "2026-12-26T23:01:54.678Z",
+   "requests": 4,
+   "notes": [
+    {
+     "reason": "no-title-year-match",
+     "type": "movie"
+    },
+    {
+     "reason": "no-title-year-match",
+     "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
+    }
+   ]
+  },
+  "diamond-sword-2016": {
+   "version": 2,
+   "identity": "304f5d8aa7d4bb2181d8",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:54.678Z",
+   "nextRetryAt": "2026-12-26T23:01:54.678Z",
    "requests": 7,
    "notes": [
     {
@@ -67957,32 +68164,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
-    }
-   ]
-  },
-  "diamond-sword-2016": {
-   "version": 2,
-   "identity": "304f5d8aa7d4bb2181d8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:54.803Z",
-   "nextRetryAt": "2026-12-25T22:23:54.803Z",
-   "requests": 13,
-   "notes": [
-    {
-     "reason": "no-title-year-match",
-     "type": "movie"
-    },
-    {
-     "reason": "no-title-year-match",
-     "type": "tv"
-    },
-    {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -67999,12 +68181,12 @@
   "detective-dee-dragon-palace-2020": {
    "version": 2,
    "identity": "68c7a26a6b6fae8c2913",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:51.301Z",
-   "nextRetryAt": "2026-12-25T22:23:51.301Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:51.987Z",
+   "nextRetryAt": "2026-12-26T23:01:51.987Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68015,20 +68197,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "creepy-crawly-2023": {
    "version": 2,
    "identity": "4b2b93e6fac77f8b6b76",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:41.211Z",
-   "nextRetryAt": "2026-12-25T22:23:41.211Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:46.554Z",
+   "nextRetryAt": "2026-12-26T23:01:46.554Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68039,20 +68220,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "desert-child-2026": {
    "version": 2,
    "identity": "7dc39bace0e6eaf799a9",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:51.301Z",
-   "nextRetryAt": "2026-12-25T22:23:51.301Z",
-   "requests": 13,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:51.987Z",
+   "nextRetryAt": "2026-12-26T23:01:51.987Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68063,8 +68243,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68081,12 +68260,12 @@
   "descendants-1-2015": {
    "version": 2,
    "identity": "25f7385490f59c6f7cff",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:43.730Z",
-   "nextRetryAt": "2026-12-25T22:23:43.730Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:49.122Z",
+   "nextRetryAt": "2026-12-26T23:01:49.122Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68097,8 +68276,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68115,12 +68293,12 @@
   "cloudy-with-a-chance-of-meatballs-1-2009": {
    "version": 2,
    "identity": "5b181718581bb80d47be",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:37.279Z",
-   "nextRetryAt": "2026-12-25T22:23:37.279Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:43.858Z",
+   "nextRetryAt": "2026-12-26T23:01:43.858Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68131,8 +68309,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68149,12 +68326,12 @@
   "day-of-destruction-2004": {
    "version": 2,
    "identity": "744908eb4d16f7ec1ccb",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:43.730Z",
-   "nextRetryAt": "2026-12-25T22:23:43.730Z",
-   "requests": 14,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:49.122Z",
+   "nextRetryAt": "2026-12-26T23:01:49.122Z",
+   "requests": 7,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68165,8 +68342,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68213,12 +68389,12 @@
   "chinese-zodiac-cz12-2012": {
    "version": 2,
    "identity": "e6c63aed0f9626c6221f",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:37.279Z",
-   "nextRetryAt": "2026-12-25T22:23:37.279Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:43.858Z",
+   "nextRetryAt": "2026-12-26T23:01:43.858Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68229,20 +68405,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "cry-havoc-2019": {
    "version": 2,
    "identity": "e06149b64769a17a2cdf",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:41.211Z",
-   "nextRetryAt": "2026-12-25T22:23:41.211Z",
-   "requests": 10,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:46.554Z",
+   "nextRetryAt": "2026-12-26T23:01:46.554Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68253,8 +68428,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68297,11 +68471,11 @@
   "changan-swordsmen-2-strange-murder-2016": {
    "version": 2,
    "identity": "6607f36c96c44d4fb64d",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.886Z",
-   "nextRetryAt": "2026-12-25T22:23:31.886Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:37.365Z",
+   "nextRetryAt": "2026-12-26T23:01:37.365Z",
    "requests": 5,
    "notes": [
     {
@@ -68311,17 +68485,20 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "corridor-of-uncertainty": {
    "version": 2,
    "identity": "1e1c507193228f36c8e7",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:41.211Z",
-   "nextRetryAt": "2026-12-25T22:23:41.211Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:46.554Z",
+   "nextRetryAt": "2026-12-26T23:01:46.554Z",
    "requests": 4,
    "notes": [
     {
@@ -68331,18 +68508,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "convergence-2015": {
    "version": 2,
    "identity": "57362cda88f327ca6b26",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:41.211Z",
-   "nextRetryAt": "2026-12-25T22:23:41.211Z",
-   "requests": 33,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:46.554Z",
+   "nextRetryAt": "2026-12-26T23:01:46.554Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68353,8 +68533,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68371,11 +68550,11 @@
   "confidential-assignment-2-2022": {
    "version": 2,
    "identity": "b7e34c144cba7b66c584",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:37.279Z",
-   "nextRetryAt": "2026-12-25T22:23:37.279Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:43.858Z",
+   "nextRetryAt": "2026-12-26T23:01:43.858Z",
    "requests": 5,
    "notes": [
     {
@@ -68385,6 +68564,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68465,11 +68647,11 @@
   "chinese-wrestling-legend-of-the-hundred-fist-2020": {
    "version": 2,
    "identity": "f930ad449ae555817ae8",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:37.279Z",
-   "nextRetryAt": "2026-12-25T22:23:37.279Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:43.858Z",
+   "nextRetryAt": "2026-12-26T23:01:43.858Z",
    "requests": 4,
    "notes": [
     {
@@ -68479,18 +68661,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "china-cry-a-true-story-1990": {
    "version": 2,
    "identity": "7ae470ce02e571ac3e49",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:35.565Z",
-   "nextRetryAt": "2026-12-25T22:23:35.565Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:41.281Z",
+   "nextRetryAt": "2026-12-26T23:01:41.281Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68501,8 +68686,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68519,11 +68703,11 @@
   "chhota-bheem-adventure-of-persia-2023": {
    "version": 2,
    "identity": "1f4ded8dd8b6c93e2ccb",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:35.565Z",
-   "nextRetryAt": "2026-12-25T22:23:35.565Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:41.281Z",
+   "nextRetryAt": "2026-12-26T23:01:41.281Z",
    "requests": 4,
    "notes": [
     {
@@ -68533,18 +68717,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "changan-swordsmen-mystery-of-gods-wrath-2016": {
    "version": 2,
    "identity": "f26abb2290afed2809fb",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:35.564Z",
-   "nextRetryAt": "2026-12-25T22:23:35.564Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:41.281Z",
+   "nextRetryAt": "2026-12-26T23:01:41.281Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68555,19 +68742,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "changan-swordsmen-4-the-pomegranate-beauty-2018": {
    "version": 2,
    "identity": "d8b1d0af646aeb7b8243",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.886Z",
-   "nextRetryAt": "2026-12-25T22:23:31.886Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:37.365Z",
+   "nextRetryAt": "2026-12-26T23:01:37.365Z",
    "requests": 4,
    "notes": [
     {
@@ -68577,6 +68763,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68593,11 +68782,11 @@
   "chang-an-fog-monster-2020": {
    "version": 2,
    "identity": "96b4ae6e8211edf05cd3",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.886Z",
-   "nextRetryAt": "2026-12-25T22:23:31.886Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:37.365Z",
+   "nextRetryAt": "2026-12-26T23:01:37.365Z",
    "requests": 5,
    "notes": [
     {
@@ -68607,18 +68796,21 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "caught-in-the-eye-of-the-storm-1998": {
    "version": 2,
    "identity": "77ab56c97a0246a1da1d",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.014Z",
-   "nextRetryAt": "2026-12-25T22:23:31.014Z",
-   "requests": 9,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:34.757Z",
+   "nextRetryAt": "2026-12-26T23:01:34.757Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68629,19 +68821,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "changan-swordsmen-3-twelve-warriors-2017": {
    "version": 2,
    "identity": "f984d5ed26946a7ee750",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.886Z",
-   "nextRetryAt": "2026-12-25T22:23:31.886Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:37.365Z",
+   "nextRetryAt": "2026-12-26T23:01:37.365Z",
    "requests": 4,
    "notes": [
     {
@@ -68651,6 +68842,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68667,12 +68861,12 @@
   "catching-fire-2013": {
    "version": 2,
    "identity": "bb22387a02476ea14e80",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.014Z",
-   "nextRetryAt": "2026-12-25T22:23:31.014Z",
-   "requests": 14,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:34.757Z",
+   "nextRetryAt": "2026-12-26T23:01:34.757Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68683,19 +68877,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "calm-down-master-2018": {
    "version": 2,
    "identity": "f353714e8e862ebde5be",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.014Z",
-   "nextRetryAt": "2026-12-25T22:23:31.014Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:34.757Z",
+   "nextRetryAt": "2026-12-26T23:01:34.757Z",
    "requests": 4,
    "notes": [
     {
@@ -68705,6 +68898,9 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68731,11 +68927,11 @@
   "burial-2022": {
    "version": 2,
    "identity": "fe411307ed174061dbb5",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:31.014Z",
-   "nextRetryAt": "2026-12-25T22:23:31.014Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:34.757Z",
+   "nextRetryAt": "2026-12-26T23:01:34.757Z",
    "requests": 14,
    "notes": [
     {
@@ -68746,35 +68942,41 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "breathe": {
    "version": 2,
    "identity": "fa567a123c23d8147360",
-   "status": "unresolved",
-   "reason": "ambiguous-title-year",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:28.553Z",
-   "nextRetryAt": "2026-12-25T22:23:28.553Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:31.477Z",
+   "nextRetryAt": "2026-12-26T23:01:31.477Z",
    "requests": 10,
    "notes": [
     {
      "reason": "ambiguous-title-year",
      "count": 3,
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
   "breaking-dawn-2-2012": {
    "version": 2,
    "identity": "61c6e653fd1f8a0d5661",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:28.553Z",
-   "nextRetryAt": "2026-12-25T22:23:28.553Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:31.477Z",
+   "nextRetryAt": "2026-12-26T23:01:31.477Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68785,8 +68987,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68803,12 +69004,12 @@
   "boonie-bears-guardian-code-2024": {
    "version": 2,
    "identity": "4143ca73eaa928777146",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:26.680Z",
-   "nextRetryAt": "2026-12-25T22:23:26.680Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:28.589Z",
+   "nextRetryAt": "2026-12-26T23:01:28.589Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68819,20 +69020,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "breaking-dawn-1-2011": {
    "version": 2,
    "identity": "bc08578c6572efe7650e",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:28.553Z",
-   "nextRetryAt": "2026-12-25T22:23:28.553Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:31.477Z",
+   "nextRetryAt": "2026-12-26T23:01:31.477Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68843,20 +69043,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "born-to-defense-1986": {
    "version": 2,
    "identity": "4262d34fad17e551a0ab",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:26.680Z",
-   "nextRetryAt": "2026-12-25T22:23:26.680Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:28.589Z",
+   "nextRetryAt": "2026-12-26T23:01:28.589Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68867,8 +69066,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68885,51 +69083,11 @@
   "boy-genius-2001": {
    "version": 2,
    "identity": "81c7d79de3c4eb5ddaf8",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:28.553Z",
-   "nextRetryAt": "2026-12-25T22:23:28.553Z",
-   "requests": 14,
-   "notes": [
-    {
-     "reason": "no-title-year-match",
-     "type": "movie"
-    },
-    {
-     "reason": "no-title-year-match",
-     "type": "tv"
-    },
-    {
-     "reason": "no-corroborated-match",
-     "type": "movie"
-    }
-   ]
-  },
-  "bommi-and-friends": {
-   "version": 2,
-   "identity": "2f3c8a97e93cd2e00f33",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:26.680Z",
-   "nextRetryAt": "2026-12-25T22:23:26.680Z",
-   "requests": 2,
-   "notes": [
-    {
-     "reason": "no-title-year-match",
-     "type": "tv"
-    }
-   ]
-  },
-  "bogota-city-of-the-lost-2025": {
-   "version": 2,
-   "identity": "78ba83d361374ba34995",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:26.680Z",
-   "nextRetryAt": "2026-12-25T22:23:26.680Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:31.477Z",
+   "nextRetryAt": "2026-12-26T23:01:31.477Z",
    "requests": 7,
    "notes": [
     {
@@ -68941,8 +69099,49 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
+     "reason": "source-unavailable"
+    }
+   ]
+  },
+  "bommi-and-friends": {
+   "version": 2,
+   "identity": "2f3c8a97e93cd2e00f33",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:28.589Z",
+   "nextRetryAt": "2026-12-26T23:01:28.589Z",
+   "requests": 2,
+   "notes": [
+    {
+     "reason": "no-title-year-match",
+     "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
+    }
+   ]
+  },
+  "bogota-city-of-the-lost-2025": {
+   "version": 2,
+   "identity": "78ba83d361374ba34995",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:28.589Z",
+   "nextRetryAt": "2026-12-26T23:01:28.589Z",
+   "requests": 4,
+   "notes": [
+    {
+     "reason": "no-title-year-match",
      "type": "movie"
+    },
+    {
+     "reason": "no-title-year-match",
+     "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -68959,12 +69158,12 @@
   "blood-valentine-2021": {
    "version": 2,
    "identity": "b6aeaa71b1905f9befab",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:25.641Z",
-   "nextRetryAt": "2026-12-25T22:23:25.641Z",
-   "requests": 11,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:26.220Z",
+   "nextRetryAt": "2026-12-26T23:01:26.220Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -68975,43 +69174,18 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "blood-wings-1993": {
    "version": 2,
    "identity": "e9c3285dc9ace9c35714",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:25.641Z",
-   "nextRetryAt": "2026-12-25T22:23:25.641Z",
-   "requests": 8,
-   "notes": [
-    {
-     "reason": "no-title-year-match",
-     "type": "movie"
-    },
-    {
-     "reason": "no-title-year-match",
-     "type": "tv"
-    },
-    {
-     "reason": "no-corroborated-match",
-     "type": "movie"
-    }
-   ]
-  },
-  "black-heart-white-mountain": {
-   "version": 2,
-   "identity": "2d0e1587a1a48266c887",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:14.957Z",
-   "nextRetryAt": "2026-12-25T22:23:14.957Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:26.220Z",
+   "nextRetryAt": "2026-12-26T23:01:26.220Z",
    "requests": 4,
    "notes": [
     {
@@ -69021,6 +69195,32 @@
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
+    }
+   ]
+  },
+  "black-heart-white-mountain": {
+   "version": 2,
+   "identity": "2d0e1587a1a48266c887",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:23.229Z",
+   "nextRetryAt": "2026-12-26T23:01:23.229Z",
+   "requests": 4,
+   "notes": [
+    {
+     "reason": "no-title-year-match",
+     "type": "movie"
+    },
+    {
+     "reason": "no-title-year-match",
+     "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -69037,12 +69237,12 @@
   "blink-nat-geo-2024": {
    "version": 2,
    "identity": "61dcf908f2eb3a5db8df",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:25.640Z",
-   "nextRetryAt": "2026-12-25T22:23:25.640Z",
-   "requests": 7,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:26.220Z",
+   "nextRetryAt": "2026-12-26T23:01:26.220Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -69053,20 +69253,19 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
   "bird-flu-in-america-2006": {
    "version": 2,
    "identity": "575cb6b4478c188c934b",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:14.956Z",
-   "nextRetryAt": "2026-12-25T22:23:14.956Z",
-   "requests": 9,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:23.229Z",
+   "nextRetryAt": "2026-12-26T23:01:23.229Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -69077,8 +69276,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -69118,12 +69316,12 @@
   "birth-of-a-legend-2016": {
    "version": 2,
    "identity": "60c409068281b6fab682",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:14.957Z",
-   "nextRetryAt": "2026-12-25T22:23:14.957Z",
-   "requests": 20,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:23.229Z",
+   "nextRetryAt": "2026-12-26T23:01:23.229Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -69134,8 +69332,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -69165,12 +69362,12 @@
   "birth-of-the-dragon-2016": {
    "version": 2,
    "identity": "548ee25182896fab419c",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:14.957Z",
-   "nextRetryAt": "2026-12-25T22:23:14.957Z",
-   "requests": 8,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:23.229Z",
+   "nextRetryAt": "2026-12-26T23:01:23.229Z",
+   "requests": 4,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -69181,8 +69378,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -70348,16 +70544,19 @@
   "into-the-badlands-2017": {
    "version": 2,
    "identity": "adc91e92122c6f383332",
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:25:00.322Z",
-   "nextRetryAt": "2026-12-25T22:25:00.322Z",
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:49.083Z",
+   "nextRetryAt": "2026-12-26T23:02:49.083Z",
    "requests": 3,
    "notes": [
     {
      "reason": "no-title-year-match",
      "type": "tv"
+    },
+    {
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -79679,12 +79878,12 @@
   "blood-brother-2015": {
    "version": 2,
    "identity": "d73cf5bdb43cb1c37355",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:23:25.640Z",
-   "nextRetryAt": "2026-12-25T22:23:25.640Z",
-   "requests": 98,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:01:26.220Z",
+   "nextRetryAt": "2026-12-26T23:01:26.220Z",
+   "requests": 15,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -79695,8 +79894,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -79868,24 +80066,15 @@
   "groupie-2010": {
    "version": 2,
    "identity": "cde043b4f9e2ae753cd5",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:34.913Z",
-   "nextRetryAt": "2026-12-25T22:24:34.913Z",
-   "requests": 29,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:26.297Z",
+   "nextRetryAt": "2026-12-26T23:02:26.297Z",
+   "requests": 5,
    "notes": [
     {
-     "reason": "no-title-year-match",
-     "type": "movie"
-    },
-    {
-     "reason": "no-title-year-match",
-     "type": "tv"
-    },
-    {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
@@ -80002,12 +80191,12 @@
   "in-the-spider-web-2007": {
    "version": 2,
    "identity": "b7304e511d3b889d12ed",
-   "status": "unresolved",
-   "reason": "no-corroborated-match",
-   "attempts": 7,
-   "checkedAt": "2026-12-18T22:24:50.762Z",
-   "nextRetryAt": "2026-12-25T22:24:50.762Z",
-   "requests": 17,
+   "status": "unavailable",
+   "reason": "source-unavailable",
+   "attempts": 8,
+   "checkedAt": "2026-12-25T23:02:43.722Z",
+   "nextRetryAt": "2026-12-26T23:02:43.722Z",
+   "requests": 5,
    "notes": [
     {
      "reason": "no-title-year-match",
@@ -80018,8 +80207,7 @@
      "type": "tv"
     },
     {
-     "reason": "no-corroborated-match",
-     "type": "movie"
+     "reason": "source-unavailable"
     }
    ]
   },
