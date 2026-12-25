@@ -7174,7 +7174,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/attu-tamil-movie-moviesda/",
-   "fetchedAt": "2026-12-23T23:53:39.981Z",
+   "fetchedAt": "2026-12-24T23:49:45.221Z",
    "sourceTitle": "Attu (2017) HQ DVDScr Tamil Movie",
    "sourceYear": 2017,
    "directors": [],
@@ -83933,7 +83933,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:05:08.529Z",
+   "fetchedAt": "2026-12-24T23:46:57.922Z",
    "sourceTitle": "Ali Baba aur 40 Bhoot (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -95468,7 +95468,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mammattiyaan-stars-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:26:07.244Z",
+   "fetchedAt": "2026-12-24T23:58:36.188Z",
    "sourceTitle": "Mammattiyaan Stars (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -95870,7 +95870,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/matka-king-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:26:40.651Z",
+   "fetchedAt": "2026-12-24T23:58:56.644Z",
    "sourceTitle": "Matka King (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96112,7 +96112,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/operation-safed-sagar-the-untold-story-of-the-kargil-war-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:31:42.973Z",
+   "fetchedAt": "2026-12-25T00:02:19.480Z",
    "sourceTitle": "Operation Safed Sagar The Untold Story of the Kargil War (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96282,7 +96282,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pochamma-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:35:48.004Z",
+   "fetchedAt": "2026-12-25T00:05:25.019Z",
    "sourceTitle": "Pochamma (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96476,7 +96476,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pritam-and-pedro-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:35:17.026Z",
+   "fetchedAt": "2026-12-25T00:04:44.243Z",
    "sourceTitle": "Pritam and Pedro (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96808,7 +96808,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/raakh-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:36:55.635Z",
+   "fetchedAt": "2026-12-25T00:06:12.150Z",
    "sourceTitle": "Raakh (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -99755,6 +99755,54 @@
     "url": "https://play.onestream.today/stream/page/103922",
     "season": 1,
     "episode": 56
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104551",
+    "season": 1,
+    "episode": 61
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104555",
+    "season": 1,
+    "episode": 61
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104552",
+    "season": 1,
+    "episode": 62
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104556",
+    "season": 1,
+    "episode": 62
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104553",
+    "season": 1,
+    "episode": 63
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104557",
+    "season": 1,
+    "episode": 63
+   },
+   {
+    "quality": "1080p",
+    "url": "https://play.onestream.today/stream/page/104554",
+    "season": 1,
+    "episode": 64
+   },
+   {
+    "quality": "720p",
+    "url": "https://play.onestream.today/stream/page/104558",
+    "season": 1,
+    "episode": 64
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/7JAvG06DB9UMw6TXDUwuLomTgDu.jpg",
@@ -100428,15 +100476,67 @@
         "url": "https://play.onestream.today/stream/page/103922"
        }
       ]
+     },
+     {
+      "episode": 61,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104551"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104555"
+       }
+      ]
+     },
+     {
+      "episode": 62,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104552"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104556"
+       }
+      ]
+     },
+     {
+      "episode": 63,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104553"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104557"
+       }
+      ]
+     },
+     {
+      "episode": 64,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://play.onestream.today/stream/page/104554"
+       },
+       {
+        "quality": "720p",
+        "url": "https://play.onestream.today/stream/page/104558"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-05T08:04:51.813Z",
+  "updatedAt": "2026-12-25T00:04:41.967Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/part-timers-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:32:30.687Z",
+   "fetchedAt": "2026-12-25T00:02:49.995Z",
    "sourceTitle": "Part Timers (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -106166,7 +106266,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:17:13.257Z",
+   "fetchedAt": "2026-12-24T23:53:10.948Z",
    "sourceTitle": "Hunkkaar The Roar (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -116785,7 +116885,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/resort-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T23:25:41.841Z",
+   "fetchedAt": "2026-12-25T00:06:37.015Z",
    "sourceTitle": "Resort (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -118808,7 +118908,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/maamla-legal-hai-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:27:18.757Z",
+   "fetchedAt": "2026-12-24T23:59:20.939Z",
    "sourceTitle": "Maamla Legal Hai (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -118975,7 +119075,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ma-ka-sum-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:27:38.536Z",
+   "fetchedAt": "2026-12-24T23:59:33.301Z",
    "sourceTitle": "Ma Ka Sum (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -119169,7 +119269,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/muthu-alias-kaattaan-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-17T01:27:58.210Z",
+   "fetchedAt": "2026-12-24T23:59:45.747Z",
    "sourceTitle": "Muthu Alias Kaattaan (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -345272,7 +345372,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/suzhal-2-the-vortex-2025-movie/",
-   "fetchedAt": "2026-12-24T00:17:46.599Z",
+   "fetchedAt": "2026-12-25T00:08:57.918Z",
    "sourceTitle": "Suzhal 2 The Vortex (2025)",
    "sourceYear": 2025,
    "directors": [
@@ -349489,7 +349589,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/anantham-2022-tamil-movie/",
-   "fetchedAt": "2026-12-23T23:51:52.576Z",
+   "fetchedAt": "2026-12-24T23:48:35.440Z",
    "sourceTitle": "Anantham (2022)",
    "sourceYear": 2022,
    "directors": [
@@ -356184,7 +356284,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/emoji-2022-tamil-movie/",
-   "fetchedAt": "2026-12-23T23:55:56.165Z",
+   "fetchedAt": "2026-12-24T23:50:57.619Z",
    "sourceTitle": "Emoji (2022)",
    "sourceYear": 2022,
    "directors": [],
@@ -356369,7 +356469,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/expiry-date-season-01-2021-movie/",
-   "fetchedAt": "2026-12-23T23:57:03.322Z",
+   "fetchedAt": "2026-12-24T23:51:42.804Z",
    "sourceTitle": "Expiry Date Season 01 (2021) Tamil Movie",
    "sourceYear": 2021,
    "directors": [],
@@ -357253,7 +357353,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/eganapuram-2016-tamil-movie/",
-   "fetchedAt": "2026-12-23T23:58:12.875Z",
+   "fetchedAt": "2026-12-24T23:52:31.531Z",
    "sourceTitle": "Eganapuram (2016) Tamil DVDScr Tamil Movie",
    "sourceYear": 2016,
    "directors": [],
@@ -361868,7 +361968,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kuthukku-pathu-2022-tamil-movie/",
-   "fetchedAt": "2026-12-24T00:04:15.986Z",
+   "fetchedAt": "2026-12-24T23:54:14.205Z",
    "sourceTitle": "Kuthukku Pathu (2022)",
    "sourceYear": 2022,
    "directors": [
@@ -361980,7 +362080,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kaarmegam-2022-tamil-movie/",
-   "fetchedAt": "2026-12-24T00:06:55.435Z",
+   "fetchedAt": "2026-12-24T23:55:45.679Z",
    "sourceTitle": "Kaarmegam (2022)",
    "sourceYear": 2022,
    "directors": [
@@ -363227,7 +363327,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kuruthi-kalam-season-01-2021-movie/",
-   "fetchedAt": "2026-12-24T00:08:04.839Z",
+   "fetchedAt": "2026-12-24T23:56:35.052Z",
    "sourceTitle": "Kuruthi Kalam  Season 01 (2021) Tamil Movie",
    "sourceYear": 2021,
    "directors": [],
@@ -364590,7 +364690,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kadaikutty-singam-2018-movie/",
-   "fetchedAt": "2026-12-24T00:09:18.730Z",
+   "fetchedAt": "2026-12-24T23:57:27.502Z",
    "sourceTitle": "Kadaikutty Singam (2018)",
    "sourceYear": 2018,
    "directors": [
@@ -366557,7 +366657,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kaththi-sandai-2016-tamil-movie/",
-   "fetchedAt": "2026-12-24T00:10:16.008Z",
+   "fetchedAt": "2026-12-24T23:58:01.552Z",
    "sourceTitle": "Kaththi Sandai (2016) HQ DVDScr  Tamil Movie",
    "sourceYear": 2016,
    "directors": [],
@@ -367562,7 +367662,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/maharani-2022-tamil-movie/",
-   "fetchedAt": "2026-12-24T00:12:39.365Z",
+   "fetchedAt": "2026-12-25T00:00:15.250Z",
    "sourceTitle": "Maharani (2022)",
    "sourceYear": 2022,
    "directors": [
@@ -368987,7 +369087,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/mirzapur-season-2-2020-movie/",
-   "fetchedAt": "2026-12-24T00:13:55.059Z",
+   "fetchedAt": "2026-12-25T00:01:06.144Z",
    "sourceTitle": "Mirzapur Season 2 (2020) Tamil Movie",
    "sourceYear": 2020,
    "directors": [],
@@ -380788,7 +380888,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/singa-penne-season-01-tamil-movie-moviesda/",
-   "fetchedAt": "2026-12-24T00:19:48.994Z",
+   "fetchedAt": "2026-12-25T00:10:16.080Z",
    "sourceTitle": "Singa Penne Season 01 (2020) Tamil Movie",
    "sourceYear": 2020,
    "directors": [],
@@ -381329,7 +381429,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/scam-1992-season-01-2020-movie/",
-   "fetchedAt": "2026-12-24T00:20:56.524Z",
+   "fetchedAt": "2026-12-25T00:10:59.562Z",
    "sourceTitle": "Scam 1992 Season 01 (2020) Tamil Movie",
    "sourceYear": 2020,
    "directors": [],
@@ -385590,7 +385690,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/thamizh-padam-2-2018-movie/",
-   "fetchedAt": "2026-12-24T00:24:01.340Z",
+   "fetchedAt": "2026-12-25T00:13:01.050Z",
    "sourceTitle": "Thamizh Padam 2 (2018)",
    "sourceYear": 2018,
    "directors": [
@@ -388470,7 +388570,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/vadham-season-1-2021-movie/",
-   "fetchedAt": "2026-12-24T00:25:11.903Z",
+   "fetchedAt": "2026-12-25T00:13:51.615Z",
    "sourceTitle": "Vadham-Season 1 (2021) Tamil Movie",
    "sourceYear": 2021,
    "directors": [],
@@ -391294,7 +391394,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/your-honor-season-01-2020-movie/",
-   "fetchedAt": "2026-12-24T00:27:08.442Z",
+   "fetchedAt": "2026-12-25T00:14:57.115Z",
    "sourceTitle": "Your Honor  Season 01 (2020) Tamil Movie",
    "sourceYear": 2020,
    "directors": [],
@@ -392095,7 +392195,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/sampurna-2022-tamil-movie/",
-   "fetchedAt": "2026-12-24T00:17:09.157Z",
+   "fetchedAt": "2026-12-25T00:08:34.139Z",
    "sourceTitle": "Sampurna (2022)",
    "sourceYear": 2022,
    "directors": [
@@ -399197,6 +399297,11 @@
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "metadataVerification": {
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-25T00:15:44.710Z"
   }
  },
  {
@@ -399214,10 +399319,10 @@
     "url": "https://play.onestream.today/stream/page/104742"
    }
   ],
-  "poster": "https://moviesda.ski/uploads/posters/cosmic-samson-2026.jpg",
-  "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+  "rating": 6.9,
+  "tmdbId": 1179380,
+  "imdbId": "tt39139918",
   "addedAt": "2026-12-24T23:43:53.126Z",
   "sourceMetadata": {
    "available": true,
@@ -399234,11 +399339,27 @@
     "Miya George"
    ]
   },
-  "category": "tamil-movie",
-  "categorySource": "site",
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 1
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ml",
+  "tmdbTitle": "Cosmic Samson",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-25T00:15:44.710Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-25T00:15:44.710Z",
+   "tmdbId": 1179380,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1179380",
+    "https://moviesda36.com/cosmic-samson-2026-tamil-movie/"
+   ]
   }
  },
  {
@@ -399289,6 +399410,11 @@
   "sourceOrder": {
    "year": 2026,
    "position": 2
+  },
+  "metadataVerification": {
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-25T00:15:44.710Z"
   }
  }
 ]
