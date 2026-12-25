@@ -97170,6 +97170,23 @@
    "checkedAt": "2026-12-25T01:29:51.720Z",
    "nextRetryAt": "2027-01-24T01:29:51.720Z",
    "requests": 4
+  },
+  "king-2026": {
+   "version": 2,
+   "identity": "75a7b6bab8e09008d6cc",
+   "status": "unavailable",
+   "reason": "candidate-scope-truncated",
+   "attempts": 1,
+   "checkedAt": "2026-12-25T11:05:30.322Z",
+   "nextRetryAt": "2026-12-25T12:05:30.322Z",
+   "requests": 1,
+   "notes": [
+    {
+     "reason": "candidate-scope-truncated",
+     "type": "movie",
+     "year": 2026
+    }
+   ]
   }
  }
 }

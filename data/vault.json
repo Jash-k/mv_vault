@@ -399909,6 +399909,11 @@
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "metadataVerification": {
+   "status": "unavailable",
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-25T11:05:30.322Z"
   }
  }
 ]
