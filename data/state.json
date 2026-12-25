@@ -50147,6 +50147,18 @@
    "kind": "movie",
    "v": 4,
    "incomplete": false
+  },
+  "https://isaidub.green/movie/emily-in-paris-2026-tamil-dubbed-web-series/": {
+   "at": "2026-12-25T01:29:44.096Z",
+   "embeds": 20,
+   "kind": "series",
+   "v": 4
+  },
+  "https://isaidub.green/movie/adhure-hum-adhure-tum-2026-tamil-dubbed-movie/": {
+   "at": "2026-12-25T01:29:46.606Z",
+   "embeds": 2,
+   "kind": "movie",
+   "v": 4
   }
  },
  "movies": {},
@@ -52974,9 +52986,9 @@
    "identity": "9b818035e01f91ab9da8",
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "attempts": 28,
-   "checkedAt": "2026-12-24T00:28:58.548Z",
-   "nextRetryAt": "2026-12-25T00:28:58.548Z",
+   "attempts": 29,
+   "checkedAt": "2026-12-25T01:29:53.685Z",
+   "nextRetryAt": "2026-12-26T01:29:53.685Z",
    "requests": 39,
    "notes": [
     {
@@ -53264,9 +53276,9 @@
    "identity": "5463065368f9f0f8e510",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 28,
-   "checkedAt": "2026-12-24T00:28:58.549Z",
-   "nextRetryAt": "2026-12-25T00:28:58.549Z",
+   "attempts": 29,
+   "checkedAt": "2026-12-25T01:29:53.685Z",
+   "nextRetryAt": "2026-12-26T01:29:53.685Z",
    "requests": 2,
    "notes": [
     {
@@ -82896,9 +82908,9 @@
    "identity": "9b1870004d1a58db91c3",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 28,
-   "checkedAt": "2026-12-24T00:28:54.582Z",
-   "nextRetryAt": "2026-12-25T00:28:54.582Z",
+   "attempts": 29,
+   "checkedAt": "2026-12-25T01:29:51.720Z",
+   "nextRetryAt": "2026-12-26T01:29:51.720Z",
    "requests": 58,
    "notes": [
     {
@@ -84058,9 +84070,9 @@
    "identity": "1ede9b61b1f5fd0cc67b",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 26,
-   "checkedAt": "2026-12-24T00:28:54.582Z",
-   "nextRetryAt": "2026-12-25T00:28:54.582Z",
+   "attempts": 27,
+   "checkedAt": "2026-12-25T01:29:51.720Z",
+   "nextRetryAt": "2026-12-26T01:29:51.720Z",
    "requests": 1,
    "notes": [
     {
@@ -96180,9 +96192,9 @@
    "identity": "b26c8b52a1200f728864",
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "attempts": 14,
-   "checkedAt": "2026-12-24T00:28:58.549Z",
-   "nextRetryAt": "2026-12-25T00:28:58.549Z",
+   "attempts": 15,
+   "checkedAt": "2026-12-25T01:29:53.685Z",
+   "nextRetryAt": "2026-12-26T01:29:53.685Z",
    "requests": 52,
    "notes": [
     {
@@ -97136,6 +97148,26 @@
      "type": "movie"
     }
    ]
+  },
+  "adhure-hum-adhure-tum-2026": {
+   "version": 2,
+   "identity": "7b52c4c21cb3ef30ffcc",
+   "status": "matched",
+   "reason": "exact-title-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-25T01:29:51.720Z",
+   "nextRetryAt": "2027-01-24T01:29:51.720Z",
+   "requests": 4
+  },
+  "emily-in-paris-2026": {
+   "version": 2,
+   "identity": "84a6d316114017de4764",
+   "status": "matched",
+   "reason": "exact-title-season-year",
+   "attempts": 1,
+   "checkedAt": "2026-12-25T01:29:51.720Z",
+   "nextRetryAt": "2027-01-24T01:29:51.720Z",
+   "requests": 4
   }
  }
 }

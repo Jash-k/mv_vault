@@ -232274,7 +232274,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-24T00:28:58.549Z"
+   "checkedAt": "2026-12-25T01:29:53.685Z"
   }
  },
  {
@@ -310158,7 +310158,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-24T00:28:54.582Z"
+   "checkedAt": "2026-12-25T01:29:51.720Z"
   }
  },
  {
@@ -310850,7 +310850,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-24T00:28:58.548Z"
+   "checkedAt": "2026-12-25T01:29:53.685Z"
   }
  },
  {
@@ -389053,7 +389053,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-24T00:28:54.582Z"
+   "checkedAt": "2026-12-25T01:29:51.720Z"
   }
  },
  {
@@ -393547,7 +393547,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-24T00:28:58.549Z"
+   "checkedAt": "2026-12-25T01:29:53.685Z"
   }
  },
  {
@@ -399415,6 +399415,364 @@
    "status": "unresolved",
    "reason": "no-corroborated-match",
    "checkedAt": "2026-12-25T00:15:44.710Z"
+  }
+ },
+ {
+  "id": "emily-in-paris-2026",
+  "title": "Emily in Paris",
+  "year": 2026,
+  "kind": "series",
+  "pageUrl": "https://isaidub.green/movie/emily-in-paris-2026-tamil-dubbed-web-series/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114625",
+    "season": 6,
+    "episode": 1
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114636",
+    "season": 6,
+    "episode": 1
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114626",
+    "season": 6,
+    "episode": 2
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114637",
+    "season": 6,
+    "episode": 2
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114627",
+    "season": 6,
+    "episode": 3
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114638",
+    "season": 6,
+    "episode": 3
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114628",
+    "season": 6,
+    "episode": 4
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114639",
+    "season": 6,
+    "episode": 4
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114629",
+    "season": 6,
+    "episode": 5
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114640",
+    "season": 6,
+    "episode": 5
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114630",
+    "season": 6,
+    "episode": 6
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114641",
+    "season": 6,
+    "episode": 6
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114631",
+    "season": 6,
+    "episode": 7
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114642",
+    "season": 6,
+    "episode": 7
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114632",
+    "season": 6,
+    "episode": 8
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114643",
+    "season": 6,
+    "episode": 8
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114633",
+    "season": 6,
+    "episode": 9
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114644",
+    "season": 6,
+    "episode": 9
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114634",
+    "season": 6,
+    "episode": 10
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114645",
+    "season": 6,
+    "episode": 10
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+  "rating": 7.5,
+  "tmdbId": 82596,
+  "imdbId": "tt8962124",
+  "addedAt": "2026-12-25T01:29:44.080Z",
+  "seasons": [
+   {
+    "season": 6,
+    "episodes": [
+     {
+      "episode": 1,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114625"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114636"
+       }
+      ]
+     },
+     {
+      "episode": 2,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114626"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114637"
+       }
+      ]
+     },
+     {
+      "episode": 3,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114627"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114638"
+       }
+      ]
+     },
+     {
+      "episode": 4,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114628"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114639"
+       }
+      ]
+     },
+     {
+      "episode": 5,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114629"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114640"
+       }
+      ]
+     },
+     {
+      "episode": 6,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114630"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114641"
+       }
+      ]
+     },
+     {
+      "episode": 7,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114631"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114642"
+       }
+      ]
+     },
+     {
+      "episode": 8,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114632"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114643"
+       }
+      ]
+     },
+     {
+      "episode": 9,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114633"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114644"
+       }
+      ]
+     },
+     {
+      "episode": 10,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114634"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114645"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/emily-in-paris-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-25T01:29:40.963Z",
+   "sourceTitle": "Emily in Paris (2026)",
+   "sourceYear": 2026,
+   "directors": [
+    "Darren Star"
+   ],
+   "cast": [
+    "Lily Collins",
+    "Ashley Park"
+   ]
+  },
+  "category": "tamil-dubbed-series",
+  "categorySource": "tmdb",
+  "tmdbType": "tv",
+  "originalLanguage": "en",
+  "tmdbTitle": "Emily in Paris",
+  "originalYear": 2020,
+  "updatedAt": "2026-12-25T01:29:51.720Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-season-year",
+   "checkedAt": "2026-12-25T01:29:51.720Z",
+   "tmdbId": 82596,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/82596",
+    "https://isaidub.green/movie/emily-in-paris-2026-tamil-dubbed-web-series/"
+   ]
+  }
+ },
+ {
+  "id": "adhure-hum-adhure-tum-2026",
+  "title": "Adhure Hum Adhure Tum",
+  "year": 2026,
+  "pageUrl": "https://isaidub.green/movie/adhure-hum-adhure-tum-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114619"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114621"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+  "rating": 10,
+  "tmdbId": 1395907,
+  "imdbId": "tt38866383",
+  "addedAt": "2026-12-25T01:29:46.594Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidub.green/movie/adhure-hum-adhure-tum-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-25T01:29:44.401Z",
+   "sourceTitle": "Adhure Hum Adhure Tum (2026)",
+   "sourceYear": 2026,
+   "directors": [
+    "Danish Aslam"
+   ],
+   "cast": [
+    "Imran Khan",
+    "Bhumi Pednekar",
+    "Gurfateh Pirzada",
+    "Cyrus Sahukar"
+   ]
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "hi",
+  "tmdbTitle": "Adhure Hum Adhure Tum",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-25T01:29:51.720Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-25T01:29:51.720Z",
+   "tmdbId": 1395907,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1395907",
+    "https://isaidub.green/movie/adhure-hum-adhure-tum-2026-tamil-dubbed-movie/"
+   ]
   }
  }
 ]
