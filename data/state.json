@@ -88445,9 +88445,9 @@
    "identity": "8589f06f7f3fac4ccd51",
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "attempts": 14,
-   "checkedAt": "2026-12-25T20:54:21.672Z",
-   "nextRetryAt": "2026-12-26T20:54:21.672Z",
+   "attempts": 15,
+   "checkedAt": "2026-12-26T23:00:46.736Z",
+   "nextRetryAt": "2026-12-27T23:00:46.736Z",
    "requests": 120,
    "notes": [
     {
@@ -97025,9 +97025,9 @@
    "identity": "75a7b6bab8e09008d6cc",
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "attempts": 3,
-   "checkedAt": "2026-12-25T20:54:21.892Z",
-   "nextRetryAt": "2026-12-26T20:54:21.892Z",
+   "attempts": 4,
+   "checkedAt": "2026-12-26T23:00:46.736Z",
+   "nextRetryAt": "2026-12-27T23:00:46.736Z",
    "requests": 1,
    "notes": [
     {
