@@ -33,3 +33,15 @@ test('failed confirmation marks incomplete; never fabricates embed',async()=>{
 test('genuinely empty template stays complete and empty',async()=>{
  mock({'/film/':'<h1>Film</h1>'});const r=await walkMovie(base+'/film/');assert.equal(r.embeds.length,0);assert.ok(!r.incomplete);
 });
+
+test('new open/file links produce only independently confirmed embeds',async()=>{
+ const link=a('https://view.kollyview.xyz/open/file/456','Watch');
+ mock({'/film/':a('/download/film/','Film'),'/download/film/':link});
+ const r=await walkMovie(base+'/film/');assert.equal(r.embeds[0].url,'https://play.onestream.today/stream/page/456');
+ mock({'/film/':a('/download/film/','Film'),'/download/film/':link},{failConfirm:true});
+ assert.equal((await walkMovie(base+'/film/')).embeds.length,0);
+});
+test('new file ID hints reject untrusted hosts and paths',async()=>{
+ const {fileIds}=await import('../src/scrape.mjs');
+ assert.deepEqual(fileIds('<a href="https://evil.test/open/file/99">x</a><a href="https://view.kollyview.xyz.evil.test/open/file/98">x</a><a href="https://view.kollyview.xyz/open/file/123">x</a>'),['123']);
+});

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       listing_url:
-        description: 'Optional HTTPS /moviesda-tamil-movies-YYYY/ root; no query/pagination. Default: moviesda36 current UTC year.'
+        description: 'Optional HTTPS /moviesda-tamil-movies-YYYY/ root; no query/pagination. Default: MOVIESDA_HOST current UTC year.'
         default: ''
       budget_min:
         description: 'Crawl budget in minutes (positive, maximum 15)'
@@ -46,6 +46,7 @@ jobs:
         # Publish durable partial progress/queue, then report failure below.
         continue-on-error: true
         env:
+          MOVIESDA_HOST: ${{ vars.MOVIESDA_HOST }}
           LISTING: ${{ inputs.listing_url || vars.HOURLY_LISTING_URL }}
           BUDGET: ${{ inputs.budget_min || '10' }}
           MAX_ITEMS: ${{ inputs.max_items || '30' }}

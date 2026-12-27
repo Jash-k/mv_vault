@@ -65,3 +65,12 @@ test('TMDB language and category stay consistent when known language changes',()
  applyMetadata(r,{tmdbId:1,tmdbType:'movie',originalLanguage:'ta'});
  assert.equal(r.originalLanguage,'ta');assert.equal(r.category,'tamil-movie');
 });
+
+test('series episodes accept the new ID link only after confirmation',async()=>{
+ mock({'/show-web-series/':ep(4)});
+ const old=globalThis.fetch;
+ globalThis.fetch=async url=>String(url).includes('/download/show-season-')?new Response('<a href="https://view.kollyview.xyz/open/file/4">watch</a>'):old(url);
+ const r=await walkSeries(base+'/show-web-series/');
+ assert.equal(r.seasons[0].episodes[0].episode,4);
+ assert.equal(r.embeds[0].url,'https://play.onestream.today/stream/page/4');
+});

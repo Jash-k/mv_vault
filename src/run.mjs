@@ -366,7 +366,7 @@ async function processItems(items, label) {
       try {
         const walked = mode === 'dubbed'
           ? await walkDubbed(row.item.url, { deadline, log, title: (row.item.parsed || {}).title || '', maxEpisodePages: CFG.maxEpisodePages })
-          : await walkItem(row.item.url, { deadline, log });
+          : await walkItem(new URL(row.item.path, LIVE).href, { deadline, log });
         return { ...row, walked, reqs: stats.requests - req0 };
       } catch (error) { return { ...row, error, reqs: stats.requests - req0 }; }
     }));
@@ -664,9 +664,10 @@ async function runDubbed() {
 
 async function runReleases() {
   const items = [];
+  const requiredListingFailure = (error, url) => { listingErrors += 1; log(`! required listing failed: ${url}: ${error.message}`); };
   if (withSeries) {
     log(`series folder /tamil-web-series-download/ (latest ${CFG.seriesPages} pages)`);
-    const seriesItems = await discover('/tamil-web-series-download/', { param: 'get-page', maxPages: CFG.seriesPages, deadline, log });
+    const seriesItems = await discover('/tamil-web-series-download/', { param: 'get-page', maxPages: CFG.seriesPages, deadline, log, onFailure: requiredListingFailure });
     items.push(...seriesItems);
     // Canonical current-year safety net: aliases can disappear from listings.
     for (const record of vaultData.filter((m) => m.kind === 'series' && Number(m.year) === currentYear && !V.pathOf(m.pageUrl).startsWith('/movie/')).sort((a, b) => (Date.parse(state.done[a.pageUrl]?.at || '') || 0) - (Date.parse(state.done[b.pageUrl]?.at || '') || 0))) {
@@ -675,7 +676,7 @@ async function runReleases() {
   }
   for (const y of years) {
     if (deadline && Date.now() > deadline) break;
-    const found = await discover(`/tamil-${y}-movies/`, { param: 'page', maxPages: CFG.listingPages, deadline, log });
+    const found = await discover(`/tamil-${y}-movies/`, { param: 'page', maxPages: CFG.listingPages, deadline, log, onFailure: (Number(y) === currentYear || arg('year')) ? requiredListingFailure : () => {} });
     log(`year folder   /tamil-${y}-movies/ → ${found.length} items`);
     items.push(...found);
   }
@@ -892,7 +893,7 @@ if (mode === 'enrich' && backfill?.needsKey) {
 } else if (counts.walked >= 10 && stored === 0) {
   log(`! ${counts.walked} items were walked and NONE produced embeds — the hop chain or the site changed. Nothing was lost; check the log above.`);
   process.exitCode = 1;
-} else if (listingErrors && counts.walked === 0) {
-  log('! no listing could be read this run — check the host/reachability.');
+} else if (listingErrors) {
+  log('! no listing could be read or a required listing/crawl failed — completed work was preserved; check the host/reachability.');
   process.exitCode = 1;
 }

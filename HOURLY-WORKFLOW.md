@@ -21,7 +21,7 @@ Default discovery URL:
 https://moviesda36.com/moviesda-tamil-movies-2026/
 ```
 
-The default year is computed from the current UTC year, so it becomes the 2027 root at UTC New Year. To pin a year or change a future MoviesDa host, set repository variable `HOURLY_LISTING_URL`, or use the manual workflow's `listing_url` input. It must be an HTTPS `/moviesda-tamil-movies-YYYY/` root without query/hash. Invalid or unavailable roots fail visibly; the runner does not silently scan another year or source.
+The default year is computed from the current UTC year, so it becomes the 2027 root at UTC New Year. The default host is `MOVIESDA_HOST` (or `https://moviesda38.com` when unset). To pin a year or override that host only for hourly and order-sync, set repository variable `HOURLY_LISTING_URL`, or use the manual workflow's `listing_url` input. It must be an HTTPS `/moviesda-tamil-movies-YYYY/` root without query/hash. Invalid or unavailable roots fail visibly; the runner does not silently scan another year or source.
 
 Exactly ONE listing page is requested per run (the shared HTTP helper may retry a failed request). No page-2 pagination, A–Z, isaiDub, separate series listing or other year is discovered by this workflow. All entries on that first page are compared locally: it does not stop at the first known title. Each unknown title may require multiple detail/folder/download/player requests to collect confirmed embeds.
 

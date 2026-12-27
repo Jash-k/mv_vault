@@ -32,8 +32,8 @@
 import * as cheerio from 'cheerio';
 import { parseSourceMetadata } from './source-metadata.mjs';
 
-/** The host every domain redirects to today. Change this one line if it moves. */
-export const LIVE = String(process.env.MOVIESDA_HOST || 'https://moviesda.ski').replace(/\/$/, '').replace(/^(?!https?:\/\/)/, 'https://');
+/** Fetch host; override MOVIESDA_HOST if the upstream domain changes. */
+export const LIVE = String(process.env.MOVIESDA_HOST || 'https://moviesda38.com').replace(/\/$/, '').replace(/^(?!https?:\/\/)/, 'https://');
 /** Canonical origin used inside pageUrl + state.json keys. Never rewritten. */
 export const CANON = 'https://moviesda34.com';
 /** Poster files live on the fetch host. */
@@ -183,16 +183,17 @@ export function nextListingUrl(html, currentUrl) {
   return candidates[0]?.[1] || '';
 }
 
-export async function discover(path, { param = 'page', maxPages = 40, deadline = 0, log = () => {}, host = LIVE, canonBase = CANON, dubbed = false } = {}) {
+export async function discover(path, { param = 'page', maxPages = 40, deadline = 0, log = () => {}, host = LIVE, canonBase = CANON, dubbed = false, onFailure = () => {} } = {}) {
   const items = new Map(), seen = new Set();
   let url = `${host}${path}`;
   for (let page = 1; page <= maxPages; page++) {
     if (deadline && Date.now() > deadline) { log(`listing paused by budget: ${path}`); break; }
     let html;
-    try { ({ html } = await getHtml(url)); } catch (error) { log(`listing failed: ${path}`); break; }
+    try { ({ html } = await getHtml(url)); } catch (error) { log(`listing failed: ${url}: ${error.message}`); onFailure(error, url); break; }
     const rows = parseListing(html,url,{base:canonBase,dubbed,includeCollections:path.includes('collections')});
     const fingerprint = rows.map(r=>r.path).sort().join('|');
-    if (!rows.length || seen.has(fingerprint)) break;
+    if (!rows.length) { if (page === 1) onFailure(new Error('No title entries found'), url); break; }
+    if (seen.has(fingerprint)) break;
     seen.add(fingerprint);
     for (const row of rows) items.set(row.path,row);
     log(`listing ${path} page ${page}: ${rows.length} items`);
@@ -255,7 +256,21 @@ function slugLinks(html, base) {
   return out;
 }
 
-const fileIds = (html) => [...new Set([...String(html).matchAll(/\/download\/file\/(\d+)/g)].map((m) => m[1]))];
+// The newer site links to view.kollyview.xyz/open/file/<id> instead of the
+// old download/file/<id>. Treat that as an ID hint only: confirmEmbed still
+// requires the corresponding download page to name the same player ID.
+export function fileIds(html) {
+  const ids = [...String(html).matchAll(/\/download\/file\/(\d+)/g)].map(m => m[1]);
+  const $ = cheerio.load(html);
+  $('a[href]').each((_, el) => {
+    try {
+      const url = new URL($(el).attr('href'));
+      const match = url.pathname.match(/^\/open\/file\/(\d+)\/?$/);
+      if (url.protocol === 'https:' && url.hostname === 'view.kollyview.xyz' && !url.username && !url.password && !url.port && match) ids.push(match[1]);
+    } catch { /* not an absolute, trusted link */ }
+  });
+  return [...new Set(ids)];
+}
 const embedUrlOf = (id) => `https://play.onestream.today/stream/page/${id}`;
 const seasonOf = (s = '') => Number(String(s).match(/season[- ]?0*(\d+)/i)?.[1] || 0);
 const episodeOf = (s = '') => Number(String(s).match(/(?:epi|ep|episode)[- ]?0*(\d+)/i)?.[1] || 0);

@@ -77,6 +77,7 @@ jobs:
       - run: npm test
       - name: Scrape and publish
         env:
+          MOVIESDA_HOST: ${{ vars.MOVIESDA_HOST }}
           TMDB_KEYS: ${{ secrets.TMDB_KEYS || secrets.TMDB_API_KEY }}
           YEAR: ${{ inputs.year }}
           MAX_ITEMS: ${{ inputs.max_items }}

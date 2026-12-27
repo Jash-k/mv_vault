@@ -22,6 +22,7 @@ jobs:
       - run: npm test
       - name: Scan complete active-year listing
         env:
+          MOVIESDA_HOST: ${{ vars.MOVIESDA_HOST }}
           HOURLY_LISTING_URL: ${{ vars.HOURLY_LISTING_URL }}
         run: node src/order-sync.mjs
       - name: Publish source ranking

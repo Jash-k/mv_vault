@@ -28,6 +28,20 @@ as well was doing the same job twice and costing 3 extra listing pages every run
 * Nothing already stored is affected either way — this only changes where new
   episodes are noticed first.
 
+### Source update troubleshooting
+
+The MoviesDa hourly, release, archive and order-sync workflows use `MOVIESDA_HOST`
+(default `https://moviesda38.com`). Existing GitHub repository variables override
+this default: remove or update a stale `MOVIESDA_HOST` or `HOURLY_LISTING_URL` in
+Settings → Secrets and variables → Actions → Variables. A manual hourly
+`listing_url` overrides both for that run. After updating, run **Hourly new
+entries** and **New releases** from Actions and inspect their logs. Hourly reads
+one listing page and queues missing titles; releases also refreshes series.
+Neither workflow guarantees upstream availability or working playback.
+
+The separate isaiDub feed may be unavailable even when MoviesDa works; these
+changes do not repair that unrelated source. Existing records are preserved.
+
 ### isaidub.green — the Tamil-dubbed catalogue (fourth flow)
 
 A second site on the same onestream platform (its player is
@@ -175,10 +189,10 @@ Settings → Secrets and variables → Actions → **Variables** (not Secrets):
 
 | Variable | What it does | Default |
 |---|---|---|
-| `MOVIESDA_HOST` | the host the scraper **fetches** from | `moviesda.ski` |
+| `MOVIESDA_HOST` | the host the scraper **fetches** from | `moviesda38.com` |
 | `MOVIESDA_CANON` | the origin **stored** in `pageUrl` + state keys | `moviesda34.com` |
 
-A bare domain is fine (`moviesda.ski`, no `https://` needed). If a variable is
+A bare domain is fine (`moviesda38.com`, no `https://` needed). If a variable is
 unset the default applies, so you only set one when the domain moves again.
 
 Leave `MOVIESDA_CANON` alone unless you deliberately want new links stored under

@@ -1,7 +1,7 @@
-import { getHtml, parseListing, walkItem, embedCount, WALK_VERSION } from './scrape.mjs';
+import { LIVE, getHtml, parseListing, walkItem, embedCount, WALK_VERSION } from './scrape.mjs';
 import * as V from './vault.mjs';
 
-export const defaultHourlyListing = (year = new Date().getUTCFullYear()) => `https://moviesda36.com/moviesda-tamil-movies-${year}/`;
+export const defaultHourlyListing = (year = new Date().getUTCFullYear()) => `${LIVE}/moviesda-tamil-movies-${year}/`;
 const tamilRecord = record => { try { return !new URL(record.pageUrl).hostname.includes('isaidub'); } catch { return false; } };
 const safeError = error => String(error?.message || error).slice(0,240);
 
