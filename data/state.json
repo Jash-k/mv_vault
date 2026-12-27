@@ -18319,13 +18319,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/aakali-rajyam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:40.074Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:40.074Z",
-   "lastError": "fetch failed (https://moviesda34.com/aakali-rajyam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:10.671Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/fighter-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:11.498Z",
@@ -18333,40 +18330,28 @@
    "kind": "movie"
   },
   "https://moviesda34.com/chumbak-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:49.133Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:49.133Z",
-   "lastError": "fetch failed (https://moviesda34.com/chumbak-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:58.220Z",
+   "embeds": 32,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/desi-bling-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:13.204Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:13.204Z",
-   "lastError": "fetch failed (https://moviesda34.com/desi-bling-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:43.865Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/exam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:21.311Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:21.311Z",
-   "lastError": "fetch failed (https://moviesda34.com/exam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:47.783Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:04.232Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:04.232Z",
-   "lastError": "fetch failed (https://moviesda34.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:39.334Z",
+   "embeds": 80,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/half-stories-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:33.147Z",
@@ -18374,22 +18359,16 @@
    "kind": "movie"
   },
   "https://moviesda34.com/gullak-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:33.156Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:33.156Z",
-   "lastError": "fetch failed (https://moviesda34.com/gullak-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:51.200Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/gurthukosthunnayi-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:28.924Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:28.924Z",
-   "lastError": "fetch failed (https://moviesda34.com/gurthukosthunnayi-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:42.437Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/indhuvadhana-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:47.018Z",
@@ -18397,13 +18376,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/glory-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:36.950Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:36.950Z",
-   "lastError": "fetch failed (https://moviesda34.com/glory-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:53.665Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/isaac-newton-so-philipose-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:53.238Z",
@@ -18411,22 +18387,16 @@
    "kind": "movie"
   },
   "https://moviesda34.com/brothers-and-sisters-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:47.669Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:47.669Z",
-   "lastError": "fetch failed (https://moviesda34.com/brothers-and-sisters-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:17:24.582Z",
+   "embeds": 200,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/batchmates-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:52.941Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:52.941Z",
-   "lastError": "fetch failed (https://moviesda34.com/batchmates-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:17:47.098Z",
+   "embeds": 168,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/ipl-its-pure-love-2023-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:28:57.015Z",
@@ -18434,13 +18404,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/cousins-kalyanams-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:09.052Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:09.052Z",
-   "lastError": "fetch failed (https://moviesda34.com/cousins-kalyanams-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:58.315Z",
+   "embeds": 120,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/jetty-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:00.406Z",
@@ -18453,13 +18420,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/isakapatnam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:48.458Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:48.458Z",
-   "lastError": "fetch failed (https://moviesda34.com/isakapatnam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:54.157Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/janvi-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:02.962Z",
@@ -18472,58 +18436,40 @@
    "kind": "movie"
   },
   "https://moviesda34.com/kasba-singhai-kheri-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:08.056Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:08.056Z",
-   "lastError": "fetch failed (https://moviesda34.com/kasba-singhai-kheri-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:05.158Z",
+   "embeds": 6,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/inspector-avinash-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:52.513Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:52.513Z",
-   "lastError": "fetch failed (https://moviesda34.com/inspector-avinash-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:59.038Z",
+   "embeds": 20,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/jagamae-sangeetham-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:56.384Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:56.384Z",
-   "lastError": "fetch failed (https://moviesda34.com/jagamae-sangeetham-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:08.463Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/kaakee-circus-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:13.276Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:13.276Z",
-   "lastError": "fetch failed (https://moviesda34.com/kaakee-circus-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:07.681Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/muthassi-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:29.087Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:29.087Z",
-   "lastError": "fetch failed (https://moviesda34.com/muthassi-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:42.134Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/lingam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:21.439Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:21.439Z",
-   "lastError": "fetch failed (https://moviesda34.com/lingam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:59.167Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/mrp-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:35.838Z",
@@ -18536,22 +18482,16 @@
    "kind": "movie"
   },
   "https://moviesda34.com/musafir-cafe-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:56.730Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:56.730Z",
-   "lastError": "fetch failed (https://moviesda34.com/musafir-cafe-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:01.372Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/heart-beat-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:11.526Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:11.526Z",
-   "lastError": "fetch failed (https://moviesda34.com/heart-beat-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:52.872Z",
+   "embeds": 176,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/mardini-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:41.642Z",
@@ -18559,13 +18499,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/made-in-india-a-titan-story-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:00.539Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:00.539Z",
-   "lastError": "fetch failed (https://moviesda34.com/made-in-india-a-titan-story-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:46.870Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/munjya-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:42.265Z",
@@ -18578,13 +18515,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/mammattiyaan-stars-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:12.175Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:12.175Z",
-   "lastError": "fetch failed (https://moviesda34.com/mammattiyaan-stars-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:56.335Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/meter-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:29:45.347Z",
@@ -18617,13 +18551,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/matka-king-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:16.396Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:16.396Z",
-   "lastError": "fetch failed (https://moviesda34.com/matka-king-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:14.238Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/rc-brothers-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:05.503Z",
@@ -18636,31 +18567,22 @@
    "kind": "movie"
   },
   "https://moviesda34.com/operation-safed-sagar-the-untold-story-of-the-kargil-war-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:31.842Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:31.843Z",
-   "lastError": "fetch failed (https://moviesda34.com/operation-safed-sagar-the-untold-story-of-the-kargil-war-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:37.083Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/pochamma-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:43.188Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:43.188Z",
-   "lastError": "fetch failed (https://moviesda34.com/pochamma-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:21.018Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/pritam-and-pedro-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:39.230Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:39.230Z",
-   "lastError": "fetch failed (https://moviesda34.com/pritam-and-pedro-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:49.095Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/swarasiyam-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:14.282Z",
@@ -18683,13 +18605,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/raakh-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:47.112Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:47.112Z",
-   "lastError": "fetch failed (https://moviesda34.com/raakh-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:23.908Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/sundaram-master-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:26.625Z",
@@ -18697,13 +18616,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/second-love-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:04.316Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:04.316Z",
-   "lastError": "fetch failed (https://moviesda34.com/second-love-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:44.581Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/simbaa-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:29.198Z",
@@ -18711,13 +18627,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/prince-of-mollywood-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:33.469Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:33.469Z",
-   "lastError": "fetch failed (https://moviesda34.com/prince-of-mollywood-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:53.512Z",
+   "embeds": 104,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/sri-bharatha-baahubali-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:31.516Z",
@@ -18730,13 +18643,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/super-subbu-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:08.493Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:08.493Z",
-   "lastError": "fetch failed (https://moviesda34.com/super-subbu-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:51.641Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/thoppur-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:37.463Z",
@@ -18744,13 +18654,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/save-the-tigers-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:12.763Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:12.763Z",
-   "lastError": "fetch failed (https://moviesda34.com/save-the-tigers-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:15.391Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/visudha-mejo-2022-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:43.892Z",
@@ -18763,22 +18670,16 @@
    "kind": "movie"
   },
   "https://moviesda34.com/the-legend-of-karna-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:53.283Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:53.283Z",
-   "lastError": "fetch failed (https://moviesda34.com/the-legend-of-karna-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:34.880Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/part-timers-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:35.588Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:35.588Z",
-   "lastError": "fetch failed (https://moviesda34.com/part-timers-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:26.566Z",
+   "embeds": 118,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/varadha-2024-tamil-dubbed-movie/": {
    "at": "2026-09-29T08:30:56.137Z",
@@ -18796,22 +18697,16 @@
    "kind": "movie"
   },
   "https://moviesda34.com/veerappan-the-bandit-king-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:16.672Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:16.672Z",
-   "lastError": "fetch failed (https://moviesda34.com/veerappan-the-bandit-king-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:35.998Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/undekhi-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:08.523Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:08.523Z",
-   "lastError": "fetch failed (https://moviesda34.com/undekhi-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:33.820Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/60-vayathu-maaniram-2018-movie/": {
    "at": "2026-09-29T08:31:09.513Z",
@@ -18824,13 +18719,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/vadhandhi-the-mystery-of-mani-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:12.836Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:12.836Z",
-   "lastError": "fetch failed (https://moviesda34.com/vadhandhi-the-mystery-of-mani-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:39.938Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/oththa-seruppu-size-7-2019-movie/": {
    "at": "2026-09-29T08:31:12.652Z",
@@ -18888,13 +18780,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/warrant-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:49.237Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:49.237Z",
-   "lastError": "fetch failed (https://moviesda34.com/warrant-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:38.838Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/420-ipc-2021-movie/": {
    "at": "2026-09-29T08:31:34.652Z",
@@ -18912,13 +18801,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/the-court-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:36.229Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:36.229Z",
-   "lastError": "fetch failed (https://moviesda34.com/the-court-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:05.595Z",
+   "embeds": 136,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/30-naatkalil-kaadhalippadhu-eppadi-2022-tamil-movie/": {
    "at": "2026-09-29T08:31:37.784Z",
@@ -19006,13 +18892,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/thukra-ke-mera-pyaar-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:57.051Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:57.051Z",
-   "lastError": "fetch failed (https://moviesda34.com/thukra-ke-mera-pyaar-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:27.598Z",
+   "embeds": 90,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/madhurey-2004-tamil-movie/": {
    "at": "2026-09-29T08:32:01.307Z",
@@ -19115,13 +18998,10 @@
    "kind": "movie"
   },
   "https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:08.253Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:08.253Z",
-   "lastError": "fetch failed (https://moviesda34.com/hunkkaar-the-roar-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:28.450Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/3-2012-tamil-movie/": {
    "at": "2026-09-29T08:33:23.688Z",
@@ -19251,13 +19131,10 @@
    "v": 4
   },
   "https://moviesda34.com/cooku-with-comali-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:00.881Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:00.881Z",
-   "lastError": "fetch failed (https://moviesda34.com/cooku-with-comali-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:18:32.706Z",
+   "embeds": 44,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/iru-dhuruvam-2019-tamil-web-series/": {
    "at": "2026-12-27T09:23:14.271Z",
@@ -19282,184 +19159,124 @@
    "v": 4
   },
   "https://moviesda34.com/love-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:41.374Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:41.374Z",
-   "lastError": "fetch failed (https://moviesda34.com/love-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:26.237Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/bigg-boss-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:35.983Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:35.983Z",
-   "lastError": "fetch failed (https://moviesda34.com/bigg-boss-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:14:56.328Z",
+   "embeds": 104,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/resort-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:51.033Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:51.033Z",
-   "lastError": "fetch failed (https://moviesda34.com/resort-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:14.697Z",
+   "embeds": 100,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/vikram-on-duty-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:20.936Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:20.936Z",
-   "lastError": "fetch failed (https://moviesda34.com/vikram-on-duty-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:19:39.868Z",
+   "embeds": 92,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/sshhh-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:16.737Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:16.737Z",
-   "lastError": "fetch failed (https://moviesda34.com/sshhh-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:17.199Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/jolly-o-gymkhana-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:00.144Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:00.144Z",
-   "lastError": "fetch failed (https://moviesda34.com/jolly-o-gymkhana-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:01.914Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/maamla-legal-hai-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:20.287Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:20.287Z",
-   "lastError": "fetch failed (https://moviesda34.com/maamla-legal-hai-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:15.665Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/ma-ka-sum-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:23.959Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:23.959Z",
-   "lastError": "fetch failed (https://moviesda34.com/ma-ka-sum-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:17.102Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/muthu-alias-kaattaan-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:27.841Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:27.841Z",
-   "lastError": "fetch failed (https://moviesda34.com/muthu-alias-kaattaan-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:18.876Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/sangamarmar-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:24.870Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:24.870Z",
-   "lastError": "fetch failed (https://moviesda34.com/sangamarmar-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:24.900Z",
+   "embeds": 47,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/chiraiya-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:05.177Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:05.177Z",
-   "lastError": "fetch failed (https://moviesda34.com/chiraiya-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:41.337Z",
+   "embeds": 6,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/jazz-city-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:04.168Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:04.168Z",
-   "lastError": "fetch failed (https://moviesda34.com/jazz-city-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:03.693Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/aspirants-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:43.883Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:43.883Z",
-   "lastError": "fetch failed (https://moviesda34.com/aspirants-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:27.092Z",
+   "embeds": 5,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/local-times-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:25.234Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:25.234Z",
-   "lastError": "fetch failed (https://moviesda34.com/local-times-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:10.322Z",
+   "embeds": 7,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/hello-bachhon-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:40.900Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:40.900Z",
-   "lastError": "fetch failed (https://moviesda34.com/hello-bachhon-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:54.742Z",
+   "embeds": 5,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/thadayam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:01.037Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:01.037Z",
-   "lastError": "fetch failed (https://moviesda34.com/thadayam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:29.288Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/secret-stories-roslin-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:20.695Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:20.695Z",
-   "lastError": "fetch failed (https://moviesda34.com/secret-stories-roslin-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:18.300Z",
+   "embeds": 6,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/3-roses-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:45.378Z",
-   "empty": true,
-   "v": 4,
-   "retries": 1,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:45.378Z",
-   "lastError": "fetch failed (https://moviesda34.com/3-roses-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:11.397Z",
+   "embeds": 6,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/bandwaale-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:56.990Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:56.990Z",
-   "lastError": "fetch failed (https://moviesda34.com/bandwaale-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:40.275Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/kohrra-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:17.376Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:17.376Z",
-   "lastError": "fetch failed (https://moviesda34.com/kohrra-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:21:08.747Z",
+   "embeds": 6,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/kohrra-2023-tamil-web-series/": {
    "at": "2026-12-27T09:23:56.267Z",
@@ -19468,53 +19285,38 @@
    "v": 4
   },
   "https://moviesda34.com/honeymoon-se-hatya-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:44.849Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:44.849Z",
-   "lastError": "fetch failed (https://moviesda34.com/honeymoon-se-hatya-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:55.838Z",
+   "embeds": 5,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/45-2025-tamil-movie/": {
    "at": "2026-10-02T20:00:06.771Z",
    "embeds": 3
   },
   "https://moviesda34.com/daldal-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:16.928Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:16.928Z",
-   "lastError": "fetch failed (https://moviesda34.com/daldal-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:45.296Z",
+   "embeds": 7,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/space-gen-chandrayaan-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:43:29.366Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:43:29.366Z",
-   "lastError": "fetch failed (https://moviesda34.com/space-gen-chandrayaan-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:25.982Z",
+   "embeds": 5,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/taskaree-the-smugglers-web-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:04.946Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:04.946Z",
-   "lastError": "fetch failed (https://moviesda34.com/taskaree-the-smugglers-web-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:30.883Z",
+   "embeds": 7,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/freedom-at-midnight-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:45:25.062Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:45:25.062Z",
-   "lastError": "fetch failed (https://moviesda34.com/freedom-at-midnight-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:20:49.211Z",
+   "embeds": 7,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/2025-tamil-movie/": {
    "at": "2026-10-02T20:00:54.256Z",
@@ -48644,13 +48446,10 @@
    "v": 3
   },
   "https://moviesda34.com/bigg-boss-season-10-web-series/": {
-   "at": "2026-12-27T05:42:58.019Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:42:58.019Z",
-   "lastError": "fetch failed (https://moviesda34.com/bigg-boss-season-10-web-series/)"
+   "at": "2026-12-27T13:20:12.844Z",
+   "embeds": 104,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/bigg-boss-season-09-web-series/": {
    "at": "2026-10-18T04:41:15.941Z",
@@ -48659,13 +48458,10 @@
    "v": 3
   },
   "https://moviesda34.com/eyes-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:37.218Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:37.218Z",
-   "lastError": "fetch failed (https://moviesda34.com/eyes-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:24.015Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/reporting-live-2026-tamil-dubbed-movie/": {
    "at": "2026-10-10T01:39:23.058Z",
@@ -48680,13 +48476,10 @@
    "v": 3
   },
   "https://moviesda34.com/least-eligible-bachelor-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:45.183Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:45.183Z",
-   "lastError": "fetch failed (https://moviesda34.com/least-eligible-bachelor-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:21.441Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/life-today-2026-tamil-movie/": {
    "at": "2026-10-10T06:14:52.200Z",
@@ -48719,13 +48512,10 @@
    "v": 3
   },
   "https://moviesda34.com/the-ordinary-jackpot-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:41.269Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:41.269Z",
-   "lastError": "fetch failed (https://moviesda34.com/the-ordinary-jackpot-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:19.210Z",
+   "embeds": 20,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/take-charge-of-my-heart-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-02T16:55:16.880Z",
@@ -48770,13 +48560,10 @@
    "v": 4
   },
   "https://moviesda34.com/kappi-squad-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:37.295Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:37.295Z",
-   "lastError": "fetch failed (https://moviesda34.com/kappi-squad-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:15.738Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/jailer-2-2026-tamil-movie/": {
    "at": "2026-10-21T21:47:31.223Z",
@@ -48869,13 +48656,10 @@
    "v": 3
   },
   "https://moviesda34.com/celebrity-master-chef-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:25.144Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:25.144Z",
-   "lastError": "fetch failed (https://moviesda34.com/celebrity-master-chef-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:08.814Z",
+   "embeds": 44,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/nishaanchi-2025-tamil-movie/": {
    "at": "2026-10-21T21:46:47.978Z",
@@ -48932,22 +48716,16 @@
    "v": 3
   },
   "https://moviesda34.com/the-legend-of-hanuman-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:29.070Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:29.070Z",
-   "lastError": "fetch failed (https://moviesda34.com/the-legend-of-hanuman-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:11.705Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/sattamum-needhiyum-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:44:32.965Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:44:32.965Z",
-   "lastError": "fetch failed (https://moviesda34.com/sattamum-needhiyum-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:13.913Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/lupin-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-11T11:00:14.261Z",
@@ -48992,13 +48770,10 @@
    "v": 3
   },
   "https://moviesda34.com/varam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:46:53.068Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:46:53.068Z",
-   "lastError": "fetch failed (https://moviesda34.com/varam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:02.680Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/418-2026-tamil-movie/": {
    "at": "2026-11-20T07:25:31.319Z",
@@ -49019,13 +48794,10 @@
    "v": 3
   },
   "https://moviesda34.com/madam-inspector-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:23.325Z",
-   "empty": true,
-   "v": 4,
-   "retries": 1,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:23.325Z",
-   "lastError": "fetch failed (https://moviesda34.com/madam-inspector-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:16:00.484Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/blue-box-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-15T15:37:23.705Z",
@@ -49070,22 +48842,16 @@
    "v": 3
   },
   "https://moviesda34.com/love-always-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:15.462Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:15.462Z",
-   "lastError": "fetch failed (https://moviesda34.com/love-always-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:55.736Z",
+   "embeds": 16,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/akka-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:19.336Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:19.336Z",
-   "lastError": "fetch failed (https://moviesda34.com/akka-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:57.928Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/dead-end-job-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-17T01:55:08.595Z",
@@ -49160,7 +48926,7 @@
    "v": 3
   },
   "https://moviesda34.com/sampurna-2022-tamil-movie/": {
-   "at": "2026-12-27T09:23:55.148Z",
+   "at": "2026-12-27T13:21:27.438Z",
    "embeds": 8,
    "kind": "movie",
    "v": 4,
@@ -49227,13 +48993,10 @@
    "v": 4
   },
   "https://moviesda34.com/kauriburir-the-cursed-temple-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:07.084Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:07.084Z",
-   "lastError": "fetch failed (https://moviesda34.com/kauriburir-the-cursed-temple-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:29.242Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/campus-drivers-2026-tamil-dubbed-web-series/": {
    "at": "2026-12-24T01:38:23.474Z",
@@ -49278,13 +49041,10 @@
    "v": 3
   },
   "https://moviesda34.com/pushpaka-vimanam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:59.208Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:59.208Z",
-   "lastError": "fetch failed (https://moviesda34.com/pushpaka-vimanam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:24.793Z",
+   "embeds": 56,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/cold-storage-2026-tamil-dubbed-movie/": {
    "at": "2026-11-13T01:59:16.480Z",
@@ -49293,13 +49053,10 @@
    "v": 3
   },
   "https://moviesda34.com/student-of-the-year-after-dark-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:03.055Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:03.055Z",
-   "lastError": "fetch failed (https://moviesda34.com/student-of-the-year-after-dark-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:27.058Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda34.com/sandakari-2026-tamil-movie/": {
    "at": "2026-11-13T19:41:10.549Z",
@@ -49374,13 +49131,10 @@
    "v": 2
   },
   "https://moviesda34.com/mr-mrs-office-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:47:54.951Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:47:54.951Z",
-   "lastError": "fetch failed (https://moviesda34.com/mr-mrs-office-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:16.854Z",
+   "embeds": 40,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/guarding-stars-2026-tamil-dubbed-movie/": {
    "at": "2026-11-19T02:41:15.943Z",
@@ -49443,13 +49197,10 @@
    "v": 4
   },
   "https://moviesda34.com/manglik-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:49:02.637Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:49:02.637Z",
-   "lastError": "fetch failed (https://moviesda34.com/manglik-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:09.235Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/steps-2026-tamil-dubbed-movie/": {
    "at": "2026-11-21T02:37:31.845Z",
@@ -49796,13 +49547,10 @@
    "v": 4
   },
   "https://moviesda34.com/dhai-chaal-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:52.046Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:52.046Z",
-   "lastError": "fetch failed (https://moviesda34.com/dhai-chaal-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:07.039Z",
+   "embeds": 40,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda36.com/hanuman-ansh-2026-tamil-movie/": {
    "at": "2026-11-29T00:48:03.344Z",
@@ -49818,13 +49566,10 @@
    "v": 4
   },
   "https://moviesda34.com/melbourne-mates-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:48.177Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:48.177Z",
-   "lastError": "fetch failed (https://moviesda34.com/melbourne-mates-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:01.199Z",
+   "embeds": 12,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda36.com/bloodlines-2026-tamil-web-series/": {
    "at": "2026-12-27T09:22:47.447Z",
@@ -49887,13 +49632,10 @@
    "v": 4
   },
   "https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:42.027Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:42.027Z",
-   "lastError": "fetch failed (https://moviesda34.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:14:58.875Z",
+   "embeds": 14,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda36.com/summer-holidays-2026-tamil-movie/": {
    "at": "2026-12-04T09:16:16.858Z",
@@ -50105,13 +49847,10 @@
    "v": 4
   },
   "https://moviesda34.com/kireedam-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:48:31.847Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 5,
-   "retryAfter": "2026-12-28T05:48:31.847Z",
-   "lastError": "fetch failed (https://moviesda34.com/kireedam-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:14:42.136Z",
+   "embeds": 10,
+   "kind": "series",
+   "v": 4
   },
   "https://isaidub.green/movie/moon-crash-2022-tamil-dubbed-movie/": {
    "at": "2026-12-15T15:36:34.208Z",
@@ -50195,13 +49934,10 @@
    "incomplete": false
   },
   "https://moviesda34.com/mr-and-mrs-office-2026-tamil-web-series/": {
-   "at": "2026-12-27T05:49:06.743Z",
-   "empty": true,
-   "v": 4,
-   "retries": 0,
-   "failures": 6,
-   "retryAfter": "2026-12-28T05:49:06.743Z",
-   "lastError": "fetch failed (https://moviesda34.com/mr-and-mrs-office-2026-tamil-web-series/)"
+   "at": "2026-12-27T13:15:11.042Z",
+   "embeds": 8,
+   "kind": "series",
+   "v": 4
   },
   "https://moviesda36.com/call-me-bae-2026-tamil-web-series/": {
    "at": "2026-12-27T09:22:36.937Z",
@@ -50586,6 +50322,12 @@
    "kind": "movie",
    "v": 4,
    "incomplete": false
+  },
+  "https://moviesda34.com/train-2026-tamil-movie/": {
+   "at": "2026-12-27T13:21:25.499Z",
+   "embeds": 3,
+   "kind": "movie",
+   "v": 4
   }
  },
  "movies": {},
@@ -97175,6 +96917,27 @@
    "checkedAt": "2026-12-27T09:24:14.471Z",
    "nextRetryAt": "2027-01-26T09:24:14.471Z",
    "requests": 3
+  },
+  "train-2026": {
+   "version": 2,
+   "identity": "975326e5c070dc45f98e",
+   "status": "unavailable",
+   "reason": "candidate-scope-truncated",
+   "attempts": 1,
+   "checkedAt": "2026-12-27T13:21:40.808Z",
+   "nextRetryAt": "2026-12-27T14:21:40.808Z",
+   "requests": 2,
+   "notes": [
+    {
+     "reason": "candidate-scope-truncated",
+     "type": "movie",
+     "year": 2026
+    },
+    {
+     "reason": "candidate-scope-truncated",
+     "type": "movie"
+    }
+   ]
   }
  }
 }
