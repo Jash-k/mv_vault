@@ -27315,11 +27315,23 @@
   "tmdbId": 1603231,
   "imdbId": "tt39195777",
   "addedAt": "2026-09-27T20:01:22.898Z",
-  "updatedAt": "2026-11-27T08:59:41.759Z",
+  "updatedAt": "2026-12-27T09:15:35.484Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 346
+  },
+  "tmdbTitle": "Justice for Jeni",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:35.484Z",
+   "tmdbId": 1603231,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1603231"
+   ]
   }
  },
  {
@@ -27572,8 +27584,20 @@
   "tmdbId": 1477870,
   "imdbId": "tt32474216",
   "addedAt": "2026-09-27T20:04:18.912Z",
-  "updatedAt": "2026-11-27T08:59:41.758Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:21.976Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jora Kaiya Thattunga",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:21.976Z",
+   "tmdbId": 1477870,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1477870"
+   ]
+  }
  },
  {
   "id": "jack-2025",
@@ -27656,8 +27680,20 @@
   "tmdbId": 1390705,
   "imdbId": "tt29866070",
   "addedAt": "2026-09-27T20:05:10.529Z",
-  "updatedAt": "2026-11-27T08:59:40.081Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:19.662Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jolly O Gymkhana",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:19.662Z",
+   "tmdbId": 1390705,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1390705"
+   ]
+  }
  },
  {
   "id": "juni-2024",
@@ -27678,8 +27714,20 @@
   "tmdbId": 1242433,
   "imdbId": "tt30873611",
   "addedAt": "2026-09-27T20:05:24.380Z",
-  "updatedAt": "2026-11-27T08:59:41.759Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:32.023Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Juni",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:32.023Z",
+   "tmdbId": 1242433,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1242433"
+   ]
+  }
  },
  {
   "id": "jilla-2014",
@@ -27845,8 +27893,20 @@
   "tmdbId": 308213,
   "imdbId": "tt1579962",
   "addedAt": "2026-09-27T20:06:55.449Z",
-  "updatedAt": "2026-11-27T08:59:41.758Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:24.262Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Joruga Husharuga",
+  "originalYear": 2002,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:24.262Z",
+   "tmdbId": 308213,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/308213"
+   ]
+  }
  },
  {
   "id": "jog-101-2024",
@@ -27867,8 +27927,20 @@
   "tmdbId": 1309913,
   "imdbId": "tt28938866",
   "addedAt": "2026-09-27T20:07:08.992Z",
-  "updatedAt": "2026-11-27T08:59:40.081Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:16.021Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jog 101",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:16.021Z",
+   "tmdbId": 1309913,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1309913"
+   ]
+  }
  },
  {
   "id": "jigiri-dosthu-2023",
@@ -27893,8 +27965,20 @@
   "tmdbId": 1214378,
   "imdbId": "tt30102179",
   "addedAt": "2026-09-27T20:07:23.329Z",
-  "updatedAt": "2026-11-27T08:59:40.081Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:10.931Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jigiri Dosthu",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:10.931Z",
+   "tmdbId": 1214378,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1214378"
+   ]
+  }
  },
  {
   "id": "j-baby-2024",
@@ -28625,8 +28709,20 @@
   "tmdbId": 588280,
   "imdbId": "tt9905796",
   "addedAt": "2026-09-27T20:15:43.018Z",
-  "updatedAt": "2026-11-27T08:59:41.759Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:26.088Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "July Kaatril",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:26.088Z",
+   "tmdbId": 588280,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/588280"
+   ]
+  }
  },
  {
   "id": "jk-enum-nanbanin-vaazhkai-2015",
@@ -28779,11 +28875,23 @@
   "tmdbId": 1741770,
   "imdbId": "tt43056433",
   "addedAt": "2026-09-27T20:18:30.714Z",
-  "updatedAt": "2026-11-27T09:00:07.823Z",
+  "updatedAt": "2026-12-27T09:15:50.575Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 163
+  },
+  "tmdbTitle": "Karmakhya",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.575Z",
+   "tmdbId": 1741770,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1741770"
+   ]
   }
  },
  {
@@ -28887,11 +28995,23 @@
   "tmdbId": 1444744,
   "imdbId": "tt35410447",
   "addedAt": "2026-09-27T20:19:28.431Z",
-  "updatedAt": "2026-11-27T09:00:16.748Z",
+  "updatedAt": "2026-12-27T09:15:51.181Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 261
+  },
+  "tmdbTitle": "Konjam Kadhal Konjam Modhal",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.181Z",
+   "tmdbId": 1444744,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1444744"
+   ]
   }
  },
  {
@@ -29064,11 +29184,23 @@
   "tmdbId": 1696756,
   "imdbId": "tt41943990",
   "addedAt": "2026-09-27T20:21:01.903Z",
-  "updatedAt": "2026-11-27T09:00:06.199Z",
+  "updatedAt": "2026-12-27T09:15:50.559Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 329
+  },
+  "tmdbTitle": "Karaa",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.559Z",
+   "tmdbId": 1696756,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1696756"
+   ]
   }
  },
  {
@@ -29246,11 +29378,23 @@
   "tmdbId": 1681077,
   "imdbId": "tt38573571",
   "addedAt": "2026-09-27T20:22:41.753Z",
-  "updatedAt": "2026-11-27T09:00:11.165Z",
+  "updatedAt": "2026-12-27T09:15:51.044Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 355
+  },
+  "tmdbTitle": "Kayilan",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.044Z",
+   "tmdbId": 1681077,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1681077"
+   ]
   }
  },
  {
@@ -29276,11 +29420,23 @@
   "tmdbId": 1478844,
   "imdbId": "tt36575995",
   "addedAt": "2026-09-27T20:22:56.384Z",
-  "updatedAt": "2026-11-27T08:59:49.004Z",
+  "updatedAt": "2026-12-27T09:15:50.184Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 366
+  },
+  "tmdbTitle": "Kadukka",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.184Z",
+   "tmdbId": 1478844,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1478844"
+   ]
   }
  },
  {
@@ -29441,11 +29597,23 @@
   "tmdbId": 1597280,
   "imdbId": "tt31455863",
   "addedAt": "2026-09-27T20:44:03.653Z",
-  "updatedAt": "2026-11-27T09:00:13.155Z",
+  "updatedAt": "2026-12-27T09:15:51.044Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 291
+  },
+  "tmdbTitle": "Kenatha Kanom",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.044Z",
+   "tmdbId": 1597280,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1597280"
+   ]
   }
  },
  {
@@ -29479,11 +29647,23 @@
   "tmdbId": 1568600,
   "imdbId": "tt38779833",
   "addedAt": "2026-09-27T20:44:24.637Z",
-  "updatedAt": "2026-11-27T08:59:49.004Z",
+  "updatedAt": "2026-12-27T09:15:49.966Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 393
+  },
+  "tmdbTitle": "Kadhal Reset Repeat",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.966Z",
+   "tmdbId": 1568600,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1568600"
+   ]
   }
  },
  {
@@ -29548,11 +29728,23 @@
   "tmdbId": 1548586,
   "imdbId": "tt36772224",
   "addedAt": "2026-09-27T20:44:58.365Z",
-  "updatedAt": "2026-11-27T09:00:23.609Z",
+  "updatedAt": "2026-12-27T09:15:51.758Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 466
+  },
+  "tmdbTitle": "Kutram Thavir",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.758Z",
+   "tmdbId": 1548586,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1548586"
+   ]
   }
  },
  {
@@ -29582,11 +29774,23 @@
   "tmdbId": 587196,
   "imdbId": "tt8665778",
   "addedAt": "2026-09-27T20:45:16.218Z",
-  "updatedAt": "2026-11-27T08:59:43.246Z",
+  "updatedAt": "2026-12-27T09:15:45.401Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 376
+  },
+  "tmdbTitle": "Kaa - The Forest",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:45.401Z",
+   "tmdbId": 587196,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/587196"
+   ]
   }
  },
  {
@@ -29620,11 +29824,23 @@
   "tmdbId": 1606938,
   "imdbId": "tt39292347",
   "addedAt": "2026-09-27T20:45:36.567Z",
-  "updatedAt": "2026-11-27T08:59:44.666Z",
+  "updatedAt": "2026-12-27T09:15:49.538Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 468
+  },
+  "tmdbTitle": "Kaakaa",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.538Z",
+   "tmdbId": 1606938,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1606938"
+   ]
   }
  },
  {
@@ -29658,7 +29874,7 @@
   "tmdbId": 1564672,
   "imdbId": "tt33269301",
   "addedAt": "2026-09-27T20:45:57.248Z",
-  "updatedAt": "2026-11-27T09:00:16.748Z",
+  "updatedAt": "2026-12-27T09:15:51.181Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda.ski/kombuseevi-2025-tamil-movie-1/",
@@ -29674,7 +29890,19 @@
     "Tharnika Rao"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Kombuseevi",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.181Z",
+   "tmdbId": 1564672,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1564672"
+   ]
+  }
  },
  {
   "id": "kadhal-kadhai-sollava-2026",
@@ -29707,11 +29935,23 @@
   "tmdbId": 1627911,
   "imdbId": "tt25377130",
   "addedAt": "2026-09-27T20:46:17.576Z",
-  "updatedAt": "2026-11-27T08:59:47.615Z",
+  "updatedAt": "2026-12-27T09:15:49.966Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 392
+  },
+  "tmdbTitle": "Kadhal Kadhai Sollava",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.966Z",
+   "tmdbId": 1627911,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1627911"
+   ]
   }
  },
  {
@@ -29745,11 +29985,23 @@
   "tmdbId": 1631017,
   "imdbId": "tt37232328",
   "addedAt": "2026-09-27T20:46:37.957Z",
-  "updatedAt": "2026-11-27T09:00:07.822Z",
+  "updatedAt": "2026-12-27T09:15:50.575Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 345
+  },
+  "tmdbTitle": "Karikaada",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.575Z",
+   "tmdbId": 1631017,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1631017"
+   ]
   }
  },
  {
@@ -29783,11 +30035,23 @@
   "tmdbId": 1628307,
   "imdbId": "tt39366667",
   "addedAt": "2026-09-27T20:46:58.232Z",
-  "updatedAt": "2026-11-27T09:00:09.284Z",
+  "updatedAt": "2026-12-27T09:15:50.687Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 426
+  },
+  "tmdbTitle": "Karuppu Pulsar",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.687Z",
+   "tmdbId": 1628307,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1628307"
+   ]
   }
  },
  {
@@ -29911,8 +30175,20 @@
   "tmdbId": 1607843,
   "imdbId": "",
   "addedAt": "2026-09-27T20:48:09.113Z",
-  "updatedAt": "2026-11-27T08:59:57.811Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.558Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kanthan Malai",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.558Z",
+   "tmdbId": 1607843,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1607843"
+   ]
+  }
  },
  {
   "id": "kasivu-2025",
@@ -30062,8 +30338,20 @@
   "tmdbId": 1581336,
   "imdbId": "",
   "addedAt": "2026-09-27T20:49:55.760Z",
-  "updatedAt": "2026-11-27T09:00:15.264Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.109Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kinaru",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.109Z",
+   "tmdbId": 1581336,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1581336"
+   ]
+  }
  },
  {
   "id": "kumki-2-2025",
@@ -30092,8 +30380,20 @@
   "tmdbId": 1544976,
   "imdbId": "tt8042310",
   "addedAt": "2026-09-27T20:50:13.184Z",
-  "updatedAt": "2026-11-27T09:00:20.118Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.539Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kumki 2",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.539Z",
+   "tmdbId": 1544976,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1544976"
+   ]
+  }
  },
  {
   "id": "kaantha-2025",
@@ -30151,8 +30451,20 @@
   "tmdbId": 1530657,
   "imdbId": "tt37846398",
   "addedAt": "2026-09-27T20:50:48.580Z",
-  "updatedAt": "2026-11-27T09:00:23.609Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.759Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kuttram Pudhithu",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.759Z",
+   "tmdbId": 1530657,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1530657"
+   ]
+  }
  },
  {
   "id": "kangalal-kaithu-sei-2004",
@@ -30213,8 +30525,20 @@
   "tmdbId": 1560204,
   "imdbId": "",
   "addedAt": "2026-09-27T20:51:23.962Z",
-  "updatedAt": "2026-11-27T08:59:56.125Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.325Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kambi Katna Kathai",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.325Z",
+   "tmdbId": 1560204,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1560204"
+   ]
+  }
  },
  {
   "id": "kothalavadi-2025",
@@ -30243,8 +30567,20 @@
   "tmdbId": 1523326,
   "imdbId": "tt36997822",
   "addedAt": "2026-09-27T20:51:44.151Z",
-  "updatedAt": "2026-11-27T09:00:18.580Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.361Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kothalavadi",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.361Z",
+   "tmdbId": 1523326,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1523326"
+   ]
+  }
  },
  {
   "id": "kaayal-2025",
@@ -30273,8 +30609,20 @@
   "tmdbId": 1540782,
   "imdbId": "tt37365029",
   "addedAt": "2026-09-27T20:52:01.869Z",
-  "updatedAt": "2026-11-27T08:59:46.161Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.832Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaayal",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.832Z",
+   "tmdbId": 1540782,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1540782"
+   ]
+  }
  },
  {
   "id": "kishkindhapuri-2025",
@@ -30332,8 +30680,20 @@
   "tmdbId": 1499814,
   "imdbId": "tt37528759",
   "addedAt": "2026-09-27T20:52:37.107Z",
-  "updatedAt": "2026-11-27T09:00:23.609Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.759Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kuyili",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.759Z",
+   "tmdbId": 1499814,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1499814"
+   ]
+  }
  },
  {
   "id": "kirrak-party-2025",
@@ -30483,12 +30843,24 @@
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/L5wkNEZWBpMY6aq9jtZ3sjInZo.jpg",
-  "rating": 0,
+  "rating": 7,
   "tmdbId": 1534309,
   "imdbId": "tt33343562",
   "addedAt": "2026-09-27T20:54:04.837Z",
-  "updatedAt": "2026-11-27T09:00:20.117Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.464Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kumaara Sambavam",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.464Z",
+   "tmdbId": 1534309,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1534309"
+   ]
+  }
  },
  {
   "id": "kadhal-azhivathillai-2002",
@@ -30693,8 +31065,20 @@
   "tmdbId": 431769,
   "imdbId": "tt6429260",
   "addedAt": "2026-09-27T20:56:03.790Z",
-  "updatedAt": "2026-11-27T09:00:15.264Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.181Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Koditta Idangalai Nirappuga",
+  "originalYear": 2017,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.181Z",
+   "tmdbId": 431769,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/431769"
+   ]
+  }
  },
  {
   "id": "kai-kodukkum-kai-1984",
@@ -30928,8 +31312,20 @@
   "tmdbId": 1474485,
   "imdbId": "tt36411223",
   "addedAt": "2026-09-27T20:58:16.468Z",
-  "updatedAt": "2026-11-27T08:59:43.246Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:41.643Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Ka.Mu - Ka.Pi",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:41.643Z",
+   "tmdbId": 1474485,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1474485"
+   ]
+  }
  },
  {
   "id": "kaafir-2025",
@@ -30983,8 +31379,20 @@
   "tmdbId": 1459216,
   "imdbId": "tt29084914",
   "addedAt": "2026-09-27T20:58:48.146Z",
-  "updatedAt": "2026-11-27T08:59:47.615Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.896Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kadaisi Thotta",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.896Z",
+   "tmdbId": 1459216,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1459216"
+   ]
+  }
  },
  {
   "id": "krishna-gadu-ante-oka-range-2025",
@@ -31009,8 +31417,20 @@
   "tmdbId": 1195331,
   "imdbId": "tt27217170",
   "addedAt": "2026-09-27T20:59:02.025Z",
-  "updatedAt": "2026-11-27T09:00:20.117Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.464Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Krishna Gadu Ante Oka Range",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.464Z",
+   "tmdbId": 1195331,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1195331"
+   ]
+  }
  },
  {
   "id": "kabali-2016",
@@ -31088,8 +31508,20 @@
   "tmdbId": 1370554,
   "imdbId": "tt28667222",
   "addedAt": "2026-09-27T20:59:33.233Z",
-  "updatedAt": "2026-11-27T09:00:07.823Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.687Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Karuppu Petti",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.687Z",
+   "tmdbId": 1370554,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1370554"
+   ]
+  }
  },
  {
   "id": "kappu-bilupina-naduve-2024",
@@ -31114,8 +31546,20 @@
   "tmdbId": 1448681,
   "imdbId": "tt31123946",
   "addedAt": "2026-09-27T20:59:47.085Z",
-  "updatedAt": "2026-11-27T09:00:06.199Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.558Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kappu Bilupina Naduve",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.558Z",
+   "tmdbId": 1448681,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1448681"
+   ]
+  }
  },
  {
   "id": "kaadhal-enbadhu-podhu-udamai-2025",
@@ -31144,8 +31588,20 @@
   "tmdbId": 1031969,
   "imdbId": "tt26733094",
   "addedAt": "2026-09-27T21:00:04.935Z",
-  "updatedAt": "2026-11-27T08:59:43.246Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.420Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaadhal Enbadhu Podhu Udamai",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.420Z",
+   "tmdbId": 1031969,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1031969"
+   ]
+  }
  },
  {
   "id": "kingston-2025",
@@ -31224,8 +31680,20 @@
   "tmdbId": 1529276,
   "imdbId": "tt35814786",
   "addedAt": "2026-09-27T21:00:51.829Z",
-  "updatedAt": "2026-11-27T09:00:16.748Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.254Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kooran",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.254Z",
+   "tmdbId": 1529276,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1529276"
+   ]
+  }
  },
  {
   "id": "kalan-2024",
@@ -31296,8 +31764,20 @@
   "tmdbId": 1153675,
   "imdbId": "tt28023607",
   "addedAt": "2026-09-27T21:01:28.331Z",
-  "updatedAt": "2026-11-27T08:59:43.246Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:48.327Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaadapura Kalaikuzhu",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:48.327Z",
+   "tmdbId": 1153675,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1153675"
+   ]
+  }
  },
  {
   "id": "kadhal-enbathu-podhu-udamai-2025",
@@ -31379,8 +31859,20 @@
   "tmdbId": 1402096,
   "imdbId": "tt31913142",
   "addedAt": "2026-09-27T21:02:14.788Z",
-  "updatedAt": "2026-11-27T09:00:23.609Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.759Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kuzhanthaigal Munnetra Kazhagam",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.759Z",
+   "tmdbId": 1402096,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1402096"
+   ]
+  }
  },
  {
   "id": "kudumbasthan-2025",
@@ -31459,8 +31951,20 @@
   "tmdbId": 1358164,
   "imdbId": "",
   "addedAt": "2026-09-27T21:03:01.267Z",
-  "updatedAt": "2026-11-27T09:00:09.285Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.900Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kathe Ille Pathukalam",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.900Z",
+   "tmdbId": 1358164,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1358164"
+   ]
+  }
  },
  {
   "id": "karataka-damanaka-2024",
@@ -31704,8 +32208,20 @@
   "tmdbId": 1358582,
   "imdbId": "tt30764809",
   "addedAt": "2026-09-27T21:05:29.373Z",
-  "updatedAt": "2026-11-27T09:00:18.580Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.361Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kozhipannai Chelladurai",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.361Z",
+   "tmdbId": 1358582,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1358582"
+   ]
+  }
  },
  {
   "id": "kadaisi-ulaga-por-2024",
@@ -31834,8 +32350,20 @@
   "tmdbId": 1324017,
   "imdbId": "tt28995089",
   "addedAt": "2026-09-27T21:06:30.837Z",
-  "updatedAt": "2026-11-27T09:00:06.199Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.558Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kapil Returns",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.558Z",
+   "tmdbId": 1324017,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1324017"
+   ]
+  }
  },
  {
   "id": "krishnamma-2024",
@@ -31939,8 +32467,20 @@
   "tmdbId": 1248919,
   "imdbId": "tt27909732",
   "addedAt": "2026-09-27T21:07:37.100Z",
-  "updatedAt": "2026-11-27T08:59:46.161Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.832Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaazh",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.832Z",
+   "tmdbId": 1248919,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1248919"
+   ]
+  }
  },
  {
   "id": "konjam-pesinaal-yenna-2024",
@@ -31965,8 +32505,20 @@
   "tmdbId": 1328687,
   "imdbId": "tt19784570",
   "addedAt": "2026-09-27T21:07:50.446Z",
-  "updatedAt": "2026-11-27T09:00:16.748Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.253Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Konjam Pesinaal Yenna",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.253Z",
+   "tmdbId": 1328687,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1328687"
+   ]
+  }
  },
  {
   "id": "kurangu-pedal-2024",
@@ -32127,8 +32679,20 @@
   "tmdbId": 985333,
   "imdbId": "tt15839942",
   "addedAt": "2026-09-27T21:09:29.769Z",
-  "updatedAt": "2026-11-27T08:59:43.247Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.538Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaaduvetty",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.538Z",
+   "tmdbId": 985333,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/985333"
+   ]
+  }
  },
  {
   "id": "killer-soup-2024",
@@ -32183,8 +32747,20 @@
   "tmdbId": 1225102,
   "imdbId": "tt28677912",
   "addedAt": "2026-09-27T21:10:04.036Z",
-  "updatedAt": "2026-11-27T09:00:20.117Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.464Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kumbaari",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.464Z",
+   "tmdbId": 1225102,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1225102"
+   ]
+  }
  },
  {
   "id": "kattil-2023",
@@ -32205,8 +32781,20 @@
   "tmdbId": 921115,
   "imdbId": "",
   "addedAt": "2026-09-27T21:10:17.711Z",
-  "updatedAt": "2026-11-27T09:00:11.164Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.900Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kattil",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.900Z",
+   "tmdbId": 921115,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/921115"
+   ]
+  }
  },
  {
   "id": "kannagi-2023",
@@ -32256,8 +32844,20 @@
   "tmdbId": 1208898,
   "imdbId": "tt26327164",
   "addedAt": "2026-09-27T21:10:53.927Z",
-  "updatedAt": "2026-11-27T09:00:20.117Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.464Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kuiko",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.464Z",
+   "tmdbId": 1208898,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1208898"
+   ]
+  }
  },
  {
   "id": "kida-2023",
@@ -32342,8 +32942,20 @@
   "tmdbId": 979808,
   "imdbId": "tt24803050",
   "addedAt": "2026-09-27T21:11:42.698Z",
-  "updatedAt": "2026-11-27T09:00:07.823Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.687Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Karumegangal Kalaiginrana",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.687Z",
+   "tmdbId": 979808,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/979808"
+   ]
+  }
  },
  {
   "id": "kick-2023",
@@ -32455,8 +33067,20 @@
   "tmdbId": 1062834,
   "imdbId": "",
   "addedAt": "2026-09-27T21:13:04.388Z",
-  "updatedAt": "2026-11-27T09:00:09.285Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.899Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Katchikkaaran",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.899Z",
+   "tmdbId": 1062834,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1062834"
+   ]
+  }
  },
  {
   "id": "katha-kanchiki-manam-intiki-2023",
@@ -32565,8 +33189,20 @@
   "tmdbId": 1137178,
   "imdbId": "tt27707437",
   "addedAt": "2026-09-27T21:14:23.790Z",
-  "updatedAt": "2026-11-27T08:59:47.615Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.896Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kabadi Bro",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.896Z",
+   "tmdbId": 1137178,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1137178"
+   ]
+  }
  },
  {
   "id": "kudimahaan-2023",
@@ -32768,8 +33404,19 @@
   "tmdbId": 1024237,
   "imdbId": "",
   "addedAt": "2026-09-27T21:17:22.121Z",
-  "updatedAt": "2026-11-27T08:59:46.160Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.681Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaathal Athu Ragasiyamanathu",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.681Z",
+   "tmdbId": 1024237,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1024237"
+   ]
+  }
  },
  {
   "id": "karotiyin-kadhali-2022",
@@ -32794,8 +33441,20 @@
   "tmdbId": 1108580,
   "imdbId": "tt23863694",
   "addedAt": "2026-09-27T21:17:44.093Z",
-  "updatedAt": "2026-11-27T09:00:07.823Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.575Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaarottiyin Kaadhali",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.575Z",
+   "tmdbId": 1108580,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1108580"
+   ]
+  }
  },
  {
   "id": "kottigobba-3-2022",
@@ -32924,8 +33583,20 @@
   "tmdbId": 608550,
   "imdbId": "tt15353588",
   "addedAt": "2026-09-27T21:19:36.377Z",
-  "updatedAt": "2026-11-27T08:59:57.811Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.540Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kannitheevu",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.540Z",
+   "tmdbId": 608550,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/608550"
+   ]
+  }
  },
  {
   "id": "kidugu-2023",
@@ -32946,8 +33617,20 @@
   "tmdbId": 988275,
   "imdbId": "",
   "addedAt": "2026-09-27T21:19:55.918Z",
-  "updatedAt": "2026-11-27T09:00:13.155Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.109Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kidugu",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.109Z",
+   "tmdbId": 988275,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/988275"
+   ]
+  }
  },
  {
   "id": "kodai-2023",
@@ -32968,8 +33651,20 @@
   "tmdbId": 1236223,
   "imdbId": "tt22794788",
   "addedAt": "2026-09-27T21:20:16.418Z",
-  "updatedAt": "2026-11-27T09:00:15.264Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.110Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kodai",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.110Z",
+   "tmdbId": 1236223,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1236223"
+   ]
+  }
  },
  {
   "id": "kuri-2022",
@@ -33019,8 +33714,20 @@
   "tmdbId": 974756,
   "imdbId": "tt21610148",
   "addedAt": "2026-09-27T21:21:03.269Z",
-  "updatedAt": "2026-11-27T08:59:44.667Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.681Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaari",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.681Z",
+   "tmdbId": 974756,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/974756"
+   ]
+  }
  },
  {
   "id": "kaiyum-kalavum-2022",
@@ -33045,8 +33752,20 @@
   "tmdbId": 213761,
   "imdbId": "tt23312808",
   "addedAt": "2026-09-27T21:21:18.544Z",
-  "updatedAt": "2026-11-27T08:59:49.004Z",
-  "tmdbType": "tv"
+  "updatedAt": "2026-12-27T09:15:50.184Z",
+  "tmdbType": "tv",
+  "tmdbTitle": "Kaiyum Kalavum",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.184Z",
+   "tmdbId": 213761,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/213761"
+   ]
+  }
  },
  {
   "id": "kaalangalil-aval-vasantham-2022",
@@ -33067,8 +33786,20 @@
   "tmdbId": 1041278,
   "imdbId": "tt21611284",
   "addedAt": "2026-09-27T21:21:38.034Z",
-  "updatedAt": "2026-11-27T08:59:44.666Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.538Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaalangalil Aval Vasantham",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.538Z",
+   "tmdbId": 1041278,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1041278"
+   ]
+  }
  },
  {
   "id": "kantara-2022",
@@ -33200,8 +33931,20 @@
   "tmdbId": 935526,
   "imdbId": "",
   "addedAt": "2026-09-27T21:23:14.894Z",
-  "updatedAt": "2026-11-27T08:59:57.810Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.540Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kanmani Paappa",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.540Z",
+   "tmdbId": 935526,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/935526"
+   ]
+  }
  },
  {
   "id": "kadamaiyai-sei-2022",
@@ -33803,8 +34546,20 @@
   "tmdbId": 1217271,
   "imdbId": "tt13594436",
   "addedAt": "2026-09-27T21:30:27.446Z",
-  "updatedAt": "2026-11-27T08:59:47.615Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.896Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kadathal Kaaran",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.896Z",
+   "tmdbId": 1217271,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1217271"
+   ]
+  }
  },
  {
   "id": "kaathadi-2021",
@@ -33837,8 +34592,20 @@
   "tmdbId": 412077,
   "imdbId": "tt7235958",
   "addedAt": "2026-09-27T21:30:54.404Z",
-  "updatedAt": "2026-11-27T08:59:46.160Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.681Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaathadi",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.681Z",
+   "tmdbId": 412077,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/412077"
+   ]
+  }
  },
  {
   "id": "kizhakku-cheemayile-1993",
@@ -33861,10 +34628,22 @@
   "poster": "https://image.tmdb.org/t/p/w500/dNnBfZqHS42Bdtr42c7Tf6e7N2B.jpg",
   "rating": 5.5,
   "tmdbId": 281828,
-  "imdbId": "",
+  "imdbId": "tt0155809",
   "addedAt": "2026-09-27T21:33:09.406Z",
-  "updatedAt": "2026-11-27T09:00:15.264Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.109Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kizhakku Cheemayile",
+  "originalYear": 1993,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.109Z",
+   "tmdbId": 281828,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/281828"
+   ]
+  }
  },
  {
   "id": "kalikaalam-1992",
@@ -33889,8 +34668,20 @@
   "tmdbId": 992543,
   "imdbId": "tt0333705",
   "addedAt": "2026-09-27T21:34:03.899Z",
-  "updatedAt": "2026-11-27T08:59:56.125Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.325Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kalikaalam",
+  "originalYear": 1992,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.325Z",
+   "tmdbId": 992543,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/992543"
+   ]
+  }
  },
  {
   "id": "karuthukalai-pathivu-sei-2019",
@@ -33948,8 +34739,20 @@
   "tmdbId": 846524,
   "imdbId": "tt7478452",
   "addedAt": "2026-09-27T21:34:33.540Z",
-  "updatedAt": "2026-11-27T09:00:11.164Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.043Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kavalan Avan Kovalan",
+  "originalYear": 1987,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.043Z",
+   "tmdbId": 846524,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/846524"
+   ]
+  }
  },
  {
   "id": "kovil-mani-osai-1988",
@@ -34192,15 +34995,27 @@
   "tmdbId": 1131324,
   "imdbId": "tt13613000",
   "addedAt": "2026-09-27T21:36:02.456Z",
-  "updatedAt": "2026-11-27T08:59:49.004Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.184Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kadhalna Summa Illai",
+  "originalYear": 2009,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.184Z",
+   "tmdbId": 1131324,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1131324"
+   ]
+  }
  },
  {
   "id": "kokki-2006",
   "title": "Kokki",
   "year": 2006,
-  "category": "tamil-dubbed-movie",
-  "originalLanguage": "en",
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
   "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/kokki-2006-movie/",
   "embeds": [
@@ -34216,10 +35031,22 @@
   "poster": "https://image.tmdb.org/t/p/w500/6ebud0ous1Ci9TrWSCWTwzhbUxm.jpg",
   "rating": 0,
   "tmdbId": 1697862,
-  "imdbId": "",
+  "imdbId": "tt13684404",
   "addedAt": "2026-09-27T21:36:12.044Z",
-  "updatedAt": "2026-11-27T09:00:16.748Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.181Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kokki",
+  "originalYear": 2006,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.181Z",
+   "tmdbId": 1697862,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1697862"
+   ]
+  }
  },
  {
   "id": "kaalidas-2019",
@@ -34277,8 +35104,20 @@
   "tmdbId": 1190653,
   "imdbId": "tt9002116",
   "addedAt": "2026-09-27T21:36:38.752Z",
-  "updatedAt": "2026-11-27T09:00:07.823Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.575Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Karisakattu Poove",
+  "originalYear": 2000,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.575Z",
+   "tmdbId": 1190653,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1190653"
+   ]
+  }
  },
  {
   "id": "karuthamma-1994",
@@ -34328,8 +35167,20 @@
   "tmdbId": 503629,
   "imdbId": "",
   "addedAt": "2026-09-27T21:36:58.058Z",
-  "updatedAt": "2026-11-27T09:00:09.284Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.687Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Karuppu Roja",
+  "originalYear": 1996,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.687Z",
+   "tmdbId": 503629,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/503629"
+   ]
+  }
  },
  {
   "id": "krishnarjuna-yudham-2019",
@@ -34395,8 +35246,20 @@
   "tmdbId": 484582,
   "imdbId": "tt7225434",
   "addedAt": "2026-09-27T21:37:29.541Z",
-  "updatedAt": "2026-11-27T08:59:46.160Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.832Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaaviyyan",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.832Z",
+   "tmdbId": 484582,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/484582"
+   ]
+  }
  },
  {
   "id": "kunguma-poovum-konjum-puravum-2009",
@@ -34446,8 +35309,20 @@
   "tmdbId": 572320,
   "imdbId": "tt4373978",
   "addedAt": "2026-09-27T21:37:48.571Z",
-  "updatedAt": "2026-11-27T09:00:22.034Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.539Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kuraiondrumillai",
+  "originalYear": 2014,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.539Z",
+   "tmdbId": 572320,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/572320"
+   ]
+  }
  },
  {
   "id": "kattradhu-kalavu-2010",
@@ -34472,8 +35347,20 @@
   "tmdbId": 586296,
   "imdbId": "tt4316134",
   "addedAt": "2026-09-27T21:37:58.049Z",
-  "updatedAt": "2026-11-27T09:00:11.164Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.900Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kattradhu Kalavu",
+  "originalYear": 2010,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.900Z",
+   "tmdbId": 586296,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/586296"
+   ]
+  }
  },
  {
   "id": "kaanal-neer-2019",
@@ -34506,8 +35393,20 @@
   "tmdbId": 646008,
   "imdbId": "",
   "addedAt": "2026-09-27T21:38:13.798Z",
-  "updatedAt": "2026-11-27T08:59:44.667Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.538Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaanal Neer",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.538Z",
+   "tmdbId": 646008,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/646008"
+   ]
+  }
  },
  {
   "id": "kadhal-mannan-1998",
@@ -34626,15 +35525,27 @@
   "tmdbId": 263502,
   "imdbId": "",
   "addedAt": "2026-09-27T21:39:04.197Z",
-  "updatedAt": "2026-11-27T08:59:49.004Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.184Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kadhalai Thavira Veru Ondrum Illai",
+  "originalYear": 2014,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.184Z",
+   "tmdbId": 263502,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/263502"
+   ]
+  }
  },
  {
   "id": "kabadam-2014",
   "title": "Kabadam",
   "year": 2014,
-  "category": "tamil-dubbed-movie",
-  "originalLanguage": "en",
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
   "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/kabadam-2014-movie/",
   "embeds": [
@@ -34650,10 +35561,22 @@
   "poster": "https://moviezda.net/uploads/posters/kabadam-2014.jpg",
   "rating": 2,
   "tmdbId": 321223,
-  "imdbId": "",
+  "imdbId": "tt8256308",
   "addedAt": "2026-09-27T21:39:13.645Z",
-  "updatedAt": "2026-11-27T08:59:47.615Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.896Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kabadam",
+  "originalYear": 2014,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.896Z",
+   "tmdbId": 321223,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/321223"
+   ]
+  }
  },
  {
   "id": "kaatrulla-varai-2005",
@@ -34678,8 +35601,20 @@
   "tmdbId": 333777,
   "imdbId": "",
   "addedAt": "2026-09-27T21:39:23.336Z",
-  "updatedAt": "2026-11-27T08:59:46.160Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.832Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaatrulla Varai",
+  "originalYear": 2005,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.832Z",
+   "tmdbId": 333777,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/333777"
+   ]
+  }
  },
  {
   "id": "kaadu-2014",
@@ -34898,8 +35833,20 @@
   "tmdbId": 317773,
   "imdbId": "tt6536948",
   "addedAt": "2026-09-27T21:41:10.945Z",
-  "updatedAt": "2026-11-27T08:59:47.615Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.965Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kadhal FM",
+  "originalYear": 2005,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.965Z",
+   "tmdbId": 317773,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/317773"
+   ]
+  }
  },
  {
   "id": "kazhugu-2-2019",
@@ -35048,8 +35995,20 @@
   "tmdbId": 335793,
   "imdbId": "tt6812038",
   "addedAt": "2026-09-27T21:42:17.680Z",
-  "updatedAt": "2026-11-27T09:00:13.155Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.044Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kicha Vayasu 16",
+  "originalYear": 2005,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.044Z",
+   "tmdbId": 335793,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/335793"
+   ]
+  }
  },
  {
   "id": "kaadhal-munnetra-kazhagam-2019",
@@ -35082,8 +36041,20 @@
   "tmdbId": 602142,
   "imdbId": "tt10300646",
   "addedAt": "2026-09-27T21:42:33.438Z",
-  "updatedAt": "2026-11-27T08:59:43.247Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.420Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaadhal Munnetra Kazhagam",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.420Z",
+   "tmdbId": 602142,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/602142"
+   ]
+  }
  },
  {
   "id": "kirumi-2015",
@@ -35133,8 +36104,20 @@
   "tmdbId": 476941,
   "imdbId": "tt3817988",
   "addedAt": "2026-09-27T21:42:52.450Z",
-  "updatedAt": "2026-11-27T09:00:18.580Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.361Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kottai Mariamman",
+  "originalYear": 2001,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.361Z",
+   "tmdbId": 476941,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/476941"
+   ]
+  }
  },
  {
   "id": "kalavani-2-2019",
@@ -35503,8 +36486,20 @@
   "tmdbId": 1718615,
   "imdbId": "tt13801664",
   "addedAt": "2026-09-27T21:45:20.956Z",
-  "updatedAt": "2026-11-27T09:00:16.748Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.254Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Konji Pesalaam",
+  "originalYear": 2003,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.254Z",
+   "tmdbId": 1718615,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1718615"
+   ]
+  }
  },
  {
   "id": "k-13-2019",
@@ -35841,8 +36836,20 @@
   "tmdbId": 463423,
   "imdbId": "tt7257718",
   "addedAt": "2026-09-27T21:48:24.680Z",
-  "updatedAt": "2026-11-27T08:59:56.125Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.325Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kalavu",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.325Z",
+   "tmdbId": 463423,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/463423"
+   ]
+  }
  },
  {
   "id": "kuthoosi-2019",
@@ -35875,8 +36882,20 @@
   "tmdbId": 577757,
   "imdbId": "tt9615026",
   "addedAt": "2026-09-27T21:48:40.541Z",
-  "updatedAt": "2026-11-27T09:00:22.034Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.539Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kuthuoosi",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.539Z",
+   "tmdbId": 577757,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/577757"
+   ]
+  }
  },
  {
   "id": "karthikeyanum-kaanamal-pona-kadhaliyum-2019",
@@ -36069,8 +37088,20 @@
   "tmdbId": 562604,
   "imdbId": "",
   "addedAt": "2026-09-27T21:50:31.166Z",
-  "updatedAt": "2026-11-27T08:59:56.125Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.325Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kalavani Sirukki",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.325Z",
+   "tmdbId": 562604,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/562604"
+   ]
+  }
  },
  {
   "id": "koothan-2018",
@@ -36103,8 +37134,20 @@
   "tmdbId": 553236,
   "imdbId": "tt7262084",
   "addedAt": "2026-09-27T21:50:46.984Z",
-  "updatedAt": "2026-11-27T09:00:18.580Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.254Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Koothan",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.254Z",
+   "tmdbId": 553236,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/553236"
+   ]
+  }
  },
  {
   "id": "kalari-2018",
@@ -36195,8 +37238,20 @@
   "tmdbId": 260890,
   "imdbId": "",
   "addedAt": "2026-09-27T21:52:06.908Z",
-  "updatedAt": "2026-11-27T08:59:49.004Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.966Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kadhal Solla Aasai",
+  "originalYear": 2014,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.966Z",
+   "tmdbId": 260890,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/260890"
+   ]
+  }
  },
  {
   "id": "koottali-2018",
@@ -36229,8 +37284,20 @@
   "tmdbId": 485870,
   "imdbId": "tt8145046",
   "addedAt": "2026-09-27T21:52:22.620Z",
-  "updatedAt": "2026-11-27T09:00:18.580Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.361Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Koottali",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.361Z",
+   "tmdbId": 485870,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/485870"
+   ]
+  }
  },
  {
   "id": "kaathadi-2018",
@@ -36263,8 +37330,20 @@
   "tmdbId": 412077,
   "imdbId": "tt7235958",
   "addedAt": "2026-09-27T21:52:38.266Z",
-  "updatedAt": "2026-11-27T08:59:44.667Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:49.681Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kaathadi",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:49.681Z",
+   "tmdbId": 412077,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/412077"
+   ]
+  }
  },
  {
   "id": "kumki-2012",
@@ -36326,8 +37405,20 @@
   "tmdbId": 507111,
   "imdbId": "",
   "addedAt": "2026-09-27T21:53:20.955Z",
-  "updatedAt": "2026-11-27T09:00:22.034Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.539Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kutram Nadanthathu Enna",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.539Z",
+   "tmdbId": 507111,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/507111"
+   ]
+  }
  },
  {
   "id": "kandam-2016",
@@ -36360,8 +37451,20 @@
   "tmdbId": 528581,
   "imdbId": "tt5509978",
   "addedAt": "2026-09-27T21:53:36.761Z",
-  "updatedAt": "2026-11-27T08:59:57.810Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.540Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kandam",
+  "originalYear": 2016,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.540Z",
+   "tmdbId": 528581,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/528581"
+   ]
+  }
  },
  {
   "id": "kalakalappu-2-2018",
@@ -36460,8 +37563,20 @@
   "tmdbId": 462121,
   "imdbId": "",
   "addedAt": "2026-09-27T21:54:38.195Z",
-  "updatedAt": "2026-11-27T08:59:57.810Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:50.540Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Kanna Pinna",
+  "originalYear": 2017,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:50.540Z",
+   "tmdbId": 462121,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/462121"
+   ]
+  }
  },
  {
   "id": "kodiveeran-2017",
@@ -36696,11 +37811,23 @@
   "tmdbId": 1620357,
   "imdbId": "tt38990721",
   "addedAt": "2026-09-27T22:20:24.115Z",
-  "updatedAt": "2026-11-27T09:00:32.466Z",
+  "updatedAt": "2026-12-27T09:15:51.900Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 96
+  },
+  "tmdbTitle": "Lakshmikanthan Kolai Vazhakku",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.900Z",
+   "tmdbId": 1620357,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1620357"
+   ]
   }
  },
  {
@@ -36874,11 +38001,23 @@
   "tmdbId": 1648738,
   "imdbId": "",
   "addedAt": "2026-09-27T22:21:47.871Z",
-  "updatedAt": "2026-11-27T09:00:43.988Z",
+  "updatedAt": "2026-12-27T09:15:52.039Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 467
+  },
+  "tmdbTitle": "LipLock",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.039Z",
+   "tmdbId": 1648738,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1648738"
+   ]
   }
  },
  {
@@ -37003,8 +38142,20 @@
   "tmdbId": 1549889,
   "imdbId": "",
   "addedAt": "2026-09-27T22:22:53.853Z",
-  "updatedAt": "2026-11-27T09:00:38.183Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.900Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Lights, Camera, Achhan",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.900Z",
+   "tmdbId": 1549889,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1549889"
+   ]
+  }
  },
  {
   "id": "lokah-chapter-1-chandra-2025",
@@ -37283,8 +38434,20 @@
   "tmdbId": 1390306,
   "imdbId": "tt7335856",
   "addedAt": "2026-09-27T22:24:58.765Z",
-  "updatedAt": "2026-11-27T09:00:43.988Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.039Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Lineman",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.039Z",
+   "tmdbId": 1390306,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1390306"
+   ]
+  }
  },
  {
   "id": "lorry-chapter-1-2024",
@@ -37309,8 +38472,20 @@
   "tmdbId": 1383433,
   "imdbId": "tt32206571",
   "addedAt": "2026-09-27T22:25:10.731Z",
-  "updatedAt": "2026-11-27T09:00:47.616Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.039Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Lorry Chapter 1",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.039Z",
+   "tmdbId": 1383433,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1383433"
+   ]
+  }
  },
  {
   "id": "lucky-baskhar-2024",
@@ -37621,10 +38796,22 @@
   "poster": "https://image.tmdb.org/t/p/w500/7ZtyMz8g5k8gkE5CwbtM8Ogn58F.jpg",
   "rating": 1,
   "tmdbId": 1233095,
-  "imdbId": "",
+  "imdbId": "tt27510731",
   "addedAt": "2026-09-27T22:27:59.745Z",
-  "updatedAt": "2026-11-27T09:00:43.988Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.039Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Local Sarakku",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.039Z",
+   "tmdbId": 1233095,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1233095"
+   ]
+  }
  },
  {
   "id": "license-2023",
@@ -37643,10 +38830,22 @@
   "poster": "https://image.tmdb.org/t/p/w500/825bMYgKuLuhR2jVIShMP1nwMlh.jpg",
   "rating": 7,
   "tmdbId": 1198516,
-  "imdbId": "",
+  "imdbId": "tt27880319",
   "addedAt": "2026-09-27T22:28:11.650Z",
-  "updatedAt": "2026-11-27T09:00:38.183Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:51.900Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "License",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.900Z",
+   "tmdbId": 1198516,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1198516"
+   ]
+  }
  },
  {
   "id": "leo-success-meet-2023",
@@ -39960,11 +41159,23 @@
   "tmdbId": 564338,
   "imdbId": "tt8555488",
   "addedAt": "2026-09-27T22:47:54.574Z",
-  "updatedAt": "2026-11-27T09:00:51.877Z",
+  "updatedAt": "2026-12-27T09:15:52.182Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 410
+  },
+  "tmdbTitle": "Maayabimbum",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.182Z",
+   "tmdbId": 564338,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/564338"
+   ]
   }
  },
  {
@@ -40281,8 +41492,20 @@
   "tmdbId": 1443002,
   "imdbId": "tt35869237",
   "addedAt": "2026-09-27T22:50:31.558Z",
-  "updatedAt": "2026-11-27T09:00:49.995Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.182Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Maadan Kodai Vizha",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.182Z",
+   "tmdbId": 1443002,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1443002"
+   ]
+  }
  },
  {
   "id": "mayabazar-1957",
@@ -41061,8 +42284,20 @@
   "tmdbId": 1506415,
   "imdbId": "tt12378954",
   "addedAt": "2026-09-27T22:56:53.326Z",
-  "updatedAt": "2026-11-27T09:00:51.877Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.182Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Maayakoothu",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.182Z",
+   "tmdbId": 1506415,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1506415"
+   ]
+  }
  },
  {
   "id": "mirugasirisham-2025",
@@ -45475,8 +46710,20 @@
   "tmdbId": 136947,
   "imdbId": "tt2356688",
   "addedAt": "2026-09-27T23:39:23.082Z",
-  "updatedAt": "2026-11-27T09:00:51.878Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.252Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Madhubana Kadai",
+  "originalYear": 2012,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.252Z",
+   "tmdbId": 136947,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/136947"
+   ]
+  }
  },
  {
   "id": "madhu-2006",
@@ -45501,8 +46748,20 @@
   "tmdbId": 81131,
   "imdbId": "tt4483434",
   "addedAt": "2026-09-27T23:39:31.491Z",
-  "updatedAt": "2026-11-27T09:00:51.878Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.252Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Madhu",
+  "originalYear": 2006,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.252Z",
+   "tmdbId": 81131,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/81131"
+   ]
+  }
  },
  {
   "id": "maathi-yosi-2010",
@@ -45527,8 +46786,20 @@
   "tmdbId": 116646,
   "imdbId": "tt4316056",
   "addedAt": "2026-09-27T23:39:40.178Z",
-  "updatedAt": "2026-11-27T09:00:49.996Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:15:52.182Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Maathi Yosi",
+  "originalYear": 2010,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:52.182Z",
+   "tmdbId": 116646,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/116646"
+   ]
+  }
  },
  {
   "id": "mannaru-2012",
@@ -124666,7 +125937,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-26T01:29:29.300Z"
+   "checkedAt": "2026-12-27T09:15:41.642Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -172343,8 +173614,8 @@
   "addedAt": "2026-10-07T20:33:27.474Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:55.298Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:14.774Z"
   }
  },
  {
@@ -173601,8 +174872,8 @@
   "addedAt": "2026-10-07T20:33:51.416Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:06.852Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:19.662Z"
   }
  },
  {
@@ -179679,8 +180950,8 @@
   "addedAt": "2026-10-07T20:35:35.817Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:06.853Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:21.976Z"
   }
  },
  {
@@ -181047,8 +182318,8 @@
   "addedAt": "2026-10-07T20:36:12.078Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:14.889Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:26.088Z"
   }
  },
  {
@@ -182528,8 +183799,8 @@
   "addedAt": "2026-10-07T20:36:33.288Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:21.358Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-27T09:15:35.484Z"
   }
  },
  {
@@ -184687,8 +185958,8 @@
   "addedAt": "2026-10-07T20:37:12.018Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:29.300Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:41.643Z"
   }
  },
  {
@@ -187114,8 +188385,8 @@
   "addedAt": "2026-10-07T20:37:47.912Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:29.301Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:41.643Z"
   }
  },
  {
@@ -187359,8 +188630,8 @@
   "addedAt": "2026-10-07T20:38:18.287Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:29.301Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:45.401Z"
   }
  },
  {
@@ -222126,8 +223397,8 @@
   "addedAt": "2026-10-07T20:36:03.439Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:10.623Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:24.262Z"
   }
  },
  {
@@ -222774,8 +224045,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:10.623Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:24.262Z"
   }
  },
  {
@@ -223918,8 +225189,8 @@
   "addedAt": "2026-10-07T20:36:34.722Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:14.889Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-27T09:15:32.023Z"
   }
  },
  {
@@ -224441,8 +225712,8 @@
   "addedAt": "2026-10-07T20:36:42.831Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:14.889Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:32.023Z"
   }
  },
  {
@@ -225916,8 +227187,8 @@
   "addedAt": "2026-10-07T20:37:25.979Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:21.358Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:35.484Z"
   }
  },
  {
@@ -232777,8 +234048,8 @@
   "addedAt": "2026-10-07T20:39:57.101Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T05:58:09.631Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-27T09:15:49.419Z"
   }
  },
  {
@@ -256586,8 +257857,8 @@
   "addedAt": "2026-10-07T20:33:51.370Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:01.296Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:16.021Z"
   }
  },
  {
@@ -256622,8 +257893,8 @@
   "addedAt": "2026-10-07T20:33:51.374Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:01.296Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-27T09:15:19.662Z"
   }
  },
  {
@@ -269771,8 +271042,8 @@
   "addedAt": "2026-10-07T20:38:51.182Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:32.841Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:45.401Z"
   }
  },
  {
@@ -294232,8 +295503,8 @@
   "addedAt": "2026-10-07T20:32:24.148Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:55.297Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:05.752Z"
   }
  },
  {
@@ -294632,8 +295903,8 @@
   "addedAt": "2026-10-07T20:34:03.770Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:55.298Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:10.931Z"
   }
  },
  {
@@ -295889,8 +297160,8 @@
   "addedAt": "2026-10-07T20:34:30.971Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:01.296Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:19.662Z"
   }
  },
  {
@@ -301503,8 +302774,8 @@
   "addedAt": "2026-10-07T20:36:21.665Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:06.853Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:21.976Z"
   }
  },
  {
@@ -302838,8 +304109,8 @@
   "addedAt": "2026-10-07T20:37:03.445Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:10.623Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:26.088Z"
   }
  },
  {
@@ -305577,8 +306848,8 @@
   "addedAt": "2026-10-07T20:37:59.912Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:21.358Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-27T09:15:35.484Z"
   }
  },
  {
@@ -309845,8 +311116,8 @@
   "addedAt": "2026-10-07T20:39:55.146Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:32.841Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:45.401Z"
   }
  },
  {
@@ -310673,8 +311944,8 @@
   "addedAt": "2026-10-07T20:40:09.558Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T05:58:07.144Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:48.327Z"
   }
  },
  {
@@ -311365,8 +312636,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T05:58:07.144Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-27T09:15:49.419Z"
   }
  },
  {
@@ -318987,7 +320258,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-26T01:29:06.853Z"
+   "checkedAt": "2026-12-27T09:15:21.976Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -319032,11 +320303,23 @@
   "tmdbId": 1792171,
   "imdbId": "tt39821515",
   "addedAt": "2026-11-13T07:31:34.854Z",
-  "updatedAt": "2026-11-27T09:00:38.183Z",
+  "updatedAt": "2026-12-27T09:15:51.900Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 141
+  },
+  "tmdbTitle": "Life Today",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:51.900Z",
+   "tmdbId": 1792171,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1792171"
+   ]
   }
  },
  {
@@ -323305,8 +324588,8 @@
   "addedAt": "2026-11-13T08:10:39.308Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:55.298Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-27T09:15:10.931Z"
   }
  },
  {
@@ -330309,8 +331592,8 @@
   "addedAt": "2026-11-14T01:31:43.373Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:01.296Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:14.774Z"
   }
  },
  {
@@ -330415,8 +331698,8 @@
   "tmdbType": "tv",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/murder-in-galicia-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:38:15.067Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/murder-in-galicia-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:59.258Z",
    "sourceTitle": "Murder in Galicia (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -346176,8 +347459,8 @@
   },
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/the-altruists-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:38:11.596Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/the-altruists-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:56.882Z",
    "sourceTitle": "The Altruists (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -346908,8 +348191,8 @@
   },
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/the-trials-of-karen-read-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:38:10.421Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/the-trials-of-karen-read-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:56.125Z",
    "sourceTitle": "The Trials of Karen Read (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -349577,8 +350860,8 @@
   "updatedAt": "2026-11-26T03:41:48.162Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/blade-runner-2099-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:38:06.963Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/blade-runner-2099-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:53.764Z",
    "sourceTitle": "Blade Runner 2099 (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -351291,8 +352574,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:10.623Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-27T09:15:24.262Z"
   }
  },
  {
@@ -353346,8 +354629,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:14.889Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-27T09:15:26.088Z"
   }
  },
  {
@@ -354652,8 +355935,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:29:21.358Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:32.023Z"
   }
  },
  {
@@ -389600,8 +390883,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T05:58:07.144Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-27T09:15:48.327Z"
   }
  },
  {
@@ -394094,8 +395377,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T05:58:07.144Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-27T09:15:48.327Z"
   }
  },
  {
@@ -394299,8 +395582,8 @@
   "updatedAt": "2026-12-02T16:56:05.403Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/trinity-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:38:03.551Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/trinity-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:51.374Z",
    "sourceTitle": "Trinity (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -394646,8 +395929,8 @@
   "updatedAt": "2026-12-03T21:03:47.705Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/pride-and-prejudice-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:38:00.526Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/pride-and-prejudice-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:49.319Z",
    "sourceTitle": "Pride and Prejudice (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -395565,8 +396848,8 @@
   "updatedAt": "2026-12-07T02:44:53.395Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/in-the-eye-of-the-storm-chasers-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:37:54.956Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/in-the-eye-of-the-storm-chasers-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:44.966Z",
    "sourceTitle": "In the Eye of the Storm Chasers (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -395625,6 +396908,54 @@
     "url": "https://dub.onestream.today/stream/video/114422",
     "season": 1,
     "episode": 2
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114686",
+    "season": 1,
+    "episode": 3
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114687",
+    "season": 1,
+    "episode": 3
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114708",
+    "season": 1,
+    "episode": 4
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114709",
+    "season": 1,
+    "episode": 4
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114688",
+    "season": 1,
+    "episode": 5
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114689",
+    "season": 1,
+    "episode": 5
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114690",
+    "season": 1,
+    "episode": 6
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114691",
+    "season": 1,
+    "episode": 6
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
@@ -395661,15 +396992,67 @@
         "url": "https://dub.onestream.today/stream/video/114422"
        }
       ]
+     },
+     {
+      "episode": 3,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114686"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114687"
+       }
+      ]
+     },
+     {
+      "episode": 4,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114708"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114709"
+       }
+      ]
+     },
+     {
+      "episode": 5,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114688"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114689"
+       }
+      ]
+     },
+     {
+      "episode": 6,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114690"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114691"
+       }
+      ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-14T09:35:13.014Z",
+  "updatedAt": "2026-12-27T09:14:49.145Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/sacred-jewel-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:37:57.965Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/sacred-jewel-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:47.206Z",
    "sourceTitle": "Sacred Jewel (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -396185,8 +397568,20 @@
     "episode": 1
    },
    {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114695",
+    "season": 3,
+    "episode": 1
+   },
+   {
     "quality": "720p",
     "url": "https://play.onestream.today/stream/page/104243",
+    "season": 3,
+    "episode": 1
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114698",
     "season": 3,
     "episode": 1
    },
@@ -396197,8 +397592,20 @@
     "episode": 2
    },
    {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114696",
+    "season": 3,
+    "episode": 2
+   },
+   {
     "quality": "720p",
     "url": "https://play.onestream.today/stream/page/104244",
+    "season": 3,
+    "episode": 2
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114699",
     "season": 3,
     "episode": 2
    },
@@ -396209,8 +397616,20 @@
     "episode": 3
    },
    {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114700",
+    "season": 3,
+    "episode": 3
+   },
+   {
     "quality": "720p",
     "url": "https://play.onestream.today/stream/page/104408",
+    "season": 3,
+    "episode": 3
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114702",
     "season": 3,
     "episode": 3
    },
@@ -396221,10 +397640,46 @@
     "episode": 4
    },
    {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114701",
+    "season": 3,
+    "episode": 4
+   },
+   {
     "quality": "720p",
     "url": "https://play.onestream.today/stream/page/104409",
     "season": 3,
     "episode": 4
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114703",
+    "season": 3,
+    "episode": 4
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114704",
+    "season": 3,
+    "episode": 5
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114706",
+    "season": 3,
+    "episode": 5
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114705",
+    "season": 3,
+    "episode": 6
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114707",
+    "season": 3,
+    "episode": 6
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
@@ -396244,8 +397699,16 @@
         "url": "https://play.onestream.today/stream/page/104240"
        },
        {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114695"
+       },
+       {
         "quality": "720p",
         "url": "https://play.onestream.today/stream/page/104243"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114698"
        }
       ]
      },
@@ -396257,8 +397720,16 @@
         "url": "https://play.onestream.today/stream/page/104241"
        },
        {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114696"
+       },
+       {
         "quality": "720p",
         "url": "https://play.onestream.today/stream/page/104244"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114699"
        }
       ]
      },
@@ -396270,8 +397741,16 @@
         "url": "https://play.onestream.today/stream/page/104405"
        },
        {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114700"
+       },
+       {
         "quality": "720p",
         "url": "https://play.onestream.today/stream/page/104408"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114702"
        }
       ]
      },
@@ -396283,20 +397762,54 @@
         "url": "https://play.onestream.today/stream/page/104406"
        },
        {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114701"
+       },
+       {
         "quality": "720p",
         "url": "https://play.onestream.today/stream/page/104409"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114703"
+       }
+      ]
+     },
+     {
+      "episode": 5,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114704"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114706"
+       }
+      ]
+     },
+     {
+      "episode": 6,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114705"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114707"
        }
       ]
      }
     ]
    }
   ],
-  "updatedAt": "2026-12-16T21:04:31.852Z",
+  "updatedAt": "2026-12-27T09:14:27.362Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://moviesda34.com/maxton-hall-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-16T21:04:05.248Z",
-   "sourceTitle": "Maxton Hall (2026) Tamil Web Series Download Moviesda",
+   "sourceUrl": "https://isaidubmovies.com/movie/maxton-hall-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:25.343Z",
+   "sourceTitle": "Maxton Hall (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
    "cast": []
@@ -396306,8 +397819,8 @@
   "originalYear": 2024,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-season-year",
-   "checkedAt": "2026-12-11T10:15:58.455Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:15:16.021Z",
    "tmdbId": 250670,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -397124,8 +398637,8 @@
   "updatedAt": "2026-12-12T11:18:11.212Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/tantara-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:37:51.435Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/tantara-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:42.633Z",
    "sourceTitle": "Tantara (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -397287,8 +398800,8 @@
   "updatedAt": "2026-12-14T09:35:42.776Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/signal-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:37:49.701Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/signal-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:41.589Z",
    "sourceTitle": "Signal (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
@@ -397974,8 +399487,8 @@
   "updatedAt": "2026-12-17T01:55:16.456Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/beast-games-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-24T01:37:47.105Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/beast-games-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:39.902Z",
    "sourceTitle": "Beast Games (2026) Tamil Dubbed Web Series Download isaiDub",
    "sourceYear": 2026,
    "directors": [],
@@ -399970,6 +401483,9 @@
   "title": "Emily in Paris",
   "year": 2026,
   "kind": "series",
+  "category": "tamil-dubbed-series",
+  "originalLanguage": "en",
+  "categorySource": "tmdb",
   "pageUrl": "https://isaidub.green/movie/emily-in-paris-2026-tamil-dubbed-web-series/",
   "embeds": [
    {
@@ -400235,10 +401751,11 @@
     ]
    }
   ],
+  "updatedAt": "2026-12-25T01:29:51.720Z",
   "sourceMetadata": {
    "available": true,
-   "sourceUrl": "https://isaidub.green/movie/emily-in-paris-2026-tamil-dubbed-web-series/",
-   "fetchedAt": "2026-12-25T01:29:40.963Z",
+   "sourceUrl": "https://isaidubmovies.com/movie/emily-in-paris-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:37.031Z",
    "sourceTitle": "Emily in Paris (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -400249,13 +401766,9 @@
     "Ashley Park"
    ]
   },
-  "category": "tamil-dubbed-series",
-  "categorySource": "tmdb",
   "tmdbType": "tv",
-  "originalLanguage": "en",
   "tmdbTitle": "Emily in Paris",
   "originalYear": 2020,
-  "updatedAt": "2026-12-25T01:29:51.720Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-season-year",
@@ -400432,6 +401945,365 @@
     "https://www.themoviedb.org/movie/1395627",
     "https://moviesda36.com/vrushakarma-2026-tamil-movie/"
    ]
+  }
+ },
+ {
+  "id": "the-christmas-king-a-garden-cartoon-movie-2025",
+  "title": "The Christmas King A Garden Cartoon Movie",
+  "year": 2025,
+  "pageUrl": "https://isaidubmovies.com/movie/the-christmas-king-a-garden-cartoon-movie-2025-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114723"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114725"
+   }
+  ],
+  "poster": "",
+  "rating": 0,
+  "tmdbId": 0,
+  "imdbId": "",
+  "addedAt": "2026-12-27T09:14:23.221Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/the-christmas-king-a-garden-cartoon-movie-2025-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-27T09:14:21.371Z",
+   "sourceTitle": "The Christmas King A Garden Cartoon Movie (2025) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2025,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "site",
+  "metadataVerification": {
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-27T09:15:16.021Z"
+  }
+ },
+ {
+  "id": "my-dads-christmas-date-2020",
+  "title": "My Dads Christmas Date",
+  "year": 2020,
+  "pageUrl": "https://isaidubmovies.com/movie/my-dads-christmas-date-2020-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114715"
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114717"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/mAfeEGYIwEG4YmVk77pv8fk0Dpr.jpg",
+  "rating": 6.167,
+  "tmdbId": 754053,
+  "imdbId": "tt11457736",
+  "addedAt": "2026-12-27T09:14:25.156Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/my-dads-christmas-date-2020-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-27T09:14:23.412Z",
+   "sourceTitle": "My Dads Christmas Date (2020) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2020,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "My Dad's Christmas Date",
+  "originalYear": 2020,
+  "updatedAt": "2026-12-27T09:15:14.774Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-27T09:15:14.774Z",
+   "tmdbId": 754053,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/754053"
+   ]
+  }
+ },
+ {
+  "id": "harry-potter-and-the-philosophers-stone-2026",
+  "title": "Harry Potter and the Philosophers Stone",
+  "year": 2026,
+  "kind": "series",
+  "pageUrl": "https://isaidubmovies.com/movie/harry-potter-and-the-philosophers-stone-2026-tamil-dubbed-web-series/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114681",
+    "season": 1,
+    "episode": 1
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114684",
+    "season": 1,
+    "episode": 1
+   },
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114682",
+    "season": 1,
+    "episode": 2
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114685",
+    "season": 1,
+    "episode": 2
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/k5tsnU4V2ha7en6n3FATo8Scjgq.jpg",
+  "rating": 7.699,
+  "tmdbId": 224377,
+  "imdbId": "tt13918446",
+  "addedAt": "2026-12-27T09:14:29.059Z",
+  "seasons": [
+   {
+    "season": 1,
+    "episodes": [
+     {
+      "episode": 1,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114681"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114684"
+       }
+      ]
+     },
+     {
+      "episode": 2,
+      "embeds": [
+       {
+        "quality": "1080p",
+        "url": "https://dub.onestream.today/stream/video/114682"
+       },
+       {
+        "quality": "720p",
+        "url": "https://dub.onestream.today/stream/video/114685"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/harry-potter-and-the-philosophers-stone-2026-tamil-dubbed-web-series/",
+   "fetchedAt": "2026-12-27T09:14:27.561Z",
+   "sourceTitle": "Harry Potter and the Philosophers Stone (2026) Tamil Dubbed Web Series Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-series",
+  "categorySource": "tmdb",
+  "tmdbType": "tv",
+  "originalLanguage": "en",
+  "tmdbTitle": "Harry Potter",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-27T09:15:14.774Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "official-alias-year",
+   "checkedAt": "2026-12-27T09:15:14.774Z",
+   "tmdbId": 224377,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/224377"
+   ]
+  }
+ },
+ {
+  "id": "the-trust-2026",
+  "title": "The Trust",
+  "year": 2026,
+  "pageUrl": "https://isaidubmovies.com/movie/the-trust-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114677"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114675"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+  "rating": 7,
+  "tmdbId": 1843733,
+  "imdbId": "tt37379455",
+  "addedAt": "2026-12-27T09:14:31.098Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/the-trust-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-27T09:14:29.262Z",
+   "sourceTitle": "The Trust (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "The Trust",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-27T09:15:10.931Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-27T09:15:10.931Z",
+   "tmdbId": 1843733,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1843733"
+   ]
+  }
+ },
+ {
+  "id": "run-all-night-2015",
+  "title": "Run All Night",
+  "year": 2015,
+  "pageUrl": "https://isaidubmovies.com/movie/run-all-night-2015-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114669"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114667"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/owTdkLW0uoVTUPtM5h4gw88prdC.jpg",
+  "rating": 6.436,
+  "tmdbId": 241554,
+  "imdbId": "tt2199571",
+  "addedAt": "2026-12-27T09:14:33.073Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/run-all-night-2015-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-27T09:14:31.278Z",
+   "sourceTitle": "Run All Night (2015) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2015,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "en",
+  "tmdbTitle": "Run All Night",
+  "originalYear": 2015,
+  "updatedAt": "2026-12-27T09:15:05.752Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-27T09:15:05.752Z",
+   "tmdbId": 241554,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/241554"
+   ]
+  }
+ },
+ {
+  "id": "mission-cross-2-2026",
+  "title": "Mission Cross 2",
+  "year": 2026,
+  "pageUrl": "https://isaidubmovies.com/movie/mission-cross-2-2026-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114661"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114659"
+   }
+  ],
+  "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+  "rating": 7.2,
+  "tmdbId": 1579433,
+  "imdbId": "tt38958590",
+  "addedAt": "2026-12-27T09:14:34.955Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/mission-cross-2-2026-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-27T09:14:33.255Z",
+   "sourceTitle": "Mission Cross 2 (2026) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2026,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
+  "tmdbType": "movie",
+  "originalLanguage": "ko",
+  "tmdbTitle": "Mission: Cross 2",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-27T09:15:05.752Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-27T09:15:05.752Z",
+   "tmdbId": 1579433,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1579433"
+   ]
+  }
+ },
+ {
+  "id": "marsupilami-2025",
+  "title": "Marsupilami",
+  "year": 2025,
+  "pageUrl": "https://isaidubmovies.com/movie/marsupilami-2025-tamil-dubbed-movie/",
+  "embeds": [
+   {
+    "quality": "1080p",
+    "url": "https://dub.onestream.today/stream/video/114653"
+   },
+   {
+    "quality": "720p",
+    "url": "https://dub.onestream.today/stream/video/114651"
+   }
+  ],
+  "poster": "",
+  "rating": 0,
+  "tmdbId": 0,
+  "imdbId": "",
+  "addedAt": "2026-12-27T09:14:36.834Z",
+  "sourceMetadata": {
+   "available": true,
+   "sourceUrl": "https://isaidubmovies.com/movie/marsupilami-2025-tamil-dubbed-movie/",
+   "fetchedAt": "2026-12-27T09:14:35.135Z",
+   "sourceTitle": "Marsupilami (2025) Tamil Dubbed Movie Download isaiDub",
+   "sourceYear": 2025,
+   "directors": [],
+   "cast": []
+  },
+  "category": "tamil-dubbed-movie",
+  "categorySource": "site",
+  "metadataVerification": {
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-27T09:15:05.752Z"
   }
  }
 ]
