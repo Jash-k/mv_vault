@@ -875,7 +875,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:45.416Z",
+   "checkedAt": "2026-12-27T20:00:21.207Z",
    "tmdbId": 1009879,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -2723,7 +2723,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:46.262Z",
+   "checkedAt": "2026-12-27T20:00:21.207Z",
    "tmdbId": 935643,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -3301,7 +3301,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:34.008Z",
+   "checkedAt": "2026-12-27T20:00:22.732Z",
    "tmdbId": 1595736,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -7174,12 +7174,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-24T12:23:15.538Z",
+   "checkedAt": "2026-12-27T20:00:21.062Z",
    "tmdbId": 450580,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/450580",
-    "https://moviesda.ski/attu-2017-movie/"
+    "https://www.themoviedb.org/movie/450580"
    ]
   },
   "sourceMetadata": {
@@ -8333,7 +8332,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:47.323Z",
+   "checkedAt": "2026-12-27T20:00:21.228Z",
    "tmdbId": 1724606,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -9568,7 +9567,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:37.051Z",
+   "checkedAt": "2026-12-27T20:00:22.835Z",
    "tmdbId": 1248938,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -10039,7 +10038,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:48.671Z",
+   "checkedAt": "2026-12-27T20:00:21.228Z",
    "tmdbId": 871038,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -10554,13 +10553,13 @@
   "poster": "https://image.tmdb.org/t/p/w500/86ka1sfxL8gd4kDbh19ca4Jewen.jpg",
   "rating": 1,
   "tmdbId": 997476,
-  "imdbId": "",
+  "imdbId": "tt21296802",
   "addedAt": "2026-09-27T15:31:51.444Z",
-  "updatedAt": "2026-11-27T15:21:46.915Z",
+  "updatedAt": "2026-12-27T20:00:21.228Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:46.522Z",
+   "checkedAt": "2026-12-27T20:00:21.228Z",
    "tmdbId": 997476,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -10858,7 +10857,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-24T12:25:19.635Z",
+   "checkedAt": "2026-12-27T20:00:21.062Z",
    "tmdbId": 646341,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -15517,7 +15516,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:41.439Z",
+   "checkedAt": "2026-12-27T20:00:22.835Z",
    "tmdbId": 1565132,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -16490,7 +16489,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:49.603Z",
+   "checkedAt": "2026-12-27T20:00:21.275Z",
    "tmdbId": 1306964,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -18740,7 +18739,7 @@
   "title": "Enjoy",
   "year": 2023,
   "category": "tamil-dubbed-movie",
-  "originalLanguage": "xx",
+  "originalLanguage": "de",
   "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/enjoy-2023-tamil-movie/",
   "embeds": [
@@ -18754,11 +18753,11 @@
   "tmdbId": 1292120,
   "imdbId": "tt32240017",
   "addedAt": "2026-09-27T17:35:04.117Z",
-  "updatedAt": "2026-11-27T15:21:54.261Z",
+  "updatedAt": "2026-12-27T20:00:21.292Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:50.819Z",
+   "checkedAt": "2026-12-27T20:00:21.292Z",
    "tmdbId": 1292120,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -18766,7 +18765,7 @@
    ]
   },
   "tmdbType": "movie",
-  "tmdbTitle": "Enjoy your meal.",
+  "tmdbTitle": "Enjoy your meal",
   "originalYear": 2023
  },
  {
@@ -18816,7 +18815,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:49.795Z",
+   "checkedAt": "2026-12-27T20:00:21.292Z",
    "tmdbId": 1179793,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -20139,7 +20138,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:44.351Z",
+   "checkedAt": "2026-12-27T20:00:22.835Z",
    "tmdbId": 484505,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -21076,7 +21075,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:52.684Z",
+   "checkedAt": "2026-12-27T20:00:21.487Z",
    "tmdbId": 1706729,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -21113,11 +21112,11 @@
   "tmdbId": 1575904,
   "imdbId": "tt29120329",
   "addedAt": "2026-09-27T18:47:15.362Z",
-  "updatedAt": "2026-11-27T18:38:48.620Z",
+  "updatedAt": "2026-12-27T20:00:22.866Z",
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:48.620Z",
+   "checkedAt": "2026-12-27T20:00:22.866Z",
    "tmdbId": 1575904,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -21126,7 +21125,7 @@
   },
   "tmdbType": "movie",
   "tmdbTitle": "God Bless You, Mr. Kopu",
-  "originalYear": 2026,
+  "originalYear": 2027,
   "sourceOrder": {
    "year": 2026,
    "position": 448
@@ -21321,7 +21320,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:51.674Z",
+   "checkedAt": "2026-12-27T20:00:21.487Z",
    "tmdbId": 1628756,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -22340,7 +22339,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:51.512Z",
+   "checkedAt": "2026-12-27T20:00:21.487Z",
    "tmdbId": 1168957,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -22374,7 +22373,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:45.463Z",
+   "checkedAt": "2026-12-27T20:00:22.866Z",
    "tmdbId": 1097586,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -23418,7 +23417,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:53.164Z",
+   "checkedAt": "2026-12-27T20:00:21.617Z",
    "tmdbId": 1002536,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -24607,7 +24606,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:53.073Z",
+   "checkedAt": "2026-12-27T20:00:21.617Z",
    "tmdbId": 655793,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -25032,7 +25031,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:50.155Z",
+   "checkedAt": "2026-12-27T20:00:22.918Z",
    "tmdbId": 1565650,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -25569,7 +25568,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:49.309Z",
+   "checkedAt": "2026-12-27T20:00:22.866Z",
    "tmdbId": 1541141,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -26088,7 +26087,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:54.843Z",
+   "checkedAt": "2026-12-27T20:00:21.617Z",
    "tmdbId": 1192356,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -31727,7 +31726,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:55.462Z",
+   "checkedAt": "2026-12-27T20:00:21.644Z",
    "tmdbId": 1444537,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -38622,7 +38621,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:56.588Z",
+   "checkedAt": "2026-12-27T20:00:22.918Z",
    "tmdbId": 1258925,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -38698,7 +38697,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:59.696Z",
+   "checkedAt": "2026-12-27T20:00:22.918Z",
    "tmdbId": 1251024,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -40878,7 +40877,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:05.579Z",
+   "checkedAt": "2026-12-27T20:00:23.294Z",
    "tmdbId": 1641225,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -41399,7 +41398,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:01.212Z",
+   "checkedAt": "2026-12-27T20:00:23.186Z",
    "tmdbId": 1131340,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -42462,7 +42461,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:03.907Z",
+   "checkedAt": "2026-12-27T20:00:23.186Z",
    "tmdbId": 1500526,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -43222,7 +43221,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:00.085Z",
+   "checkedAt": "2026-12-27T20:00:21.644Z",
    "tmdbId": 1598634,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -44973,7 +44972,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:00.283Z",
+   "checkedAt": "2026-12-27T20:00:23.062Z",
    "tmdbId": 1465604,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -46357,7 +46356,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:01.005Z",
+   "checkedAt": "2026-12-27T20:00:23.062Z",
    "tmdbId": 819057,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -48121,7 +48120,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:55.601Z",
+   "checkedAt": "2026-12-27T20:00:21.644Z",
    "tmdbId": 821690,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -51385,7 +51384,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:05.938Z",
+   "checkedAt": "2026-12-27T20:00:23.294Z",
    "tmdbId": 1176985,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -55397,7 +55396,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:06.504Z",
+   "checkedAt": "2026-12-27T20:00:23.294Z",
    "tmdbId": 1414664,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -56318,7 +56317,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:02.839Z",
+   "checkedAt": "2026-12-27T20:00:21.708Z",
    "tmdbId": 1309816,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -58768,7 +58767,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:02.433Z",
+   "checkedAt": "2026-12-27T20:00:21.708Z",
    "tmdbId": 1124014,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -60973,7 +60972,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:04.631Z",
+   "checkedAt": "2026-12-27T20:00:21.727Z",
    "tmdbId": 628986,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -62402,7 +62401,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:04.442Z",
+   "checkedAt": "2026-12-27T20:00:21.727Z",
    "tmdbId": 1403560,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -62533,7 +62532,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:05.530Z",
+   "checkedAt": "2026-12-27T20:00:21.848Z",
    "tmdbId": 1032649,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -63552,7 +63551,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:07.228Z",
+   "checkedAt": "2026-12-27T20:00:23.419Z",
    "tmdbId": 1782081,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -63630,17 +63629,17 @@
     "url": "https://play.onestream.today/stream/page/61067"
    }
   ],
-  "poster": "https://image.tmdb.org/t/p/w500/OWfC6XnzWhefnNWj0hYPUpztvQ.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/f1hrt1IIbkjPBKUis1GaxzUuHli.jpg",
   "rating": 0,
   "tmdbId": 1264369,
   "imdbId": "tt31898647",
   "addedAt": "2026-09-28T06:57:01.479Z",
-  "updatedAt": "2026-11-27T18:39:07.916Z",
+  "updatedAt": "2026-12-27T20:00:23.419Z",
   "tmdbType": "movie",
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:07.916Z",
+   "checkedAt": "2026-12-27T20:00:23.419Z",
    "tmdbId": 1264369,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -66444,17 +66443,17 @@
     "url": "https://play.onestream.today/stream/page/92141"
    }
   ],
-  "poster": "https://image.tmdb.org/t/p/w500/4Gb7BfPyMuVWYoCDC8VQLLKgncl.jpg",
-  "rating": 0,
+  "poster": "https://image.tmdb.org/t/p/w500/wJgGC5O4YjJx4TksB7HEE72hirN.jpg",
+  "rating": 2.8,
   "tmdbId": 1388456,
   "imdbId": "tt38779645",
   "addedAt": "2026-09-28T07:21:45.605Z",
-  "updatedAt": "2026-11-27T15:22:24.621Z",
+  "updatedAt": "2026-12-27T20:00:21.848Z",
   "tmdbType": "movie",
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:09.819Z",
+   "checkedAt": "2026-12-27T20:00:21.848Z",
    "tmdbId": 1388456,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -67870,7 +67869,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:08.971Z",
+   "checkedAt": "2026-12-27T20:00:21.848Z",
    "tmdbId": 1287603,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -68823,7 +68822,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:08.189Z",
+   "checkedAt": "2026-12-27T20:00:23.420Z",
    "tmdbId": 1019830,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -68861,7 +68860,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:10.932Z",
+   "checkedAt": "2026-12-27T20:00:23.439Z",
    "tmdbId": 1224373,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -68940,7 +68939,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:11.434Z",
+   "checkedAt": "2026-12-27T20:00:21.997Z",
    "tmdbId": 1116737,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -69427,7 +69426,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:10.609Z",
+   "checkedAt": "2026-12-27T20:00:21.997Z",
    "tmdbId": 1044937,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -71420,7 +71419,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:09.585Z",
+   "checkedAt": "2026-12-27T20:00:23.439Z",
    "tmdbId": 649301,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -71619,7 +71618,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:09.378Z",
+   "checkedAt": "2026-12-27T20:00:23.438Z",
    "tmdbId": 324008,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -72228,19 +72227,19 @@
   "tmdbId": 628867,
   "imdbId": "tt10305936",
   "addedAt": "2026-09-28T08:28:27.688Z",
-  "updatedAt": "2026-11-27T15:22:25.406Z",
+  "updatedAt": "2026-12-27T20:00:21.997Z",
   "tmdbType": "movie",
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:11.276Z",
+   "checkedAt": "2026-12-27T20:00:21.997Z",
    "tmdbId": 628867,
    "tmdbType": "movie",
    "evidenceUrls": [
     "https://www.themoviedb.org/movie/628867"
    ]
   },
-  "tmdbTitle": "SOLO",
+  "tmdbTitle": "Solo",
   "originalYear": 2017
  },
  {
@@ -72677,7 +72676,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:12.903Z",
+   "checkedAt": "2026-12-27T20:00:23.491Z",
    "tmdbId": 1707620,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -76066,7 +76065,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:11.279Z",
+   "checkedAt": "2026-12-27T20:00:23.491Z",
    "tmdbId": 1071455,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -76166,7 +76165,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:12.892Z",
+   "checkedAt": "2026-12-27T20:00:22.020Z",
    "tmdbId": 1039741,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -79289,12 +79288,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:31.161Z",
+   "checkedAt": "2026-12-27T20:00:22.732Z",
    "tmdbId": 1016300,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/1016300",
-    "https://moviesda.ski/undercover-rascals-2-2022-tamil-movie/"
+    "https://www.themoviedb.org/movie/1016300"
    ]
   }
  },
@@ -81304,7 +81302,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:13.322Z",
+   "checkedAt": "2026-12-27T20:00:23.623Z",
    "tmdbId": 1324252,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -81543,7 +81541,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:15.417Z",
+   "checkedAt": "2026-12-27T20:00:23.640Z",
    "tmdbId": 1063556,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -82541,7 +82539,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:15.044Z",
+   "checkedAt": "2026-12-27T20:00:23.623Z",
    "tmdbId": 1063556,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -83466,7 +83464,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:13.116Z",
+   "checkedAt": "2026-12-27T20:00:23.623Z",
    "tmdbId": 81133,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -100929,7 +100927,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:56.772Z",
+   "checkedAt": "2026-12-27T20:00:21.644Z",
    "tmdbId": 1274548,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -107110,7 +107108,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:43.221Z",
+   "checkedAt": "2026-12-27T20:00:21.062Z",
    "tmdbId": 1035108,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -107335,7 +107333,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:38:31.162Z",
+   "checkedAt": "2026-12-27T20:00:22.732Z",
    "tmdbId": 1319278,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -112000,7 +111998,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:44.559Z",
+   "checkedAt": "2026-12-27T20:00:21.206Z",
    "tmdbId": 1608457,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -285705,7 +285703,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:20:48.764Z",
+   "checkedAt": "2026-12-27T20:00:21.274Z",
    "tmdbId": 621026,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -298694,7 +298692,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:00.172Z",
+   "checkedAt": "2026-12-27T20:00:21.708Z",
    "tmdbId": 1107551,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -316483,7 +316481,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T15:21:13.523Z",
+   "checkedAt": "2026-12-27T20:00:22.020Z",
    "tmdbId": 777444,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -351073,7 +351071,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-27T18:39:04.419Z",
+   "checkedAt": "2026-12-27T20:00:23.186Z",
    "tmdbId": 338502,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -355416,7 +355414,7 @@
   "tmdbId": 1254149,
   "imdbId": "tt31124095",
   "addedAt": "2026-11-27T11:47:24.362Z",
-  "updatedAt": "2026-11-27T15:22:44.541Z",
+  "updatedAt": "2026-12-27T20:00:22.732Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/athomugam-2024-tamil-movie-1/",
@@ -355432,7 +355430,19 @@
     "Ananth Nag"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Athomugam",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.732Z",
+   "tmdbId": 1254149,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1254149"
+   ]
+  }
  },
  {
   "id": "alti-2020",
@@ -355457,7 +355467,7 @@
   "tmdbId": 1169834,
   "imdbId": "tt12868294",
   "addedAt": "2026-11-27T11:47:30.727Z",
-  "updatedAt": "2026-11-27T15:22:44.315Z",
+  "updatedAt": "2026-12-27T20:00:22.588Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/alti-2020-tamil-movie/",
@@ -355467,7 +355477,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Alti",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.588Z",
+   "tmdbId": 1169834,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1169834"
+   ]
+  }
  },
  {
   "id": "appatha-2023",
@@ -355576,7 +355598,12 @@
     "Lucky Sharma"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "metadataVerification": {
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-27T20:00:22.588Z"
+  }
  },
  {
   "id": "aaradi-bullet-2022",
@@ -355785,7 +355812,7 @@
   "tmdbId": 987642,
   "imdbId": "",
   "addedAt": "2026-11-27T11:48:58.935Z",
-  "updatedAt": "2026-11-27T15:22:41.087Z",
+  "updatedAt": "2026-12-27T20:00:22.588Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/arul-mozhi-2022-tamil-movie/",
@@ -355800,7 +355827,19 @@
     "Alvin Martin"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Arulmozhi",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.588Z",
+   "tmdbId": 987642,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/987642"
+   ]
+  }
  },
  {
   "id": "anantham-2022",
@@ -356013,7 +356052,7 @@
   "tmdbId": 897651,
   "imdbId": "",
   "addedAt": "2026-11-27T11:51:06.991Z",
-  "updatedAt": "2026-11-27T15:22:39.519Z",
+  "updatedAt": "2026-12-27T20:00:22.588Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/agadu-2021-movie/",
@@ -356023,7 +356062,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Agadu",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.588Z",
+   "tmdbId": 897651,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/897651"
+   ]
+  }
  },
  {
   "id": "anbudan-amma-2021",
@@ -356048,7 +356099,7 @@
   "tmdbId": 882128,
   "imdbId": "tt15557314",
   "addedAt": "2026-11-27T11:51:19.971Z",
-  "updatedAt": "2026-11-27T15:22:38.432Z",
+  "updatedAt": "2026-12-27T20:00:22.276Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/anbudan-amma-2021-movie/",
@@ -356058,7 +356109,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Itlu Amma",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.276Z",
+   "tmdbId": 882128,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/882128"
+   ]
+  }
  },
  {
   "id": "ashok-2021",
@@ -356114,7 +356177,7 @@
   "tmdbId": 616123,
   "imdbId": "tt15541120",
   "addedAt": "2026-11-27T11:51:55.185Z",
-  "updatedAt": "2026-11-27T15:22:38.432Z",
+  "updatedAt": "2026-12-27T20:00:22.277Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/appathava-aattaya-pottutanga-2021-movie/",
@@ -356130,7 +356193,19 @@
     "Chandrahasan"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Appathaava Aataiya Pottutaanga",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.277Z",
+   "tmdbId": 616123,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/616123"
+   ]
+  }
  },
  {
   "id": "annabelle-sethupathi-2021",
@@ -356196,7 +356271,7 @@
   "tmdbId": 869453,
   "imdbId": "tt8288772",
   "addedAt": "2026-11-27T11:52:19.971Z",
-  "updatedAt": "2026-11-27T15:22:37.969Z",
+  "updatedAt": "2026-12-27T20:00:22.276Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ashvamithra-2021-movie/",
@@ -356206,7 +356281,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Ashvamithra",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.276Z",
+   "tmdbId": 869453,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/869453"
+   ]
+  }
  },
  {
   "id": "anandho-brahma-2021",
@@ -356367,7 +356454,7 @@
   "tmdbId": 526079,
   "imdbId": "tt8197158",
   "addedAt": "2026-11-27T11:53:20.465Z",
-  "updatedAt": "2026-11-27T15:22:36.680Z",
+  "updatedAt": "2026-12-27T20:00:22.276Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/amutha-2021-movie/",
@@ -356384,7 +356471,19 @@
     "Shivakumar Raju"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Amutha",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.276Z",
+   "tmdbId": 526079,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/526079"
+   ]
+  }
  },
  {
   "id": "avalum-naanum-2021",
@@ -356756,7 +356855,7 @@
   "tmdbId": 1217295,
   "imdbId": "tt14741744",
   "addedAt": "2026-11-27T11:55:30.550Z",
-  "updatedAt": "2026-11-27T15:22:35.026Z",
+  "updatedAt": "2026-12-27T20:00:22.139Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/aathikka-varkkam-2021-movie/",
@@ -356766,7 +356865,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Aathikka Varkkam",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.139Z",
+   "tmdbId": 1217295,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1217295"
+   ]
+  }
  },
  {
   "id": "ak-vs-ak-2020",
@@ -357212,7 +357323,7 @@
   "tmdbId": 98904,
   "imdbId": "tt10127926",
   "addedAt": "2026-11-27T11:57:58.899Z",
-  "updatedAt": "2026-11-27T15:22:32.213Z",
+  "updatedAt": "2026-12-27T20:00:22.139Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/adhe-neram-adhe-idam-2009-movie/",
@@ -357222,7 +357333,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Adhe Neram Adhe Idam",
+  "originalYear": 2009,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.139Z",
+   "tmdbId": 98904,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/98904"
+   ]
+  }
  },
  {
   "id": "avalukkenna-azhagiya-mugam-2018",
@@ -357247,7 +357370,7 @@
   "tmdbId": 548513,
   "imdbId": "",
   "addedAt": "2026-11-27T11:58:11.328Z",
-  "updatedAt": "2026-11-27T15:22:31.671Z",
+  "updatedAt": "2026-12-27T20:00:22.139Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/avalukkenna-azhagiya-mugam-2018-movie/",
@@ -357262,7 +357385,19 @@
     "Anupama Prakash"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Avalukkenna Azhagiya Mugam",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.139Z",
+   "tmdbId": 548513,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/548513"
+   ]
+  }
  },
  {
   "id": "aaruthra-2018",
@@ -357426,7 +357561,7 @@
   "tmdbId": 527665,
   "imdbId": "tt8665648",
   "addedAt": "2026-11-27T11:59:47.096Z",
-  "updatedAt": "2026-11-27T15:22:30.608Z",
+  "updatedAt": "2026-12-27T20:00:22.139Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/antony-2018-movie/",
@@ -357443,7 +357578,19 @@
     "Cheran Raj"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Antony",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.139Z",
+   "tmdbId": 527665,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/527665"
+   ]
+  }
  },
  {
   "id": "aayirathil-iruvar-2017",
@@ -357551,7 +357698,7 @@
   "tmdbId": 371075,
   "imdbId": "tt6262750",
   "addedAt": "2026-11-27T12:00:20.491Z",
-  "updatedAt": "2026-11-27T15:22:30.607Z",
+  "updatedAt": "2026-12-27T20:00:22.020Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ammani-2016-tamil-movie/",
@@ -357568,7 +357715,19 @@
     "George Maryan"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Ammani",
+  "originalYear": 2016,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.020Z",
+   "tmdbId": 371075,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/371075"
+   ]
+  }
  },
  {
   "id": "adra-machan-visilu-2016",
@@ -357885,7 +358044,7 @@
   "tmdbId": 276257,
   "imdbId": "tt22366546",
   "addedAt": "2026-11-27T12:01:26.521Z",
-  "updatedAt": "2026-11-27T15:22:27.606Z",
+  "updatedAt": "2026-12-27T20:00:22.020Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/arputham-2002-movie/",
@@ -357901,7 +358060,19 @@
     "Livingston"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Arputham",
+  "originalYear": 2002,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.020Z",
+   "tmdbId": 276257,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/276257"
+   ]
+  }
  },
  {
   "id": "adhagappattathu-magajanangalay-2017",
@@ -358020,9 +358191,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/ivyAiXUSdxeTP3sanIWtvTEXSfp.jpg",
   "rating": 0,
   "tmdbId": 434858,
-  "imdbId": "",
+  "imdbId": "tt12969306",
   "addedAt": "2026-11-27T12:02:12.671Z",
-  "updatedAt": "2026-11-27T15:22:26.270Z",
+  "updatedAt": "2026-12-27T20:00:21.997Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/andaman-2016-tamil-movie/",
@@ -358038,7 +358209,19 @@
     "Meera Krishnan"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Andaman",
+  "originalYear": 2016,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.997Z",
+   "tmdbId": 434858,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/434858"
+   ]
+  }
  },
  {
   "id": "anbanavan-asaradhavan-adangadhavan-2017",
@@ -358714,7 +358897,7 @@
   "tmdbId": 402772,
   "imdbId": "",
   "addedAt": "2026-11-27T12:05:52.506Z",
-  "updatedAt": "2026-11-27T15:22:22.855Z",
+  "updatedAt": "2026-12-27T20:00:21.848Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/angali-pangali-2016-tamil-movie/",
@@ -358724,7 +358907,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Angali pangali",
+  "originalYear": 2016,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.848Z",
+   "tmdbId": 402772,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/402772"
+   ]
+  }
  },
  {
   "id": "aaya-sutta-vada-2015",
@@ -358800,7 +358995,7 @@
   "tmdbId": 368251,
   "imdbId": "",
   "addedAt": "2026-11-27T12:06:13.212Z",
-  "updatedAt": "2026-11-27T15:22:21.713Z",
+  "updatedAt": "2026-12-27T20:00:21.727Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/aaranyam-tamil-movie-moviesda/",
@@ -358814,7 +359009,19 @@
     "S.R.Ram"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Aaranyam",
+  "originalYear": 2015,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.727Z",
+   "tmdbId": 368251,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/368251"
+   ]
+  }
  },
  {
   "id": "athibar-2015",
@@ -358847,7 +359054,7 @@
   "tmdbId": 356517,
   "imdbId": "tt4991828",
   "addedAt": "2026-11-27T12:06:25.323Z",
-  "updatedAt": "2026-11-27T15:22:21.713Z",
+  "updatedAt": "2026-12-27T20:00:21.727Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/athibar-2015-tamil-movie/",
@@ -358857,7 +359064,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Adhibar",
+  "originalYear": 2015,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.727Z",
+   "tmdbId": 356517,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/356517"
+   ]
+  }
  },
  {
   "id": "bhuvana-vijayam-2023",
@@ -359289,7 +359508,7 @@
   "tmdbId": 810233,
   "imdbId": "tt13609696",
   "addedAt": "2026-11-27T12:09:13.669Z",
-  "updatedAt": "2026-11-27T15:22:15.615Z",
+  "updatedAt": "2026-12-27T20:00:21.708Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/biya-2020-movie/",
@@ -359299,7 +359518,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Biya",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.708Z",
+   "tmdbId": 810233,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/810233"
+   ]
+  }
  },
  {
   "id": "boom-boom-kaalai-2021",
@@ -360268,7 +360499,7 @@
   "tmdbId": 412171,
   "imdbId": "tt6001856",
   "addedAt": "2026-11-27T12:14:38.731Z",
-  "updatedAt": "2026-11-27T15:22:09.452Z",
+  "updatedAt": "2026-12-27T20:00:21.617Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/bayam-oru-payanam-2016-tamil-movie/",
@@ -360278,7 +360509,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Bayam Oru Payanam",
+  "originalYear": 2016,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.617Z",
+   "tmdbId": 412171,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/412171"
+   ]
+  }
  },
  {
   "id": "criminal-justice-2-2022",
@@ -360451,7 +360694,7 @@
   "tmdbId": 877857,
   "imdbId": "tt15333960",
   "addedAt": "2026-11-27T12:16:18.904Z",
-  "updatedAt": "2026-11-27T15:22:01.587Z",
+  "updatedAt": "2026-12-27T20:00:21.487Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/chinnanjiru-kiliye-2021-movie/",
@@ -360461,7 +360704,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Chinnanjiru Kiliye",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.487Z",
+   "tmdbId": 877857,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/877857"
+   ]
+  }
  },
  {
   "id": "cinderella-2021",
@@ -360641,7 +360896,7 @@
   "tmdbId": 959115,
   "imdbId": "tt13997898",
   "addedAt": "2026-11-27T12:18:55.227Z",
-  "updatedAt": "2026-11-27T15:21:54.261Z",
+  "updatedAt": "2026-12-27T20:00:21.292Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/cashback-2021-movie/",
@@ -360651,7 +360906,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Cashback",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.292Z",
+   "tmdbId": 959115,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/959115"
+   ]
+  }
  },
  {
   "id": "chiyangal-2020",
@@ -360684,7 +360951,7 @@
   "tmdbId": 597501,
   "imdbId": "tt13633416",
   "addedAt": "2026-11-27T12:19:07.573Z",
-  "updatedAt": "2026-11-27T15:21:52.722Z",
+  "updatedAt": "2026-12-27T20:00:21.292Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/chiyangal-tamil-movie-moviesda/",
@@ -360694,7 +360961,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Chiyaangal",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.292Z",
+   "tmdbId": 597501,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/597501"
+   ]
+  }
  },
  {
   "id": "centha-2021",
@@ -360754,7 +361033,7 @@
   "tmdbId": 800770,
   "imdbId": "tt13967988",
   "addedAt": "2026-11-27T12:19:33.224Z",
-  "updatedAt": "2026-11-27T15:21:52.722Z",
+  "updatedAt": "2026-12-27T20:00:21.275Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/calls-2021-movie/",
@@ -360770,7 +361049,19 @@
     "Nizhalgal Ravi"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Calls",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.275Z",
+   "tmdbId": 800770,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/800770"
+   ]
+  }
  },
  {
   "id": "chakra-2021",
@@ -360907,7 +361198,7 @@
   "tmdbId": 804580,
   "imdbId": "tt13829060",
   "addedAt": "2026-11-27T12:20:22.631Z",
-  "updatedAt": "2026-11-27T15:21:49.479Z",
+  "updatedAt": "2026-12-27T20:00:21.274Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/chidambaram-railwaygate-2021-movie/",
@@ -360917,7 +361208,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Chithambaram Railwaygate",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.274Z",
+   "tmdbId": 804580,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/804580"
+   ]
+  }
  },
  {
   "id": "chitralahari-2019",
@@ -361101,7 +361404,7 @@
   "tmdbId": 680988,
   "imdbId": "tt11859486",
   "addedAt": "2026-11-27T12:21:42.422Z",
-  "updatedAt": "2026-11-27T15:21:49.202Z",
+  "updatedAt": "2026-12-27T20:00:21.228Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/college-kumar-2020-movie/",
@@ -361118,7 +361421,19 @@
     "Rahul Vijay"
    ]
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "College Kumar",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.228Z",
+   "tmdbId": 680988,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/680988"
+   ]
+  }
  },
  {
   "id": "chennaiyil-oru-naal-2-2017",
@@ -361681,7 +361996,7 @@
   "tmdbId": 770996,
   "imdbId": "tt13534770",
   "addedAt": "2026-11-27T12:24:20.857Z",
-  "updatedAt": "2026-11-27T15:21:42.338Z",
+  "updatedAt": "2026-12-27T20:00:21.207Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dhowlath-tamil-movie-moviesda/",
@@ -361691,7 +362006,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Dhowlath",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.207Z",
+   "tmdbId": 770996,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/770996"
+   ]
+  }
  },
  {
   "id": "deadly-affair-2021",
@@ -361747,7 +362074,7 @@
   "tmdbId": 829620,
   "imdbId": "",
   "addedAt": "2026-11-27T12:24:58.314Z",
-  "updatedAt": "2026-11-27T15:21:40.789Z",
+  "updatedAt": "2026-12-27T20:00:21.062Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/dola-2021-movie/",
@@ -361757,7 +362084,19 @@
    "directors": [],
    "cast": []
   },
-  "tmdbType": "movie"
+  "tmdbType": "movie",
+  "tmdbTitle": "Dola",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:21.062Z",
+   "tmdbId": 829620,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/829620"
+   ]
+  }
  },
  {
   "id": "dindigul-sarathi-2008",
@@ -362497,7 +362836,7 @@
   "id": "emoji-2022",
   "title": "Emoji",
   "year": 2022,
-  "category": "tamil-movie",
+  "category": "tamil-series",
   "originalLanguage": "ta",
   "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/emoji-2022-tamil-movie/",
@@ -362519,12 +362858,12 @@
     "url": "https://play.onestream.today/stream/page/75438"
    }
   ],
-  "poster": "https://image.tmdb.org/t/p/w500/jpIeZBfbKP9SvnkAlpuV46Kqfej.jpg",
-  "rating": 0,
-  "tmdbId": 1624562,
+  "poster": "https://image.tmdb.org/t/p/w500/pPpD48fMXKaoZ9IjPLIAb2C5O0F.jpg",
+  "rating": 5.3,
+  "tmdbId": 207950,
   "imdbId": "tt21340072",
   "addedAt": "2026-11-27T12:29:42.443Z",
-  "updatedAt": "2026-11-27T18:42:43.484Z",
+  "updatedAt": "2026-12-27T20:00:25.930Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/emoji-2022-tamil-movie/",
@@ -362538,18 +362877,17 @@
     "Devika Satheesh"
    ]
   },
-  "tmdbType": "movie",
+  "tmdbType": "tv",
   "tmdbTitle": "Emoji",
   "originalYear": 2022,
   "metadataVerification": {
    "status": "verified",
    "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:43.484Z",
-   "tmdbId": 1624562,
-   "tmdbType": "movie",
+   "checkedAt": "2026-12-27T20:00:25.930Z",
+   "tmdbId": 207950,
+   "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/1624562",
-    "https://moviesda34.com/emoji-2022-tamil-movie/"
+    "https://www.themoviedb.org/tv/207950"
    ]
   }
  },
@@ -362763,8 +363101,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:42.339Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.688Z",
    "tmdbId": 789075,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -363001,8 +363339,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:41.746Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.688Z",
    "tmdbId": 750105,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -363031,9 +363369,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/irQzJqgrcNpb161aZuQXlbccQYJ.jpg",
   "rating": 0,
   "tmdbId": 681645,
-  "imdbId": "",
+  "imdbId": "tt11569474",
   "addedAt": "2026-11-27T12:32:47.933Z",
-  "updatedAt": "2026-11-27T18:42:40.725Z",
+  "updatedAt": "2026-12-27T20:00:25.688Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ettuthikkum-para-2020-movie/",
@@ -363055,13 +363393,12 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:40.725Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.688Z",
    "tmdbId": 681645,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/681645",
-    "https://moviesda34.com/ettuthikkum-para-2020-movie/"
+    "https://www.themoviedb.org/movie/681645"
    ]
   }
  },
@@ -363086,9 +363423,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/irQzJqgrcNpb161aZuQXlbccQYJ.jpg",
   "rating": 0,
   "tmdbId": 681645,
-  "imdbId": "",
+  "imdbId": "tt11569474",
   "addedAt": "2026-11-27T12:33:00.194Z",
-  "updatedAt": "2026-11-27T18:42:40.725Z",
+  "updatedAt": "2026-12-27T20:00:25.688Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ettu-thikkum-para-2020-movie/",
@@ -363103,8 +363440,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:40.725Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.688Z",
    "tmdbId": 681645,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -363192,13 +363529,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:40.725Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.564Z",
    "tmdbId": 370849,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/370849",
-    "https://moviesda34.com/english-padam-2017-movie/"
+    "https://www.themoviedb.org/movie/370849"
    ]
   }
  },
@@ -363300,13 +363636,12 @@
   "originalYear": 2014,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:40.519Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.564Z",
    "tmdbId": 404480,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/404480",
-    "https://moviesda34.com/eera-veyil-2014-movie/"
+    "https://www.themoviedb.org/movie/404480"
    ]
   }
  },
@@ -363701,8 +364036,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:38.675Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.564Z",
    "tmdbId": 883735,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -363915,8 +364250,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:33.507Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.563Z",
    "tmdbId": 870010,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -364283,13 +364618,12 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:31.087Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.493Z",
    "tmdbId": 679226,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/679226",
-    "https://moviesda34.com/galtha-2020-movie/"
+    "https://www.themoviedb.org/movie/679226"
    ]
   }
  },
@@ -365018,8 +365352,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:25.552Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.493Z",
    "tmdbId": 729057,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -368418,9 +368752,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/eB8p0rd1eqshbUBT8b38nz7lJBw.jpg",
   "rating": 0,
   "tmdbId": 297674,
-  "imdbId": "",
+  "imdbId": "tt4226230",
   "addedAt": "2026-11-27T12:59:52.200Z",
-  "updatedAt": "2026-11-27T18:42:02.417Z",
+  "updatedAt": "2026-12-27T20:00:25.492Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kaadalargall-2014-movie/",
@@ -368435,8 +368769,8 @@
   "originalYear": 2014,
   "metadataVerification": {
    "status": "verified",
-   "reason": "official-alias-year",
-   "checkedAt": "2026-11-27T18:42:02.417Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.492Z",
    "tmdbId": 297674,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -368602,8 +368936,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:02.230Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.492Z",
    "tmdbId": 873009,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -368769,8 +369103,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:42:00.366Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.419Z",
    "tmdbId": 847513,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -369582,8 +369916,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:55.993Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.419Z",
    "tmdbId": 117204,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -369633,13 +369967,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "official-alias-year",
-   "checkedAt": "2026-11-27T18:41:55.993Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.419Z",
    "tmdbId": 786400,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/786400",
-    "https://moviesda34.com/kunthi-2021-movie/"
+    "https://www.themoviedb.org/movie/786400"
    ]
   }
  },
@@ -369681,8 +370014,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:55.993Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.419Z",
    "tmdbId": 729053,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -369804,8 +370137,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:54.291Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.276Z",
    "tmdbId": 864235,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -370184,8 +370517,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:53.862Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.276Z",
    "tmdbId": 725086,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -370344,13 +370677,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T18:41:51.397Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.276Z",
    "tmdbId": 540108,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/540108",
-    "https://moviesda34.com/kattu-paya-sir-intha-kaali-2019-movie/"
+    "https://www.themoviedb.org/movie/540108"
    ]
   }
  },
@@ -370478,8 +370810,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:51.397Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.276Z",
    "tmdbId": 703375,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -370847,13 +371179,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:49.854Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.133Z",
    "tmdbId": 474275,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/474275",
-    "https://moviesda34.com/kadikara-manithargal-2018-movie/"
+    "https://www.themoviedb.org/movie/474275"
    ]
   }
  },
@@ -370995,8 +371326,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:49.668Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.133Z",
    "tmdbId": 533296,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -371042,8 +371373,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:49.668Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.133Z",
    "tmdbId": 530649,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -371245,9 +371576,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/xLTkqWcqA4PBYVCglRvvTZEuefY.jpg",
   "rating": 0,
   "tmdbId": 477425,
-  "imdbId": "",
+  "imdbId": "tt7419382",
   "addedAt": "2026-11-27T13:13:24.282Z",
-  "updatedAt": "2026-11-27T18:41:48.658Z",
+  "updatedAt": "2026-12-27T20:00:25.133Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/kalavu-thozhirchalai-2017-movie/",
@@ -371262,8 +371593,8 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:48.658Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:25.133Z",
    "tmdbId": 477425,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -371420,13 +371751,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:48.473Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.988Z",
    "tmdbId": 484606,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/484606",
-    "https://moviesda34.com/konjam-konjam-2017-movie/"
+    "https://www.themoviedb.org/movie/484606"
    ]
   }
  },
@@ -371474,8 +371804,8 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:48.473Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.988Z",
    "tmdbId": 484264,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -371602,7 +371932,7 @@
   "tmdbId": 482247,
   "imdbId": "",
   "addedAt": "2026-11-27T13:14:22.283Z",
-  "updatedAt": "2026-11-27T18:41:46.899Z",
+  "updatedAt": "2026-12-27T20:00:24.912Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/ka-ka-ka-aabathin-arikuri-2017-movie/",
@@ -371619,16 +371949,15 @@
   },
   "tmdbType": "movie",
   "tmdbTitle": "Ka..Ka..Ka.. Aabathin Arikuri",
-  "originalYear": 2017,
+  "originalYear": 2015,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:46.899Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.912Z",
    "tmdbId": 482247,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/482247",
-    "https://moviesda34.com/ka-ka-ka-aabathin-arikuri-2017-movie/"
+    "https://www.themoviedb.org/movie/482247"
    ]
   }
  },
@@ -371677,13 +372006,12 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:46.899Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.987Z",
    "tmdbId": 411491,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/411491",
-    "https://moviesda34.com/kadalai-2016-tamil-movie/"
+    "https://www.themoviedb.org/movie/411491"
    ]
   }
  },
@@ -371708,9 +372036,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/c9pEL7E2mRCAGFjmwPDaDb6iwdh.jpg",
   "rating": 1.8,
   "tmdbId": 369376,
-  "imdbId": "",
+  "imdbId": "tt6262728",
   "addedAt": "2026-11-27T13:14:39.009Z",
-  "updatedAt": "2026-11-27T18:41:46.899Z",
+  "updatedAt": "2026-12-27T20:00:24.988Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/karaiyoram-2016-tamil-movie/",
@@ -371728,11 +372056,11 @@
   },
   "tmdbType": "movie",
   "tmdbTitle": "Karaiyoram",
-  "originalYear": 2016,
+  "originalYear": 2015,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:46.899Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.988Z",
    "tmdbId": 369376,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -372853,8 +373181,8 @@
   "originalYear": 2012,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:36.952Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.912Z",
    "tmdbId": 146917,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -372967,8 +373295,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:36.952Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.912Z",
    "tmdbId": 427727,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -373120,8 +373448,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:35.467Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.912Z",
    "tmdbId": 1738254,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -373381,8 +373709,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:28.127Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.837Z",
    "tmdbId": 804298,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -374847,13 +375175,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:13.857Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.837Z",
    "tmdbId": 821839,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/821839",
-    "https://moviesda34.com/manja-satta-pachcha-satta-2021-movie/"
+    "https://www.themoviedb.org/movie/821839"
    ]
   }
  },
@@ -374935,8 +375262,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:13.585Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.837Z",
    "tmdbId": 601256,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -375239,8 +375566,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:06.255Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.837Z",
    "tmdbId": 614617,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -375606,8 +375933,8 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:41:04.570Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.783Z",
    "tmdbId": 651790,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -375949,8 +376276,8 @@
   "originalYear": 1992,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:59.469Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.783Z",
    "tmdbId": 995284,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -376330,13 +376657,12 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:52.923Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.783Z",
    "tmdbId": 543530,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/543530",
-    "https://moviesda34.com/meendum-oru-mariyathai-2020-movie/"
+    "https://www.themoviedb.org/movie/543530"
    ]
   }
  },
@@ -376358,12 +376684,12 @@
     "url": "https://play.onestream.today/stream/page/63970"
    }
   ],
-  "poster": "https://image.tmdb.org/t/p/w500/7Arg3TlL6XUCv3ANxAtDYm9hdSj.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/mi5zwE4jk2foToTlJqJoOo31ShI.jpg",
   "rating": 0,
   "tmdbId": 682097,
   "imdbId": "tt11248244",
   "addedAt": "2026-11-27T13:36:59.062Z",
-  "updatedAt": "2026-11-27T18:40:52.923Z",
+  "updatedAt": "2026-12-27T20:00:24.783Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/marina-puratchi-2019-movie/",
@@ -376378,8 +376704,8 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:52.923Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.783Z",
    "tmdbId": 682097,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -376662,9 +376988,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/w0DODa3QPvAwGRtY2i45sBA6e5x.jpg",
   "rating": 0,
   "tmdbId": 521907,
-  "imdbId": "",
+  "imdbId": "tt8060610",
   "addedAt": "2026-11-27T13:38:49.033Z",
-  "updatedAt": "2026-11-27T18:40:52.627Z",
+  "updatedAt": "2026-12-27T20:00:24.754Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/merlin-2018-movie/",
@@ -376679,8 +377005,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:52.627Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.754Z",
    "tmdbId": 521907,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -376791,13 +377117,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "official-alias-year",
-   "checkedAt": "2026-11-27T18:40:51.481Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.754Z",
    "tmdbId": 505687,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/505687",
-    "https://moviesda34.com/manusana-nee-2018-movie/"
+    "https://www.themoviedb.org/movie/505687"
    ]
   }
  },
@@ -377217,13 +377542,12 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:49.790Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.754Z",
    "tmdbId": 381416,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/381416",
-    "https://moviesda34.com/moondraam-ullaga-por-2016-tamil-movie/"
+    "https://www.themoviedb.org/movie/381416"
    ]
   }
  },
@@ -377544,13 +377868,12 @@
   "originalYear": 2015,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T18:40:49.508Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.754Z",
    "tmdbId": 371180,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/371180",
-    "https://moviesda34.com/maharani-kottai-2014-movie/"
+    "https://www.themoviedb.org/movie/371180"
    ]
   }
  },
@@ -378217,13 +378540,12 @@
   "originalYear": 2022,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:37.185Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.627Z",
    "tmdbId": 1017749,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/1017749",
-    "https://moviesda34.com/not-reachable-2022-tamil-movie/"
+    "https://www.themoviedb.org/movie/1017749"
    ]
   }
  },
@@ -378436,8 +378758,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:36.919Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.627Z",
    "tmdbId": 872327,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -378576,13 +378898,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "official-alias-year",
-   "checkedAt": "2026-11-27T18:40:32.960Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.627Z",
    "tmdbId": 822821,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/822821",
-    "https://moviesda34.com/nayae-peyae-2021-movie/"
+    "https://www.themoviedb.org/movie/822821"
    ]
   }
  },
@@ -378624,8 +378945,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "official-alias-year",
-   "checkedAt": "2026-11-27T18:40:32.960Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.626Z",
    "tmdbId": 808868,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -378766,13 +379087,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:31.588Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.553Z",
    "tmdbId": 794113,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/794113",
-    "https://moviesda34.com/naanum-single-thaan-2021-movie/"
+    "https://www.themoviedb.org/movie/794113"
    ]
   }
  },
@@ -378952,13 +379272,12 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T18:40:31.389Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.553Z",
    "tmdbId": 617953,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/617953",
-    "https://moviesda34.com/nungambakkam-2020-movie/"
+    "https://www.themoviedb.org/movie/617953"
    ]
   }
  },
@@ -379388,8 +379707,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:29.070Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.553Z",
    "tmdbId": 540950,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -379909,13 +380228,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:26.512Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.553Z",
    "tmdbId": 454122,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/454122",
-    "https://moviesda34.com/nagarvalam-2017-movie/"
+    "https://www.themoviedb.org/movie/454122"
    ]
   }
  },
@@ -380126,8 +380444,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:25.574Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.413Z",
    "tmdbId": 433253,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -380448,8 +380766,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:25.303Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.413Z",
    "tmdbId": 73207,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -380731,9 +381049,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/t5OpwwYn5DiH94xhCjUTHu5iJKJ.jpg",
   "rating": 1,
   "tmdbId": 513665,
-  "imdbId": "",
+  "imdbId": "tt7822622",
   "addedAt": "2026-11-27T13:56:58.621Z",
-  "updatedAt": "2026-11-27T18:40:22.809Z",
+  "updatedAt": "2026-12-27T20:00:24.413Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/onaaigal-jakkiradhai-tamil-movie-moviesda/",
@@ -380753,13 +381071,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:22.809Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.413Z",
    "tmdbId": 513665,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/513665",
-    "https://moviesda.ski/onaaigal-jakkiradhai-2018-movie/"
+    "https://www.themoviedb.org/movie/513665"
    ]
   }
  },
@@ -380905,8 +381222,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:21.611Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.413Z",
    "tmdbId": 536937,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -381670,8 +381987,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:14.564Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.269Z",
    "tmdbId": 877832,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -381758,13 +382075,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:13.260Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.269Z",
    "tmdbId": 1433240,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/1433240",
-    "https://moviesda34.com/pazhagiya-naatkal-2021-movie/"
+    "https://www.themoviedb.org/movie/1433240"
    ]
   }
  },
@@ -381809,13 +382125,12 @@
   "originalYear": 1997,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:13.260Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.269Z",
    "tmdbId": 531757,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/531757",
-    "https://moviesda34.com/pongalo-pongal-1997-movie/"
+    "https://www.themoviedb.org/movie/531757"
    ]
   }
  },
@@ -381973,8 +382288,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:13.037Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.269Z",
    "tmdbId": 1037513,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -382389,13 +382704,12 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T18:40:10.952Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.112Z",
    "tmdbId": 718327,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/718327",
-    "https://moviesda34.com/password-2019-movie/"
+    "https://www.themoviedb.org/movie/718327"
    ]
   }
  },
@@ -382486,13 +382800,12 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:07.055Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.112Z",
    "tmdbId": 766909,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/766909",
-    "https://moviesda34.com/puranagar-2020-movie/"
+    "https://www.themoviedb.org/movie/766909"
    ]
   }
  },
@@ -382534,8 +382847,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:07.055Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.112Z",
    "tmdbId": 765397,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -382747,8 +383060,8 @@
   "id": "praptham-1971",
   "title": "Praptham",
   "year": 1971,
-  "category": "tamil-dubbed-movie",
-  "originalLanguage": "en",
+  "category": "tamil-movie",
+  "originalLanguage": "ta",
   "categorySource": "tmdb",
   "pageUrl": "https://moviesda34.com/praptham-1971-movie/",
   "embeds": [
@@ -382762,7 +383075,7 @@
   "tmdbId": 307600,
   "imdbId": "tt1445719",
   "addedAt": "2026-11-27T14:07:12.280Z",
-  "updatedAt": "2026-11-27T18:40:06.177Z",
+  "updatedAt": "2026-12-27T20:00:24.112Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/praptham-1971-movie/",
@@ -382782,8 +383095,8 @@
   "originalYear": 1971,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:06.177Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:24.112Z",
    "tmdbId": 307600,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -382825,8 +383138,8 @@
   "originalYear": 2008,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:06.177Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.984Z",
    "tmdbId": 278228,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -382912,13 +383225,12 @@
   "originalYear": 1994,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T18:40:05.974Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.984Z",
    "tmdbId": 1123609,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/1123609",
-    "https://moviesda34.com/pathavipramanam-1994-movie/"
+    "https://www.themoviedb.org/movie/1123609"
    ]
   }
  },
@@ -382956,8 +383268,8 @@
   "originalYear": 1985,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:05.974Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.984Z",
    "tmdbId": 1370686,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -383401,8 +383713,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:01.873Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.984Z",
    "tmdbId": 527676,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -383542,13 +383854,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:40:00.841Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.845Z",
    "tmdbId": 443810,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/443810",
-    "https://moviesda34.com/padaiveeran-2018-movie/"
+    "https://www.themoviedb.org/movie/443810"
    ]
   }
  },
@@ -384142,9 +384453,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/5Y8GwEAZTtccaANoaojsBB8QzrI.jpg",
   "rating": 0,
   "tmdbId": 477448,
-  "imdbId": "",
+  "imdbId": "tt7919752",
   "addedAt": "2026-11-27T14:12:03.279Z",
-  "updatedAt": "2026-11-27T18:39:57.237Z",
+  "updatedAt": "2026-12-27T20:00:23.845Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/pichuva-kaththi-2017-movie/",
@@ -384165,13 +384476,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:57.237Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.845Z",
    "tmdbId": 477448,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/477448",
-    "https://moviesda34.com/pichuva-kaththi-2017-movie/"
+    "https://www.themoviedb.org/movie/477448"
    ]
   }
  },
@@ -384328,13 +384638,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:56.949Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.845Z",
    "tmdbId": 474582,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/474582",
-    "https://moviesda34.com/pannam-pathinonnum-seyum-2017-movie/"
+    "https://www.themoviedb.org/movie/474582"
    ]
   }
  },
@@ -384552,8 +384861,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:56.480Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.845Z",
    "tmdbId": 430620,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -385280,8 +385589,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:46.605Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.775Z",
    "tmdbId": 805342,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -385362,8 +385671,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:46.406Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.775Z",
    "tmdbId": 810454,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -385702,13 +386011,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:44.046Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.775Z",
    "tmdbId": 547851,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/547851",
-    "https://moviesda34.com/rajavin-paarvai-raniyin-pakkam-2018-movie/"
+    "https://www.themoviedb.org/movie/547851"
    ]
   }
  },
@@ -386386,8 +386694,8 @@
   "originalYear": 2022,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:40.419Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.774Z",
    "tmdbId": 213247,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -387160,8 +387468,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:33.086Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.640Z",
    "tmdbId": 115416,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -387591,12 +387899,12 @@
     "url": "https://play.onestream.today/stream/page/65856"
    }
   ],
-  "poster": "",
+  "poster": "https://image.tmdb.org/t/p/w500/qqmuSgDLuQTAJdRtCTS64aAVWyH.jpg",
   "rating": 0,
   "tmdbId": 1750193,
   "imdbId": "tt15031054",
   "addedAt": "2026-11-27T14:30:34.065Z",
-  "updatedAt": "2026-11-27T18:39:22.521Z",
+  "updatedAt": "2026-12-27T20:00:23.640Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/sundara-purushan-1996-movie/",
@@ -387611,8 +387919,8 @@
   "originalYear": 1996,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:22.521Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.640Z",
    "tmdbId": 1750193,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -387935,13 +388243,12 @@
   "originalYear": 1991,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:15.417Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.640Z",
    "tmdbId": 282233,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/282233",
-    "https://moviesda34.com/sigaram-1991-movie/"
+    "https://www.themoviedb.org/movie/282233"
    ]
   }
  },
@@ -388178,13 +388485,12 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:13.322Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.623Z",
    "tmdbId": 669930,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/669930",
-    "https://moviesda34.com/sandimuni-2020-movie/"
+    "https://www.themoviedb.org/movie/669930"
    ]
   }
  },
@@ -388431,8 +388737,8 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:13.116Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.491Z",
    "tmdbId": 493094,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -388570,9 +388876,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/lIuEtDFiXVeFTZw4ezrdNhOK9T3.jpg",
   "rating": 7,
   "tmdbId": 462201,
-  "imdbId": "",
+  "imdbId": "tt6128124",
   "addedAt": "2026-11-27T14:35:17.371Z",
-  "updatedAt": "2026-11-27T18:39:12.903Z",
+  "updatedAt": "2026-12-27T20:00:23.491Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/solli-vidava-2018-movie/",
@@ -388595,13 +388901,12 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:12.903Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.491Z",
    "tmdbId": 462201,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/462201",
-    "https://moviesda34.com/solli-vidava-2018-movie/"
+    "https://www.themoviedb.org/movie/462201"
    ]
   }
  },
@@ -388643,8 +388948,8 @@
   "originalYear": 2018,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:11.279Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.439Z",
    "tmdbId": 501375,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -389395,13 +389700,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:08.189Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.419Z",
    "tmdbId": 478643,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/478643",
-    "https://moviesda34.com/savarikkadu-2017-movie/"
+    "https://www.themoviedb.org/movie/478643"
    ]
   }
  },
@@ -390101,8 +390405,8 @@
   "originalYear": 2022,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:05.579Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.294Z",
    "tmdbId": 216425,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -390505,8 +390809,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:03.907Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.186Z",
    "tmdbId": 1217280,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -390653,8 +390957,8 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:39:01.005Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.062Z",
    "tmdbId": 1026650,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -390933,13 +391237,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "official-alias-year",
-   "checkedAt": "2026-11-27T18:38:59.696Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:23.062Z",
    "tmdbId": 536425,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/536425",
-    "https://moviesda34.com/theethum-nandrum-2021-movie/"
+    "https://www.themoviedb.org/movie/536425"
    ]
   }
  },
@@ -391412,8 +391715,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:38:49.309Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.918Z",
    "tmdbId": 768529,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -391742,13 +392045,12 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T18:38:44.351Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.866Z",
    "tmdbId": 733732,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/733732",
-    "https://moviesda34.com/thirupathi-samy-kudumbam-2019-movie/"
+    "https://www.themoviedb.org/movie/733732"
    ]
   }
  },
@@ -392137,8 +392439,8 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T18:38:37.051Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:22.835Z",
    "tmdbId": 477234,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -393172,8 +393474,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:14.220Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.994Z",
    "tmdbId": 392383,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -393409,13 +393711,12 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "title-and-source-credits",
-   "checkedAt": "2026-11-27T15:21:12.892Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.994Z",
    "tmdbId": 674273,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/674273",
-    "https://moviesda34.com/unakkagathane-2021-movie/"
+    "https://www.themoviedb.org/movie/674273"
    ]
   }
  },
@@ -393499,8 +393800,8 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:11.434Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.994Z",
    "tmdbId": 634040,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -393647,8 +393948,8 @@
   "originalYear": 2019,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:11.276Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.993Z",
    "tmdbId": 615856,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -393787,8 +394088,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:10.609Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.856Z",
    "tmdbId": 704277,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -393949,8 +394250,8 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:09.819Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.856Z",
    "tmdbId": 485257,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -394255,13 +394556,12 @@
   "originalYear": 2022,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:05.530Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.856Z",
    "tmdbId": 956121,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/956121",
-    "https://moviesda34.com/vidiyatha-iravondru-vendum-2022-tamil-movie/"
+    "https://www.themoviedb.org/movie/956121"
    ]
   }
  },
@@ -394794,13 +395094,12 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:02.433Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.856Z",
    "tmdbId": 458383,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/458383",
-    "https://moviesda34.com/vettai-naai-2021-movie/"
+    "https://www.themoviedb.org/movie/458383"
    ]
   }
  },
@@ -394842,8 +395141,8 @@
   "originalYear": 2021,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:02.433Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.696Z",
    "tmdbId": 118561,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -395122,8 +395421,8 @@
   "originalYear": 2020,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:21:00.085Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.696Z",
    "tmdbId": 320523,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -395334,9 +395633,9 @@
   "poster": "https://image.tmdb.org/t/p/w500/tMuTXr61wIPV1BgFq6M0KJfRBRs.jpg",
   "rating": 0,
   "tmdbId": 327963,
-  "imdbId": "",
+  "imdbId": "tt15380688",
   "addedAt": "2026-11-27T15:08:26.934Z",
-  "updatedAt": "2026-11-27T15:20:55.601Z",
+  "updatedAt": "2026-12-27T20:00:20.696Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/vasanthakala-paravai-1991-movie/",
@@ -395357,13 +395656,12 @@
   "originalYear": 1991,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:20:55.601Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.696Z",
    "tmdbId": 327963,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/327963",
-    "https://moviesda34.com/vasanthakala-paravai-1991-movie/"
+    "https://www.themoviedb.org/movie/327963"
    ]
   }
  },
@@ -396653,13 +396951,12 @@
   "originalYear": 2017,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:20:50.819Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.696Z",
    "tmdbId": 466498,
    "tmdbType": "movie",
    "evidenceUrls": [
-    "https://www.themoviedb.org/movie/466498",
-    "https://moviesda34.com/vilayattu-aarambam-2017-movie/"
+    "https://www.themoviedb.org/movie/466498"
    ]
   }
  },
@@ -396706,8 +397003,8 @@
   "originalYear": 2016,
   "metadataVerification": {
    "status": "verified",
-   "reason": "exact-title-year",
-   "checkedAt": "2026-11-27T15:20:49.795Z",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T20:00:20.675Z",
    "tmdbId": 429209,
    "tmdbType": "movie",
    "evidenceUrls": [
@@ -406511,7 +406808,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-27T09:15:16.021Z"
+   "checkedAt": "2026-12-27T20:00:20.674Z"
   }
  },
  {
@@ -406833,7 +407130,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-27T09:15:05.752Z"
+   "checkedAt": "2026-12-27T20:00:20.674Z"
   }
  },
  {
@@ -407191,7 +407488,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T13:21:40.808Z"
+   "checkedAt": "2026-12-27T20:00:20.674Z"
   },
   "sourceOrder": {
    "year": 2026,
