@@ -15917,7 +15917,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:17.552Z"
+   "checkedAt": "2026-12-27T09:10:02.792Z"
   }
  },
  {
@@ -21403,11 +21403,23 @@
   "tmdbId": 1518070,
   "imdbId": "tt36815135",
   "addedAt": "2026-09-27T18:49:17.047Z",
-  "updatedAt": "2026-11-27T08:58:53.338Z",
+  "updatedAt": "2026-12-27T09:08:35.904Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 490
+  },
+  "tmdbTitle": "Gurram Paapi Reddy",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:35.904Z",
+   "tmdbId": 1518070,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1518070"
+   ]
   }
  },
  {
@@ -21638,8 +21650,20 @@
   "tmdbId": 1530918,
   "imdbId": "tt37158979",
   "addedAt": "2026-09-27T18:51:05.931Z",
-  "updatedAt": "2026-11-27T08:58:40.370Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:27.142Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Good Day",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:27.142Z",
+   "tmdbId": 1530918,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1530918"
+   ]
+  }
  },
  {
   "id": "gamblers-2025",
@@ -22116,8 +22140,20 @@
   "tmdbId": 813826,
   "imdbId": "tt15422572",
   "addedAt": "2026-09-27T18:55:11.286Z",
-  "updatedAt": "2026-11-27T08:58:40.371Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:29.303Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Gowli",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:29.303Z",
+   "tmdbId": 813826,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/813826"
+   ]
+  }
  },
  {
   "id": "garudan-2024",
@@ -22677,8 +22713,20 @@
   "tmdbId": 1351919,
   "imdbId": "tt21394742",
   "addedAt": "2026-09-27T19:00:32.301Z",
-  "updatedAt": "2026-11-27T08:58:40.371Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:31.375Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Grandma",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:31.375Z",
+   "tmdbId": 1351919,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1351919"
+   ]
+  }
  },
  {
   "id": "gangubai-kathiawadi-2022",
@@ -22906,8 +22954,20 @@
   "tmdbId": 582288,
   "imdbId": "tt9894418",
   "addedAt": "2026-09-27T19:03:04.218Z",
-  "updatedAt": "2026-11-27T08:58:38.899Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:22.289Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Goko Mako",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:22.289Z",
+   "tmdbId": 582288,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/582288"
+   ]
+  }
  },
  {
   "id": "gorilla-2019",
@@ -23245,8 +23305,20 @@
   "tmdbId": 508709,
   "imdbId": "tt7675440",
   "addedAt": "2026-09-27T19:05:51.024Z",
-  "updatedAt": "2026-11-27T08:58:55.090Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:38.053Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Guru Uchaththula Irukkaru",
+  "originalYear": 2017,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:38.053Z",
+   "tmdbId": 508709,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/508709"
+   ]
+  }
  },
  {
   "id": "gulaebaghavali-2018",
@@ -23606,11 +23678,23 @@
   "tmdbId": 1078769,
   "imdbId": "tt31713462",
   "addedAt": "2026-09-27T19:09:04.649Z",
-  "updatedAt": "2026-11-27T08:59:06.125Z",
+  "updatedAt": "2026-12-27T09:08:45.191Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 456
+  },
+  "tmdbTitle": "Hero Friend-U",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:45.191Z",
+   "tmdbId": 1078769,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1078769"
+   ]
   }
  },
  {
@@ -23718,8 +23802,20 @@
   "tmdbId": 1603958,
   "imdbId": "tt39215054",
   "addedAt": "2026-09-27T19:09:57.036Z",
-  "updatedAt": "2026-11-27T08:59:17.450Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:47.412Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Housemates",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:47.412Z",
+   "tmdbId": 1603958,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1603958"
+   ]
+  }
  },
  {
   "id": "hari-hara-veera-mallu-2025",
@@ -24294,7 +24390,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:43.327Z"
+   "checkedAt": "2026-12-27T09:09:29.608Z"
   }
  },
  {
@@ -24544,11 +24640,23 @@
   "tmdbId": 1773230,
   "imdbId": "",
   "addedAt": "2026-09-27T19:35:55.472Z",
-  "updatedAt": "2026-11-27T08:59:34.962Z",
+  "updatedAt": "2026-12-27T09:10:06.259Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 169
+  },
+  "tmdbTitle": "Iruttarai",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:06.259Z",
+   "tmdbId": 1773230,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1773230"
+   ]
   }
  },
  {
@@ -24804,11 +24912,23 @@
   "tmdbId": 1578379,
   "imdbId": "tt38880071",
   "addedAt": "2026-09-27T19:38:08.905Z",
-  "updatedAt": "2026-11-27T08:59:34.961Z",
+  "updatedAt": "2026-12-27T09:09:53.171Z",
   "tmdbType": "movie",
   "sourceOrder": {
    "year": 2026,
    "position": 384
+  },
+  "tmdbTitle": "Iravin Vizhigal",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:53.171Z",
+   "tmdbId": 1578379,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1578379"
+   ]
   }
  },
  {
@@ -25343,8 +25463,19 @@
   "tmdbId": 1489376,
   "imdbId": "tt34387687",
   "addedAt": "2026-09-27T19:42:11.473Z",
-  "updatedAt": "2026-11-27T08:59:34.962Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:57.826Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Iravinil Aatam Paar",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:57.826Z",
+   "tmdbId": 1489376,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1489376"
+   ]
+  }
  },
  {
   "id": "il-tha-ka-sai-aa-2024",
@@ -25365,8 +25496,20 @@
   "tmdbId": 1375430,
   "imdbId": "tt34201628",
   "addedAt": "2026-09-27T19:42:22.244Z",
-  "updatedAt": "2026-11-27T08:59:19.612Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:58.681Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Il Tha Ka Sai Aa",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:58.681Z",
+   "tmdbId": 1375430,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1375430"
+   ]
+  }
  },
  {
   "id": "ingu-mirugangal-vaazhum-idam-2024",
@@ -25387,8 +25530,20 @@
   "tmdbId": 1279019,
   "imdbId": "",
   "addedAt": "2026-09-27T19:42:33.125Z",
-  "updatedAt": "2026-11-27T08:59:33.368Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:38.212Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Ingu Mirugangal VaazhumIdam",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:38.212Z",
+   "tmdbId": 1279019,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1279019"
+   ]
+  }
  },
  {
   "id": "idaivelai-2024",
@@ -25442,8 +25597,19 @@
   "tmdbId": 1325478,
   "imdbId": "",
   "addedAt": "2026-09-27T19:43:00.461Z",
-  "updatedAt": "2026-11-27T08:59:21.079Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:19.027Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Inbame Suzhga",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:19.027Z",
+   "tmdbId": 1325478,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1325478"
+   ]
+  }
  },
  {
   "id": "ishqiya-2010",
@@ -25599,8 +25765,20 @@
   "tmdbId": 1220568,
   "imdbId": "tt30458943",
   "addedAt": "2026-09-27T19:44:38.659Z",
-  "updatedAt": "2026-11-27T08:59:33.369Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:41.759Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Ini Oru Kadhal Seivom",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:41.759Z",
+   "tmdbId": 1220568,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1220568"
+   ]
+  }
  },
  {
   "id": "inga-naan-thaan-kingu-2024",
@@ -25654,8 +25832,20 @@
   "tmdbId": 1257416,
   "imdbId": "tt31646764",
   "addedAt": "2026-09-27T19:45:17.092Z",
-  "updatedAt": "2026-11-27T08:59:19.612Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:51.927Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Idi Minnal Kadhal",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:51.927Z",
+   "tmdbId": 1257416,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1257416"
+   ]
+  }
  },
  {
   "id": "imai-pol-kaakha-2024",
@@ -25927,8 +26117,20 @@
   "tmdbId": 1092973,
   "imdbId": "tt26744173",
   "addedAt": "2026-09-27T19:48:21.483Z",
-  "updatedAt": "2026-11-27T08:59:21.079Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:23.295Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "InCar",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:23.295Z",
+   "tmdbId": 1092973,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1092973"
+   ]
+  }
  },
  {
   "id": "iravin-nizhal-2022",
@@ -26085,10 +26287,22 @@
   "poster": "https://image.tmdb.org/t/p/w500/lbR5bcEVxdGBFYFi9wOc7QKkVB1.jpg",
   "rating": 0,
   "tmdbId": 913932,
-  "imdbId": "",
+  "imdbId": "tt16378018",
   "addedAt": "2026-09-27T19:50:18.501Z",
-  "updatedAt": "2026-11-27T08:59:19.612Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:55.882Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Ikk",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:55.882Z",
+   "tmdbId": 913932,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/913932"
+   ]
+  }
  },
  {
   "id": "indha-nilai-maarum-2021",
@@ -26121,8 +26335,20 @@
   "tmdbId": 846330,
   "imdbId": "tt10650778",
   "addedAt": "2026-09-27T19:51:17.139Z",
-  "updatedAt": "2026-11-27T08:59:21.079Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:29.608Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Indha Nilai Maarum",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:29.608Z",
+   "tmdbId": 846330,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/846330"
+   ]
+  }
  },
  {
   "id": "idhu-oru-thodar-kathai-1987",
@@ -26208,8 +26434,20 @@
   "tmdbId": 679051,
   "imdbId": "tt11803570",
   "addedAt": "2026-09-27T19:52:47.724Z",
-  "updatedAt": "2026-11-27T08:59:34.962Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:02.792Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Irumbu Manithan",
+  "originalYear": 2020,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:02.792Z",
+   "tmdbId": 679051,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/679051"
+   ]
+  }
  },
  {
   "id": "inba-2008",
@@ -26234,8 +26472,20 @@
   "tmdbId": 322954,
   "imdbId": "tt10127798",
   "addedAt": "2026-09-27T19:53:01.368Z",
-  "updatedAt": "2026-11-27T08:59:19.612Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:04.186Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Inba",
+  "originalYear": 2008,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:04.186Z",
+   "tmdbId": 322954,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/322954"
+   ]
+  }
  },
  {
   "id": "indira-vizha-2009",
@@ -26260,8 +26510,20 @@
   "tmdbId": 336830,
   "imdbId": "",
   "addedAt": "2026-09-27T19:53:12.271Z",
-  "updatedAt": "2026-11-27T08:59:21.079Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:34.296Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Indira Vizha",
+  "originalYear": 2009,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:34.296Z",
+   "tmdbId": 336830,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/336830"
+   ]
+  }
  },
  {
   "id": "indira-1995",
@@ -26602,8 +26864,20 @@
   "tmdbId": 507419,
   "imdbId": "tt11011484",
   "addedAt": "2026-09-27T19:55:50.280Z",
-  "updatedAt": "2026-11-27T08:59:21.079Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:11.262Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Inba Twinkle Lilly",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:11.262Z",
+   "tmdbId": 507419,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/507419"
+   ]
+  }
  },
  {
   "id": "imaikkaa-nodigal-2018",
@@ -26925,8 +27199,20 @@
   "tmdbId": 561292,
   "imdbId": "tt6144958",
   "addedAt": "2026-09-27T20:00:22.463Z",
-  "updatedAt": "2026-11-27T08:59:36.575Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:19.496Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jack & Dil",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:19.496Z",
+   "tmdbId": 561292,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/561292"
+   ]
+  }
  },
  {
   "id": "jai-hind-1994",
@@ -27215,8 +27501,20 @@
   "tmdbId": 1514063,
   "imdbId": "tt32469000",
   "addedAt": "2026-09-27T20:03:43.760Z",
-  "updatedAt": "2026-11-27T08:59:38.517Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:24.666Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jenma Natchathiram",
+  "originalYear": 2025,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:24.666Z",
+   "tmdbId": 1514063,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1514063"
+   ]
+  }
  },
  {
   "id": "jinn-the-pet-2025",
@@ -27625,8 +27923,20 @@
   "tmdbId": 980517,
   "imdbId": "tt15163886",
   "addedAt": "2026-09-27T20:07:43.530Z",
-  "updatedAt": "2026-11-27T08:59:36.575Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:12.603Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "J Baby",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:12.603Z",
+   "tmdbId": 980517,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/980517"
+   ]
+  }
  },
  {
   "id": "jenni-2023",
@@ -27647,8 +27957,20 @@
   "tmdbId": 1198674,
   "imdbId": "tt27198438",
   "addedAt": "2026-09-27T20:07:54.867Z",
-  "updatedAt": "2026-11-27T08:59:38.517Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:28.496Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jenni",
+  "originalYear": 2023,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:28.496Z",
+   "tmdbId": 1198674,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1198674"
+   ]
+  }
  },
  {
   "id": "joe-2023",
@@ -27877,12 +28199,24 @@
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/tw6QnhvKFR0MYnINe7FlZWRBY9A.jpg",
-  "rating": 0,
+  "rating": 3,
   "tmdbId": 1061919,
   "imdbId": "tt24074940",
   "addedAt": "2026-09-27T20:10:50.938Z",
-  "updatedAt": "2026-11-27T08:59:38.517Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:22.135Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jagamemaya",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:22.135Z",
+   "tmdbId": 1061919,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1061919"
+   ]
+  }
  },
  {
   "id": "jiivi-2-2022",
@@ -43465,7 +43799,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:53.647Z"
+   "checkedAt": "2026-12-27T09:09:41.759Z"
   }
  },
  {
@@ -59809,7 +60143,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:58.246Z"
+   "checkedAt": "2026-12-27T09:09:46.346Z"
   }
  },
  {
@@ -75628,7 +75962,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:02.174Z"
+   "checkedAt": "2026-12-27T09:08:40.872Z"
   }
  },
  {
@@ -79899,7 +80233,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:17.552Z"
+   "checkedAt": "2026-12-27T09:10:06.259Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -83980,8 +84314,20 @@
   "tmdbId": 1234808,
   "imdbId": "tt16606580",
   "addedAt": "2026-09-29T08:28:33.146Z",
-  "updatedAt": "2026-11-27T08:58:55.091Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:40.872Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Half Stories",
+  "originalYear": 2022,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:40.872Z",
+   "tmdbId": 1234808,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1234808"
+   ]
+  }
  },
  {
   "id": "gullak-2026",
@@ -90906,8 +91252,20 @@
   "tmdbId": 1336905,
   "imdbId": "",
   "addedAt": "2026-09-29T08:29:00.406Z",
-  "updatedAt": "2026-11-27T08:59:38.518Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:10:31.843Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Jetty",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:10:31.843Z",
+   "tmdbId": 1336905,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1336905"
+   ]
+  }
  },
  {
   "id": "jackson-bazaar-pasanga-2023",
@@ -98789,7 +99147,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:47.633Z"
+   "checkedAt": "2026-12-27T09:08:22.289Z"
   }
  },
  {
@@ -99030,7 +99388,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:02.174Z"
+   "checkedAt": "2026-12-27T09:08:40.872Z"
   }
  },
  {
@@ -99058,7 +99416,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:59.276Z"
+   "checkedAt": "2026-12-27T09:08:35.904Z"
   }
  },
  {
@@ -104312,8 +104670,20 @@
   "tmdbId": 1375460,
   "imdbId": "",
   "addedAt": "2026-09-29T08:31:55.299Z",
-  "updatedAt": "2026-11-27T08:58:55.091Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:43.000Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Happy Birthday Luci",
+  "originalYear": 2024,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:43.000Z",
+   "tmdbId": 1375460,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1375460"
+   ]
+  }
  },
  {
   "id": "3bhk-2025",
@@ -136773,7 +137143,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:53.646Z"
+   "checkedAt": "2026-12-27T09:09:38.212Z"
   }
  },
  {
@@ -138411,7 +138781,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:06.939Z"
+   "checkedAt": "2026-12-27T09:09:53.171Z"
   }
  },
  {
@@ -138589,7 +138959,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:06.939Z"
+   "checkedAt": "2026-12-27T09:09:53.171Z"
   }
  },
  {
@@ -141505,7 +141875,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:26.548Z"
+   "checkedAt": "2026-12-27T09:10:12.603Z"
   }
  },
  {
@@ -148978,8 +149348,20 @@
   "tmdbId": 126679,
   "imdbId": "",
   "addedAt": "2026-10-07T20:29:52.560Z",
-  "updatedAt": "2026-11-27T08:59:17.450Z",
-  "tmdbType": "tv"
+  "updatedAt": "2026-12-27T09:08:49.512Z",
+  "tmdbType": "tv",
+  "tmdbTitle": "Hunters",
+  "originalYear": 2021,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:49.512Z",
+   "tmdbId": 126679,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/126679"
+   ]
+  }
  },
  {
   "id": "hwayi-a-monster-boy-2013",
@@ -149776,7 +150158,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:35.672Z"
+   "checkedAt": "2026-12-27T09:10:24.666Z"
   }
  },
  {
@@ -151355,7 +151737,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:39.376Z"
+   "checkedAt": "2026-12-27T09:10:28.495Z"
   }
  },
  {
@@ -153484,7 +153866,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:45.371Z"
+   "checkedAt": "2026-12-27T09:10:31.843Z"
   }
  },
  {
@@ -186928,7 +187310,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:41.892Z"
+   "checkedAt": "2026-12-27T09:08:15.394Z"
   }
  },
  {
@@ -187370,7 +187752,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:44.745Z"
+   "checkedAt": "2026-12-27T09:08:17.776Z"
   }
  },
  {
@@ -187398,7 +187780,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:44.745Z"
+   "checkedAt": "2026-12-27T09:08:19.854Z"
   }
  },
  {
@@ -187447,7 +187829,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:44.745Z"
+   "checkedAt": "2026-12-27T09:08:19.854Z"
   }
  },
  {
@@ -188212,7 +188594,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:47.633Z"
+   "checkedAt": "2026-12-27T09:08:24.742Z"
   }
  },
  {
@@ -188963,7 +189345,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:52.163Z"
+   "checkedAt": "2026-12-27T09:08:29.303Z"
   }
  },
  {
@@ -190205,7 +190587,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:55.092Z"
+   "checkedAt": "2026-12-27T09:08:31.375Z"
   }
  },
  {
@@ -190367,7 +190749,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:59.276Z"
+   "checkedAt": "2026-12-27T09:08:35.904Z"
   }
  },
  {
@@ -190467,7 +190849,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:02.174Z"
+   "checkedAt": "2026-12-27T09:08:38.053Z"
   }
  },
  {
@@ -190649,7 +191031,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:04.652Z"
+   "checkedAt": "2026-12-27T09:08:43.000Z"
   }
  },
  {
@@ -191373,7 +191755,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:06.897Z"
+   "checkedAt": "2026-12-27T09:08:47.412Z"
   }
  },
  {
@@ -191539,7 +191921,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:12.156Z"
+   "checkedAt": "2026-12-27T09:08:51.927Z"
   }
  },
  {
@@ -191571,7 +191953,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:12.157Z"
+   "checkedAt": "2026-12-27T09:08:51.927Z"
   }
  },
  {
@@ -191793,7 +192175,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:12.157Z"
+   "checkedAt": "2026-12-27T09:08:51.927Z"
   }
  },
  {
@@ -191897,7 +192279,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:12.157Z"
+   "checkedAt": "2026-12-27T09:08:55.882Z"
   }
  },
  {
@@ -191946,7 +192328,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:16.776Z"
+   "checkedAt": "2026-12-27T09:08:58.681Z"
   }
  },
  {
@@ -191991,7 +192373,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:16.776Z"
+   "checkedAt": "2026-12-27T09:08:58.681Z"
   }
  },
  {
@@ -193159,7 +193541,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:43.327Z"
+   "checkedAt": "2026-12-27T09:09:23.295Z"
   }
  },
  {
@@ -194004,7 +194386,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:48.251Z"
+   "checkedAt": "2026-12-27T09:09:34.296Z"
   }
  },
  {
@@ -198420,7 +198802,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:06.939Z"
+   "checkedAt": "2026-12-27T09:09:53.171Z"
   }
  },
  {
@@ -198962,7 +199344,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:12.824Z"
+   "checkedAt": "2026-12-27T09:09:57.826Z"
   }
  },
  {
@@ -200463,7 +200845,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:17.552Z"
+   "checkedAt": "2026-12-27T09:10:06.259Z"
   }
  },
  {
@@ -200491,7 +200873,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:17.552Z"
+   "checkedAt": "2026-12-27T09:10:06.259Z"
   }
  },
  {
@@ -200594,7 +200976,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:26.547Z"
+   "checkedAt": "2026-12-27T09:10:12.602Z"
   }
  },
  {
@@ -207228,8 +207610,20 @@
   "tmdbId": 496185,
   "imdbId": "",
   "addedAt": "2026-10-07T20:29:59.730Z",
-  "updatedAt": "2026-11-27T08:59:33.369Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:09:46.346Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Inner circle",
+  "originalYear": 2018,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:09:46.346Z",
+   "tmdbId": 496185,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/496185"
+   ]
+  }
  },
  {
   "id": "insidious-chapter-3-2015",
@@ -207506,7 +207900,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:35.672Z"
+   "checkedAt": "2026-12-27T09:10:24.666Z"
   }
  },
  {
@@ -209665,7 +210059,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:39.376Z"
+   "checkedAt": "2026-12-27T09:10:28.495Z"
   }
  },
  {
@@ -210203,7 +210597,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:39.376Z"
+   "checkedAt": "2026-12-27T09:10:28.496Z"
   }
  },
  {
@@ -215082,7 +215476,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:45.371Z"
+   "checkedAt": "2026-12-27T09:10:36.508Z"
   }
  },
  {
@@ -227757,7 +228151,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:41.892Z"
+   "checkedAt": "2026-12-27T09:08:17.776Z"
   }
  },
  {
@@ -229535,7 +229929,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:47.632Z"
+   "checkedAt": "2026-12-27T09:08:22.288Z"
   }
  },
  {
@@ -229847,7 +230241,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:49.874Z"
+   "checkedAt": "2026-12-27T09:08:27.142Z"
   }
  },
  {
@@ -230080,7 +230474,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:52.163Z"
+   "checkedAt": "2026-12-27T09:08:27.142Z"
   }
  },
  {
@@ -231476,7 +231870,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:59.276Z"
+   "checkedAt": "2026-12-27T09:08:38.053Z"
   }
  },
  {
@@ -231801,7 +232195,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:04.652Z"
+   "checkedAt": "2026-12-27T09:08:43.000Z"
   }
  },
  {
@@ -231879,7 +232273,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:04.652Z"
+   "checkedAt": "2026-12-27T09:08:43.000Z"
   }
  },
  {
@@ -232231,7 +232625,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:09.891Z"
+   "checkedAt": "2026-12-27T09:08:49.512Z"
   }
  },
  {
@@ -232255,7 +232649,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:09.891Z"
+   "checkedAt": "2026-12-27T09:08:49.512Z"
   }
  },
  {
@@ -233098,7 +233492,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:39.364Z"
+   "checkedAt": "2026-12-27T09:09:19.027Z"
   }
  },
  {
@@ -237632,7 +238026,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:58.246Z"
+   "checkedAt": "2026-12-27T09:09:41.759Z"
   }
  },
  {
@@ -237732,7 +238126,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:58.246Z"
+   "checkedAt": "2026-12-27T09:09:46.346Z"
   }
  },
  {
@@ -241856,7 +242250,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:26.548Z"
+   "checkedAt": "2026-12-27T09:10:12.603Z"
   }
  },
  {
@@ -242643,7 +243037,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:24.285Z"
+   "checkedAt": "2026-12-27T09:09:04.186Z"
   }
  },
  {
@@ -244604,8 +244998,20 @@
   "tmdbId": 1298483,
   "imdbId": "tt32437276",
   "addedAt": "2026-10-07T20:29:24.026Z",
-  "updatedAt": "2026-11-27T08:58:38.899Z",
-  "tmdbType": "movie"
+  "updatedAt": "2026-12-27T09:08:24.742Z",
+  "tmdbType": "movie",
+  "tmdbTitle": "Golden Island",
+  "originalYear": 2019,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:24.742Z",
+   "tmdbId": 1298483,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1298483"
+   ]
+  }
  },
  {
   "id": "goldfinger-1964",
@@ -244653,7 +245059,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:31.495Z"
+   "checkedAt": "2026-12-27T09:10:22.135Z"
   }
  },
  {
@@ -248284,7 +248690,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:35.672Z"
+   "checkedAt": "2026-12-27T09:10:24.666Z"
   }
  },
  {
@@ -251664,7 +252070,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:39.376Z"
+   "checkedAt": "2026-12-27T09:10:31.843Z"
   }
  },
  {
@@ -253942,7 +254348,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:45.371Z"
+   "checkedAt": "2026-12-27T09:10:36.508Z"
   }
  },
  {
@@ -268636,7 +269042,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:41.892Z"
+   "checkedAt": "2026-12-27T09:08:15.394Z"
   }
  },
  {
@@ -270592,7 +270998,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:52.163Z"
+   "checkedAt": "2026-12-27T09:08:29.303Z"
   }
  },
  {
@@ -270955,7 +271361,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:55.092Z"
+   "checkedAt": "2026-12-27T09:08:31.375Z"
   }
  },
  {
@@ -271258,7 +271664,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:59.276Z"
+   "checkedAt": "2026-12-27T09:08:38.053Z"
   }
  },
  {
@@ -272521,7 +272927,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:04.652Z"
+   "checkedAt": "2026-12-27T09:08:45.191Z"
   }
  },
  {
@@ -272710,7 +273116,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:09.891Z"
+   "checkedAt": "2026-12-27T09:08:47.412Z"
   }
  },
  {
@@ -273000,7 +273406,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:16.775Z"
+   "checkedAt": "2026-12-27T09:08:55.882Z"
   }
  },
  {
@@ -273638,7 +274044,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:39.364Z"
+   "checkedAt": "2026-12-27T09:09:19.027Z"
   }
  },
  {
@@ -276367,7 +276773,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:53.646Z"
+   "checkedAt": "2026-12-27T09:09:38.212Z"
   }
  },
  {
@@ -277986,7 +278392,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:53.647Z"
+   "checkedAt": "2026-12-27T09:09:41.759Z"
   }
  },
  {
@@ -279536,7 +279942,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:12.824Z"
+   "checkedAt": "2026-12-27T09:09:57.826Z"
   }
  },
  {
@@ -284404,7 +284810,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:31.495Z"
+   "checkedAt": "2026-12-27T09:10:19.496Z"
   }
  },
  {
@@ -285259,7 +285665,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:31.495Z"
+   "checkedAt": "2026-12-27T09:10:19.496Z"
   }
  },
  {
@@ -286942,7 +287348,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:31.495Z"
+   "checkedAt": "2026-12-27T09:10:22.135Z"
   }
  },
  {
@@ -287050,7 +287456,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:35.672Z"
+   "checkedAt": "2026-12-27T09:10:22.135Z"
   }
  },
  {
@@ -291361,7 +291767,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:45.371Z"
+   "checkedAt": "2026-12-27T09:10:31.843Z"
   }
  },
  {
@@ -307172,7 +307578,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-25T23:36:05.028Z"
+   "checkedAt": "2026-12-27T09:08:15.394Z"
   }
  },
  {
@@ -307668,7 +308074,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:41.892Z"
+   "checkedAt": "2026-12-27T09:08:17.776Z"
   }
  },
  {
@@ -308159,7 +308565,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:44.745Z"
+   "checkedAt": "2026-12-27T09:08:19.854Z"
   }
  },
  {
@@ -308412,7 +308818,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:47.633Z"
+   "checkedAt": "2026-12-27T09:08:22.289Z"
   }
  },
  {
@@ -308578,7 +308984,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:49.874Z"
+   "checkedAt": "2026-12-27T09:08:24.742Z"
   }
  },
  {
@@ -308614,7 +309020,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:49.874Z"
+   "checkedAt": "2026-12-27T09:08:24.742Z"
   }
  },
  {
@@ -308908,7 +309314,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:49.874Z"
+   "checkedAt": "2026-12-27T09:08:27.142Z"
   }
  },
  {
@@ -309464,7 +309870,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:52.163Z"
+   "checkedAt": "2026-12-27T09:08:29.303Z"
   }
  },
  {
@@ -309922,7 +310328,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:55.092Z"
+   "checkedAt": "2026-12-27T09:08:31.375Z"
   }
  },
  {
@@ -310393,7 +310799,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:26:55.092Z"
+   "checkedAt": "2026-12-27T09:08:35.904Z"
   }
  },
  {
@@ -310588,7 +310994,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:02.174Z"
+   "checkedAt": "2026-12-27T09:08:40.872Z"
   }
  },
  {
@@ -311558,7 +311964,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:06.897Z"
+   "checkedAt": "2026-12-27T09:08:45.191Z"
   }
  },
  {
@@ -311611,7 +312017,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:06.897Z"
+   "checkedAt": "2026-12-27T09:08:45.191Z"
   }
  },
  {
@@ -311706,7 +312112,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:06.897Z"
+   "checkedAt": "2026-12-27T09:08:47.412Z"
   }
  },
  {
@@ -311734,7 +312140,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:09.891Z"
+   "checkedAt": "2026-12-27T09:08:49.512Z"
   }
  },
  {
@@ -312646,7 +313052,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:12.824Z"
+   "checkedAt": "2026-12-27T09:10:02.792Z"
   }
  },
  {
@@ -318666,7 +319072,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-26T01:27:24.285Z"
+   "checkedAt": "2026-12-27T09:08:58.681Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -345192,7 +345598,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:12.824Z"
+   "checkedAt": "2026-12-27T09:10:02.792Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -346001,7 +346407,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:28:06.939Z"
+   "checkedAt": "2026-12-27T09:09:57.826Z"
   }
  },
  {
@@ -347607,7 +348013,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-26T01:28:26.548Z"
+   "checkedAt": "2026-12-27T09:10:19.496Z"
   }
  },
  {
@@ -347950,11 +348356,11 @@
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/pDZxgWM1t2fTOB5IUyPJGlDFthl.jpg",
-  "rating": 0,
+  "rating": 10,
   "tmdbId": 1800255,
   "imdbId": "tt43681681",
   "addedAt": "2026-11-27T08:33:32.516Z",
-  "updatedAt": "2026-11-27T08:57:59.649Z",
+  "updatedAt": "2026-12-27T09:08:19.854Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda36.com/enemy-of-the-smuggler-2026-tamil-movie/",
@@ -347974,6 +348380,18 @@
   "sourceOrder": {
    "year": 2026,
    "position": 55
+  },
+  "tmdbTitle": "Enemy of the Smuggler",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:19.854Z",
+   "tmdbId": 1800255,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1800255"
+   ]
   }
  },
  {
@@ -348124,10 +348542,10 @@
     "episode": 7
    }
   ],
-  "poster": "https://moviesda.ski/uploads/posters/octopus-2026.jpg",
-  "rating": 0,
+  "poster": "https://image.tmdb.org/t/p/w500/HNkj62FXFYhKXzLo2kAzim1UVo.jpg",
+  "rating": 5,
   "tmdbId": 336091,
-  "imdbId": "",
+  "imdbId": "tt50986623",
   "addedAt": "2026-11-27T08:33:38.970Z",
   "seasons": [
    {
@@ -348227,7 +348645,7 @@
     ]
    }
   ],
-  "updatedAt": "2026-11-27T08:57:58.145Z",
+  "updatedAt": "2026-12-27T09:08:17.777Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/octopus-2026-tamil-web-series/",
@@ -348247,6 +348665,18 @@
   "sourceOrder": {
    "year": 2026,
    "position": 57
+  },
+  "tmdbTitle": "Octopus",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:17.777Z",
+   "tmdbId": 336091,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/336091"
+   ]
   }
  },
  {
@@ -348840,7 +349270,7 @@
     ]
    }
   ],
-  "updatedAt": "2026-12-22T23:23:12.887Z",
+  "updatedAt": "2026-12-27T09:08:15.394Z",
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda34.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/",
@@ -348860,6 +349290,18 @@
   "sourceOrder": {
    "year": 2026,
    "position": 59
+  },
+  "tmdbTitle": "Notebook 90s – Kadhal Flashback",
+  "originalYear": 2026,
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "stored-id",
+   "checkedAt": "2026-12-27T09:08:15.394Z",
+   "tmdbId": 339004,
+   "tmdbType": "tv",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/tv/339004"
+   ]
   }
  },
  {
@@ -356134,7 +356576,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:16.776Z"
+   "checkedAt": "2026-12-27T09:08:55.882Z"
   }
  },
  {
@@ -357611,7 +358053,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:31.086Z"
+   "checkedAt": "2026-12-27T09:09:11.262Z"
   }
  },
  {
@@ -358608,7 +359050,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:39.364Z"
+   "checkedAt": "2026-12-27T09:09:23.295Z"
   }
  },
  {
@@ -359735,7 +360177,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:24.285Z"
+   "checkedAt": "2026-12-27T09:09:04.186Z"
   }
  },
  {
@@ -366181,7 +366623,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:24.285Z"
+   "checkedAt": "2026-12-27T09:09:04.186Z"
   }
  },
  {
@@ -367068,7 +367510,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:48.251Z"
+   "checkedAt": "2026-12-27T09:09:34.296Z"
   }
  },
  {
@@ -367347,7 +367789,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:48.251Z"
+   "checkedAt": "2026-12-27T09:09:34.296Z"
   }
  },
  {
@@ -368838,7 +369280,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:48.251Z"
+   "checkedAt": "2026-12-27T09:09:38.212Z"
   }
  },
  {
@@ -371544,7 +371986,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:31.086Z"
+   "checkedAt": "2026-12-27T09:09:11.262Z"
   }
  },
  {
@@ -371639,8 +372081,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-26T01:27:31.086Z"
+   "reason": "source-unavailable",
+   "checkedAt": "2026-12-27T09:09:11.262Z"
   }
  },
  {
@@ -374069,7 +374511,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:58.246Z"
+   "checkedAt": "2026-12-27T09:09:46.346Z"
   }
  },
  {
@@ -378681,7 +379123,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:31.086Z"
+   "checkedAt": "2026-12-27T09:09:19.027Z"
   }
  },
  {
@@ -380639,7 +381081,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:39.364Z"
+   "checkedAt": "2026-12-27T09:09:23.295Z"
   }
  },
  {
@@ -384825,7 +385267,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-unavailable",
-   "checkedAt": "2026-12-26T01:27:43.327Z"
+   "checkedAt": "2026-12-27T09:09:29.608Z"
   }
  },
  {
@@ -384912,8 +385354,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-26T01:27:43.327Z"
+   "reason": "source-unavailable",
+   "checkedAt": "2026-12-27T09:09:29.608Z"
   }
  },
  {
