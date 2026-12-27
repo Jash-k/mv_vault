@@ -17,3 +17,10 @@ test('inaccessible source cross-check returns unavailable instead of accepting a
 test('missing source URL is unavailable, not an uncaught exception',async()=>{
  const e=await sourceEvidence({});assert.equal(e.available,false);
 });
+test('old isaiDub metadata records are fetched from the new domain',async()=>{
+ let requested='';
+ globalThis.fetch=async url=>{requested=String(url);return new Response('<title>Example (2025)</title>');};
+ const e=await sourceEvidence({pageUrl:'https://isaidub.green/movie/example-2025-tamil-dubbed-movie/'});
+ assert.equal(requested,'https://isaidubmovies.com/movie/example-2025-tamil-dubbed-movie/');
+ assert.equal(e.available,true);assert.equal(e.sourceYear,2025);
+});

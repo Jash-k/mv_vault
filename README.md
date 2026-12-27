@@ -11,7 +11,7 @@ Four flows. One run each. Nothing else.
 | `new-releases.yml` | the year folders only: `/tamil-2026-movies/` **and** `/tamil-2027-movies/` (all pages each) — they carry movies **and** series — **plus the stored-link health check** | 00:17, 06:17, 12:17, 18:17 / 05:47, 11:47, 17:47, 23:47 |
 | `az-archive.yml` | `/tamil-movies/<letter>/?page=N` from a saved cursor, continuing through the letters in the same run | 19:43 / 01:13 next day |
 | `enrich.yml` | no scraping — poster, rating, `tmdbId`, `imdbId` and the **category** for records missing them | manual, on demand |
-| `isaidub.yml` | **isaidub.green**, the Tamil-dubbed catalogue — the date-added page `/tamil-dubbed-hollywood-movies/` until 3 pages in a row add nothing, plus the stored-link health check. `deep = true` adds the collections index + A–Z letter page 1s | 21:30 / 03:00 |
+| `isaidub.yml` | **isaidubmovies.com**, the Tamil-dubbed catalogue — the date-added page `/tamil-dubbed-hollywood-movies/` until 3 pages in a row add nothing, plus the stored-link health check. `deep = true` adds the collections index + A–Z letter page 1s | 21:30 / 03:00 |
 
 ### Which folders the releases flow reads
 
@@ -39,10 +39,10 @@ entries** and **New releases** from Actions and inspect their logs. Hourly reads
 one listing page and queues missing titles; releases also refreshes series.
 Neither workflow guarantees upstream availability or working playback.
 
-The separate isaiDub feed may be unavailable even when MoviesDa works; these
-changes do not repair that unrelated source. Existing records are preserved.
+The separate isaiDub workflow uses `https://isaidubmovies.com`; if it fails,
+check the Tamil dubbed workflow logs independently. Existing records are preserved.
 
-### isaidub.green — the Tamil-dubbed catalogue (fourth flow)
+### isaidubmovies.com — the Tamil-dubbed catalogue (fourth flow)
 
 A second site on the same onestream platform (its player is
 `dub.onestream.today/stream/video/<id>`, live = ~11 KB, dead = 200 with an empty

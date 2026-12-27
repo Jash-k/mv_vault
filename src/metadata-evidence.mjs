@@ -1,4 +1,4 @@
-import { getHtml, LIVE, looksBlocked } from './scrape.mjs';
+import { getHtml, LIVE, DUB, looksBlocked } from './scrape.mjs';
 import { parseSourceMetadata } from './source-metadata.mjs';
 import { lookupContext, noteLookup, hasLookupIssue, withLookupContext } from './lookup-context.mjs';
 
@@ -7,7 +7,8 @@ export async function sourceEvidence(record) {
   let url;
   try {
     url = new URL(record.pageUrl);
-    if (!url.pathname.startsWith('/movie/')) url.host = new URL(LIVE).host;
+    if (url.pathname.startsWith('/movie/') && /^(?:www\.)?isaidub(?:\.green|movies\.com)$/i.test(url.hostname)) url = new URL(url.pathname + url.search, DUB);
+    else if (!url.pathname.startsWith('/movie/')) url.host = new URL(LIVE).host;
     const cached = record.sourceMetadata;
     if (cached?.available && cached.sourceUrl &&
       new URL(cached.sourceUrl).pathname === url.pathname &&

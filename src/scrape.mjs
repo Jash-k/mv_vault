@@ -106,7 +106,7 @@ export const canonicalUrl = (path, base = CANON) => `${base}${path.startsWith('/
 
 /* ---------------------------------------------------------------- isaiDub */
 /**
- * The dubbed catalogue (isaidub.green) runs on the same platform and the same
+ * The dubbed catalogue (isaidubmovies.com) runs on the same platform and the same
  * ID system as moviesda, but a different subdomain and route:
  *
  *   moviesda : play.onestream.today/stream/page/<id>   (id from downloadpage.xyz)
@@ -117,7 +117,7 @@ export const canonicalUrl = (path, base = CANON) => `${base}${path.startsWith('/
  * on the dub player page before it is stored, and that page's <title> is checked
  * against the film's own title — a wrong pairing never reaches the vault.
  */
-export const DUB = 'https://isaidub.green';
+export const DUB = 'https://isaidubmovies.com';
 export const DUB_PLAYER = 'https://dub.onestream.today/stream/video';
 const DUB_ITEM_RX = /^\/movie\/(?!\d+\/?$)[^/]+\/$/;                 // /movie/<slug>/ — not the numeric episode pages
 const DUB_SKIP_RX = /-collections?\/$|^\/movie\/(?:tamil|hollywood|genres|yearly)/;

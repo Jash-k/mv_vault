@@ -4,13 +4,13 @@
  *
  *   node src/run.mjs --mode=releases     # the Tamil <year> folder(s) — movies AND series
  *   node src/run.mjs --mode=az           # A–Z folder, resumable, goes on to the next letter
- *   node src/run.mjs --mode=dubbed       # isaiDub (isaidub.green) — the Tamil-dubbed catalogue
+ *   node src/run.mjs --mode=dubbed       # isaiDub (isaidubmovies.com) — the Tamil-dubbed catalogue
  *
  * Releases read the current/next-year folders AND the latest web-series pages.
  * Stored current-year series are a safety net when the listing drops an alias.
  * Use --no-series to disable that extra discovery/refresh explicitly.
  *
- * dubbed mode reads isaidub.green. Default = the newest-first page
+ * dubbed mode reads isaidubmovies.com. Default = the newest-first page
  * /tamil-dubbed-hollywood-movies/ walked down until it only sees titles we
  * already have (that page is sorted by date added, exactly like
  * /recent-updates/). --deep adds the weekly safety net (collections index + A–Z
@@ -150,7 +150,7 @@ function displayName(item) {
 
 /** Stored → skip. Checked-empty/failed recently → skip until its retry time. */
 function verdict(item) {
-  const known = state.done[item.url];
+  const known = state.done[item.url] || state.done[byPath.get(item.path)?.pageUrl];
   if (known?.incomplete) return { walk: true, why: 'retry incomplete series walk' };
 
   // Recovery sweep: re-walk every page an older walker left empty, ignoring the
@@ -530,7 +530,7 @@ async function checkStoredLinks(items) {
     let walked = null;
     try {
       walked = mode === 'dubbed'
-        ? await walkDubbed(record.pageUrl, { deadline, log: () => {}, title: record.title, maxEpisodePages: CFG.maxEpisodePages })
+        ? await walkDubbed(new URL(V.pathOf(record.pageUrl), DUB).href, { deadline, log: () => {}, title: record.title, maxEpisodePages: CFG.maxEpisodePages })
         : await walkItem(record.pageUrl, { deadline, log: () => {} });
     } catch (error) {
       log(`  ! ${pad(label(record), 40)} re-walk failed (${error.message.slice(0, 40)}) — nothing removed`);
@@ -804,7 +804,7 @@ async function runEnrich() {
 /* -------------------------------------------------------------------- main */
 
 log(`=== mv_vault · ${mode}${sweepEmpty ? ' · sweep-empty' : ''} · ${new Date().toISOString()} ===`);
-log(`budget ${budgetMin}min · max-items ${maxItems || '∞'} · tmdb ${tmdb.hasKey() ? `on (${tmdb.keyStatus()})` : 'off'}${mode === 'releases' ? ` · years ${years.join(' + ')}` : ''}${mode === 'dubbed' ? ` · source isaidub.green${historic ? ' · HISTORIC' : deep ? ' · deep' : ''}${walkConcurrency > 1 ? ` · ${walkConcurrency} walks at once` : ''}` : ''}${dry ? ' · DRY RUN (nothing is written)' : ''}`);
+log(`budget ${budgetMin}min · max-items ${maxItems || '∞'} · tmdb ${tmdb.hasKey() ? `on (${tmdb.keyStatus()})` : 'off'}${mode === 'releases' ? ` · years ${years.join(' + ')}` : ''}${mode === 'dubbed' ? ` · source ${DUB}${historic ? ' · HISTORIC' : deep ? ' · deep' : ''}${walkConcurrency > 1 ? ` · ${walkConcurrency} walks at once` : ''}` : ''}${dry ? ' · DRY RUN (nothing is written)' : ''}`);
 log(`vault ${vaultData.length} records · state ${Object.keys(state.done).length} tracked urls`);
 
 let azCursor = null;
