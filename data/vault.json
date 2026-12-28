@@ -52576,9 +52576,9 @@
   "imdbId": "",
   "addedAt": "2026-09-28T03:51:21.486Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:21.105Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:58.088Z"
   }
  },
  {
@@ -54362,9 +54362,9 @@
   "imdbId": "",
   "addedAt": "2026-09-28T04:06:48.424Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:29.005Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:01.045Z"
   }
  },
  {
@@ -60593,9 +60593,9 @@
   "imdbId": "",
   "addedAt": "2026-09-28T06:26:30.088Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:43.966Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:10.366Z"
   }
  },
  {
@@ -87247,7 +87247,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/aakali-rajyam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:21:47.791Z",
+   "fetchedAt": "2026-12-28T06:32:19.088Z",
    "sourceTitle": "Aakali Rajyam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -87725,7 +87725,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/chumbak-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:19:43.478Z",
+   "fetchedAt": "2026-12-28T06:31:02.976Z",
    "sourceTitle": "Chumbak (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -87944,7 +87944,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/desi-bling-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:59.034Z",
+   "fetchedAt": "2026-12-28T06:34:53.630Z",
    "sourceTitle": "Desi Bling (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -88157,7 +88157,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/exam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:05.564Z",
+   "fetchedAt": "2026-12-28T06:34:57.696Z",
    "sourceTitle": "Exam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -89215,7 +89215,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/ali-baba-aur-40-bhoot-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:19:02.176Z",
+   "fetchedAt": "2026-12-28T06:30:37.477Z",
    "sourceTitle": "Ali Baba aur 40 Bhoot (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -89393,7 +89393,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/gullak-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:12.108Z",
+   "fetchedAt": "2026-12-28T06:35:01.709Z",
    "sourceTitle": "Gullak (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -89613,7 +89613,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/gurthukosthunnayi-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:17.169Z",
+   "fetchedAt": "2026-12-28T06:33:50.904Z",
    "sourceTitle": "Gurthukosthunnayi (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -89859,7 +89859,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/glory-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:15.232Z",
+   "fetchedAt": "2026-12-28T06:35:04.012Z",
    "sourceTitle": "Glory (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -92428,7 +92428,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/brothers-and-sisters-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:19:51.236Z",
+   "fetchedAt": "2026-12-28T06:31:07.756Z",
    "sourceTitle": "Brothers And Sisters (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -94572,7 +94572,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/batchmates-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:20:34.969Z",
+   "fetchedAt": "2026-12-28T06:31:34.496Z",
    "sourceTitle": "Batchmates (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96153,7 +96153,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/cousins-kalyanams-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:22:43.264Z",
+   "fetchedAt": "2026-12-28T06:32:53.307Z",
    "sourceTitle": "Cousins Kalyanams (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96431,7 +96431,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/isakapatnam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:36.295Z",
+   "fetchedAt": "2026-12-28T06:34:02.746Z",
    "sourceTitle": "Isakapatnam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96608,7 +96608,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kasba-singhai-kheri-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:36.239Z",
+   "fetchedAt": "2026-12-28T06:35:16.948Z",
    "sourceTitle": "Kasba Singhai Kheri (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -96914,7 +96914,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/inspector-avinash-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:22.998Z",
+   "fetchedAt": "2026-12-28T06:35:08.854Z",
    "sourceTitle": "Inspector Avinash (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -97159,7 +97159,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/jagamae-sangeetham-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:21:42.871Z",
+   "fetchedAt": "2026-12-28T06:32:16.053Z",
    "sourceTitle": "Jagamae Sangeetham (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -97390,7 +97390,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kaakee-circus-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:38.664Z",
+   "fetchedAt": "2026-12-28T06:35:18.427Z",
    "sourceTitle": "Kaakee Circus (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -97598,7 +97598,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/muthassi-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:22:39.668Z",
+   "fetchedAt": "2026-12-28T06:32:51.069Z",
    "sourceTitle": "Muthassi (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -97855,7 +97855,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/lingam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:44.137Z",
+   "fetchedAt": "2026-12-28T06:34:07.622Z",
    "sourceTitle": "Lingam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -98167,7 +98167,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/musafir-cafe-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:23:09.551Z",
+   "fetchedAt": "2026-12-28T06:33:09.485Z",
    "sourceTitle": "Musafir Cafe (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -100411,7 +100411,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/heart-beat-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:17:24.343Z",
+   "fetchedAt": "2026-12-28T06:29:37.550Z",
    "sourceTitle": "Heart Beat (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -100626,7 +100626,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/made-in-india-a-titan-story-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:24.906Z",
+   "fetchedAt": "2026-12-28T06:33:55.702Z",
    "sourceTitle": "Made In India A Titan Story (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -100687,9 +100687,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:29:42.643Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:09.761Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:54.513Z"
   }
  },
  {
@@ -100880,7 +100880,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/mammattiyaan-stars-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:40.515Z",
+   "fetchedAt": "2026-12-28T06:34:05.356Z",
    "sourceTitle": "Mammattiyaan Stars (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -100956,9 +100956,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:29:46.327Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:15.245Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:56.464Z"
   }
  },
  {
@@ -100980,9 +100980,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:29:47.639Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:18.258Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:57.613Z"
   }
  },
  {
@@ -101004,9 +101004,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:29:52.523Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:25.943Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:00.548Z"
   }
  },
  {
@@ -101282,7 +101282,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/matka-king-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:48.867Z",
+   "fetchedAt": "2026-12-28T06:35:24.734Z",
    "sourceTitle": "Matka King (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -101318,9 +101318,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:05.502Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:46.842Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:12.355Z"
   }
  },
  {
@@ -101342,9 +101342,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:05.953Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:46.842Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:12.356Z"
   }
  },
  {
@@ -101524,7 +101524,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/operation-safed-sagar-the-untold-story-of-the-kargil-war-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:22:31.292Z",
+   "fetchedAt": "2026-12-28T06:32:45.829Z",
    "sourceTitle": "Operation Safed Sagar The Untold Story of the Kargil War (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -101694,7 +101694,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/pochamma-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:27:01.605Z",
+   "fetchedAt": "2026-12-28T06:35:32.444Z",
    "sourceTitle": "Pochamma (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -101888,7 +101888,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/pritam-and-pedro-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:28.527Z",
+   "fetchedAt": "2026-12-28T06:33:57.959Z",
    "sourceTitle": "Pritam and Pedro (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -101924,9 +101924,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:14.282Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:12.746Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:21.971Z"
   }
  },
  {
@@ -102232,7 +102232,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/raakh-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:27:05.178Z",
+   "fetchedAt": "2026-12-28T06:35:34.665Z",
    "sourceTitle": "Raakh (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -102424,7 +102424,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/second-love-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:21.365Z",
+   "fetchedAt": "2026-12-28T06:33:53.496Z",
    "sourceTitle": "Second Love (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -103808,7 +103808,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/prince-of-mollywood-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:19:20.122Z",
+   "fetchedAt": "2026-12-28T06:30:48.516Z",
    "sourceTitle": "Prince of Mollywood (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -103869,9 +103869,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:33.473Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:10.185Z"
+   "status": "review",
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T06:36:21.456Z"
   }
  },
  {
@@ -104076,7 +104076,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/super-subbu-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:24:32.091Z",
+   "fetchedAt": "2026-12-28T06:34:00.161Z",
    "sourceTitle": "Super Subbu (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -104319,7 +104319,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/save-the-tigers-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:12.301Z",
+   "fetchedAt": "2026-12-28T06:34:24.952Z",
    "sourceTitle": "Save The Tigers (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -104539,7 +104539,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/the-legend-of-karna-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:22:27.725Z",
+   "fetchedAt": "2026-12-28T06:32:43.663Z",
    "sourceTitle": "The Legend of Karna (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -106071,7 +106071,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/part-timers-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:21:51.399Z",
+   "fetchedAt": "2026-12-28T06:32:21.248Z",
    "sourceTitle": "Part Timers (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -106361,7 +106361,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/veerappan-the-bandit-king-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:46.514Z",
+   "fetchedAt": "2026-12-28T06:34:45.914Z",
    "sourceTitle": "Veerappan The Bandit King (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -106617,7 +106617,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/undekhi-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:41.713Z",
+   "fetchedAt": "2026-12-28T06:34:43.014Z",
    "sourceTitle": "Undekhi (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -106940,7 +106940,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/vadhandhi-the-mystery-of-mani-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:22:34.904Z",
+   "fetchedAt": "2026-12-28T06:32:48.121Z",
    "sourceTitle": "Vadhandhi The Mystery of Mani (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -107604,7 +107604,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/warrant-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:50.097Z",
+   "fetchedAt": "2026-12-28T06:34:48.135Z",
    "sourceTitle": "Warrant (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -109436,7 +109436,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/the-court-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:21:12.384Z",
+   "fetchedAt": "2026-12-28T06:31:57.420Z",
    "sourceTitle": "The Court (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -111109,7 +111109,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/thukra-ke-mera-pyaar-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:23:36.325Z",
+   "fetchedAt": "2026-12-28T06:33:25.964Z",
    "sourceTitle": "Thukra Ke Mera Pyaar (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -111586,9 +111586,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:32:21.692Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:15.245Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:56.464Z"
   }
  },
  {
@@ -111639,9 +111639,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:32:23.963Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:15.425Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:22.984Z"
   }
  },
  {
@@ -111924,7 +111924,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/hunkkaar-the-roar-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:58.541Z",
+   "fetchedAt": "2026-12-28T06:30:35.251Z",
    "sourceTitle": "Hunkkaar The Roar (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -115208,7 +115208,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/bigg-boss-season-10-web-series/",
-   "fetchedAt": "2026-12-27T22:24:49.572Z",
+   "fetchedAt": "2026-12-28T06:34:10.999Z",
    "sourceTitle": "Bigg Boss (Season 10) Web Series Download Moviesda",
    "sourceYear": 0,
    "directors": [],
@@ -120274,7 +120274,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/cooku-with-comali-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:22:17.598Z",
+   "fetchedAt": "2026-12-28T06:32:37.448Z",
    "sourceTitle": "Cooku with Comali (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -121081,7 +121081,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/love-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:54.917Z",
+   "fetchedAt": "2026-12-28T06:30:33.022Z",
    "sourceTitle": "Love (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -122625,7 +122625,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/resort-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:23:14.333Z",
+   "fetchedAt": "2026-12-28T06:33:12.443Z",
    "sourceTitle": "Resort (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -124051,7 +124051,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/vikram-on-duty-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:23:56.836Z",
+   "fetchedAt": "2026-12-28T06:33:38.470Z",
    "sourceTitle": "Vikram On Duty (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -124218,7 +124218,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/sshhh-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:16.506Z",
+   "fetchedAt": "2026-12-28T06:34:27.531Z",
    "sourceTitle": "Sshhh (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -124465,7 +124465,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/jolly-o-gymkhana-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:28.498Z",
+   "fetchedAt": "2026-12-28T06:35:12.196Z",
    "sourceTitle": "Jolly O Gymkhana (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -124647,7 +124647,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/maamla-legal-hai-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:53.627Z",
+   "fetchedAt": "2026-12-28T06:35:27.657Z",
    "sourceTitle": "Maamla Legal Hai (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -124814,7 +124814,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/ma-ka-sum-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:56.012Z",
+   "fetchedAt": "2026-12-28T06:35:29.159Z",
    "sourceTitle": "Ma Ka Sum (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -125008,7 +125008,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/muthu-alias-kaattaan-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:58.631Z",
+   "fetchedAt": "2026-12-28T06:35:30.625Z",
    "sourceTitle": "Muthu Alias Kaattaan (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -125756,7 +125756,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/sangamarmar-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:21.343Z",
+   "fetchedAt": "2026-12-28T06:34:30.534Z",
    "sourceTitle": "Sangamarmar (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -125890,7 +125890,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/chiraiya-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:57.245Z",
+   "fetchedAt": "2026-12-28T06:34:52.516Z",
    "sourceTitle": "Chiraiya (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126085,7 +126085,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/jazz-city-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:33.279Z",
+   "fetchedAt": "2026-12-28T06:35:15.117Z",
    "sourceTitle": "Jazz City (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126229,7 +126229,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/aspirants-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:33.888Z",
+   "fetchedAt": "2026-12-28T06:34:38.207Z",
    "sourceTitle": "Aspirants (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126379,7 +126379,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/local-times-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:44.652Z",
+   "fetchedAt": "2026-12-28T06:35:22.143Z",
    "sourceTitle": "Local Times (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126511,7 +126511,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/hello-bachhon-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:19.406Z",
+   "fetchedAt": "2026-12-28T06:35:06.597Z",
    "sourceTitle": "Hello Bachhon (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126706,7 +126706,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/thadayam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:35.727Z",
+   "fetchedAt": "2026-12-28T06:34:39.302Z",
    "sourceTitle": "Thadayam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126852,7 +126852,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/secret-stories-roslin-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:19.511Z",
+   "fetchedAt": "2026-12-28T06:34:29.407Z",
    "sourceTitle": "Secret Stories Roslin (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -126999,7 +126999,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/3-roses-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:47.044Z",
+   "fetchedAt": "2026-12-28T06:35:23.608Z",
    "sourceTitle": "3 Roses (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -127161,7 +127161,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/bandwaale-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:54.856Z",
+   "fetchedAt": "2026-12-28T06:34:51.030Z",
    "sourceTitle": "Bandwaale (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -127309,7 +127309,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kohrra-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:42.865Z",
+   "fetchedAt": "2026-12-28T06:35:21.009Z",
    "sourceTitle": "Kohrra (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -127441,7 +127441,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kohrra-2023-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:27:12.828Z",
+   "fetchedAt": "2026-12-28T06:35:39.572Z",
    "sourceTitle": "Kohrra (2023)",
    "sourceYear": 2023,
    "directors": [
@@ -127560,7 +127560,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/honeymoon-se-hatya-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:21.202Z",
+   "fetchedAt": "2026-12-28T06:35:07.714Z",
    "sourceTitle": "Honeymoon Se Hatya (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -127752,7 +127752,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/daldal-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:03.188Z",
+   "fetchedAt": "2026-12-28T06:34:56.198Z",
    "sourceTitle": "Daldal (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -127871,7 +127871,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/space-gen-chandrayaan-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:32.101Z",
+   "fetchedAt": "2026-12-28T06:34:37.103Z",
    "sourceTitle": "Space Gen Chandrayaan (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -128032,7 +128032,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/taskaree-the-smugglers-web-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:25:39.309Z",
+   "fetchedAt": "2026-12-28T06:34:41.525Z",
    "sourceTitle": "Taskaree The Smugglers Web (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -128194,7 +128194,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/freedom-at-midnight-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:26:09.743Z",
+   "fetchedAt": "2026-12-28T06:35:00.263Z",
    "sourceTitle": "Freedom at Midnight (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -134431,9 +134431,9 @@
   "addedAt": "2026-10-07T20:25:04.898Z",
   "updatedAt": "2026-10-07T20:33:20.007Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:37.561Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:07.235Z"
   }
  },
  {
@@ -160196,9 +160196,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:31:43.490Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:12.348Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:55.498Z"
   }
  },
  {
@@ -160556,9 +160556,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:31:49.218Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:18.258Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:56.920Z"
   }
  },
  {
@@ -160584,9 +160584,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:31:50.405Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:18.258Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:56.920Z"
   }
  },
  {
@@ -161641,9 +161641,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:01.763Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:21.105Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:58.088Z"
   }
  },
  {
@@ -161872,9 +161872,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:05.463Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:23.521Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:58.571Z"
   }
  },
  {
@@ -162340,9 +162340,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:12.599Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:25.943Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:00.036Z"
   }
  },
  {
@@ -177400,9 +177400,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:18.062Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:37.561Z"
+   "status": "unresolved",
+   "reason": "ambiguous-title-year",
+   "checkedAt": "2026-12-28T06:36:07.235Z"
   }
  },
  {
@@ -178606,9 +178606,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:41.098Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:46.842Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:12.356Z"
   }
  },
  {
@@ -178857,9 +178857,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:49.361Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:51.303Z"
+   "status": "unresolved",
+   "reason": "ambiguous-title-year",
+   "checkedAt": "2026-12-28T06:36:15.037Z"
   }
  },
  {
@@ -179009,9 +179009,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:53.012Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:51.303Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:15.037Z"
   }
  },
  {
@@ -179691,9 +179691,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:03.758Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:53.450Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:15.631Z"
   }
  },
  {
@@ -180379,9 +180379,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:13.241Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:55.768Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:16.259Z"
   }
  },
  {
@@ -180428,9 +180428,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:13.288Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:55.769Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:16.259Z"
   }
  },
  {
@@ -181225,9 +181225,9 @@
   ],
   "updatedAt": "2026-10-07T20:35:12.817Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:58.305Z"
+   "status": "unresolved",
+   "reason": "ambiguous-title-year",
+   "checkedAt": "2026-12-28T06:36:17.763Z"
   }
  },
  {
@@ -181298,9 +181298,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:58.305Z"
+   "status": "unresolved",
+   "reason": "ambiguous-title-year",
+   "checkedAt": "2026-12-28T06:36:17.763Z"
   }
  },
  {
@@ -181920,9 +181920,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:00.540Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:18.339Z"
   }
  },
  {
@@ -182444,9 +182444,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:52.542Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:02.644Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:19.619Z"
   }
  },
  {
@@ -182497,9 +182497,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:54.611Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:02.644Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:19.619Z"
   }
  },
  {
@@ -182546,9 +182546,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:56.290Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:04.873Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:20.430Z"
   }
  },
  {
@@ -182889,9 +182889,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:57.884Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:07.367Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:21.106Z"
   }
  },
  {
@@ -182963,9 +182963,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:59.558Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:10.185Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:21.455Z"
   }
  },
  {
@@ -185192,9 +185192,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:42.982Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:17.609Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:23.879Z"
   }
  },
  {
@@ -185429,9 +185429,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:53.150Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:20.852Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:26.753Z"
   }
  },
  {
@@ -185703,9 +185703,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:58.009Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:23.445Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:30.225Z"
   }
  },
  {
@@ -185731,9 +185731,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:58.013Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:25.696Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:31.020Z"
   }
  },
  {
@@ -188490,9 +188490,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:44.418Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:30.575Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:34.631Z"
   }
  },
  {
@@ -189258,9 +189258,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:56.010Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:33.152Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:35.909Z"
   }
  },
  {
@@ -189286,9 +189286,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:57.299Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:35.371Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:37.088Z"
   }
  },
  {
@@ -189582,9 +189582,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:04.084Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:37.554Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:37.906Z"
   }
  },
  {
@@ -189627,9 +189627,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:04.160Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:37.554Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:37.906Z"
   }
  },
  {
@@ -190226,9 +190226,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:39.752Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:38.885Z"
   }
  },
  {
@@ -218231,9 +218231,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:31:44.099Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:12.348Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:54.928Z"
   }
  },
  {
@@ -218816,9 +218816,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:15.245Z"
+   "status": "unresolved",
+   "reason": "ambiguous-title-year",
+   "checkedAt": "2026-12-28T06:35:56.920Z"
   }
  },
  {
@@ -219078,9 +219078,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:31:59.842Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:21.105Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:57.613Z"
   }
  },
  {
@@ -219526,9 +219526,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:07.324Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:23.522Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:58.571Z"
   }
  },
  {
@@ -219575,9 +219575,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:08.987Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:23.522Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:00.036Z"
   }
  },
  {
@@ -220224,9 +220224,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:25.943Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:00.036Z"
   }
  },
  {
@@ -221309,9 +221309,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:33.364Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:04.343Z"
   }
  },
  {
@@ -221337,9 +221337,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:52.709Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:37.561Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:07.235Z"
   }
  },
  {
@@ -222155,9 +222155,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:11.779Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:46.842Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:12.356Z"
   }
  },
  {
@@ -223713,9 +223713,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:43.874Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:55.769Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:16.259Z"
   }
  },
  {
@@ -224136,9 +224136,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:58.482Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:00.540Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:18.338Z"
   }
  },
  {
@@ -224314,9 +224314,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:01.810Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:00.540Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:18.339Z"
   }
  },
  {
@@ -224566,9 +224566,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:08.589Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:00.540Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:18.339Z"
   }
  },
  {
@@ -225192,9 +225192,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:19.969Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:04.873Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:20.430Z"
   }
  },
  {
@@ -225275,9 +225275,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:20.007Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:07.367Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:21.106Z"
   }
  },
  {
@@ -226058,9 +226058,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:32.825Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:10.185Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:21.456Z"
   }
  },
  {
@@ -226337,9 +226337,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:36.331Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:12.746Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:21.971Z"
   }
  },
  {
@@ -227022,9 +227022,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:52.280Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:15.425Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:22.984Z"
   }
  },
  {
@@ -227183,9 +227183,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:56.566Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:17.609Z"
+   "status": "unresolved",
+   "reason": "ambiguous-source-credits",
+   "checkedAt": "2026-12-28T06:36:23.879Z"
   }
  },
  {
@@ -227257,9 +227257,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:58.304Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:17.609Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:23.879Z"
   }
  },
  {
@@ -228364,9 +228364,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:12.566Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:23.445Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:30.225Z"
   }
  },
  {
@@ -228492,9 +228492,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:14.756Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:23.445Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:30.225Z"
   }
  },
  {
@@ -229886,9 +229886,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:44.596Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:28.207Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:33.835Z"
   }
  },
  {
@@ -230448,9 +230448,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:00.334Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:28.207Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:33.835Z"
   }
  },
  {
@@ -230667,9 +230667,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:05.915Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:30.575Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:34.631Z"
   }
  },
  {
@@ -231017,9 +231017,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:18.917Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:33.152Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:35.909Z"
   }
  },
  {
@@ -231242,9 +231242,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:24.324Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:37.554Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:37.906Z"
   }
  },
  {
@@ -231627,9 +231627,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:34.781Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:39.752Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:38.885Z"
   }
  },
  {
@@ -258078,9 +258078,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:01.274Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T01:00:01.694Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:54.513Z"
   }
  },
  {
@@ -258271,9 +258271,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:05.444Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:09.761Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:54.928Z"
   }
  },
  {
@@ -258901,9 +258901,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:15.042Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:12.348Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:55.498Z"
   }
  },
  {
@@ -258950,9 +258950,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:15.051Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:15.245Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:56.464Z"
   }
  },
  {
@@ -260629,9 +260629,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:52.295Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:29.004Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:00.548Z"
   }
  },
  {
@@ -260868,9 +260868,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:11.908Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:33.364Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:04.343Z"
   }
  },
  {
@@ -261017,9 +261017,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:33.729Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:40.179Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:08.006Z"
   }
  },
  {
@@ -261328,9 +261328,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:33:41.977Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:43.966Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:10.366Z"
   }
  },
  {
@@ -261646,9 +261646,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:43.966Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:10.366Z"
   }
  },
  {
@@ -263429,9 +263429,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:15.687Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:53.450Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:15.631Z"
   }
  },
  {
@@ -263595,9 +263595,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:21.611Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:53.450Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:15.631Z"
   }
  },
  {
@@ -265185,9 +265185,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:48.591Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:58.305Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:17.763Z"
   }
  },
  {
@@ -266456,9 +266456,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:20.407Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:02.644Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:19.619Z"
   }
  },
  {
@@ -266969,9 +266969,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:22.444Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:04.874Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:20.431Z"
   }
  },
  {
@@ -266997,9 +266997,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:24.105Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:07.367Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:21.106Z"
   }
  },
  {
@@ -267117,9 +267117,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:25.827Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:10.185Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:21.456Z"
   }
  },
  {
@@ -267795,9 +267795,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:39.674Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:12.746Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:21.971Z"
   }
  },
  {
@@ -268566,9 +268566,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:53.817Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:17.609Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:23.879Z"
   }
  },
  {
@@ -269016,9 +269016,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:20.852Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:26.753Z"
   }
  },
  {
@@ -269149,9 +269149,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:15.879Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:23.445Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:30.225Z"
   }
  },
  {
@@ -270456,9 +270456,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:25.696Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:31.020Z"
   }
  },
  {
@@ -270801,9 +270801,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:40.280Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:25.696Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:31.020Z"
   }
  },
  {
@@ -271064,9 +271064,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:47.523Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:28.207Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:33.835Z"
   }
  },
  {
@@ -271417,9 +271417,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:51.417Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:28.207Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:33.835Z"
   }
  },
  {
@@ -272455,9 +272455,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:11.130Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:33.152Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:35.909Z"
   }
  },
  {
@@ -272530,9 +272530,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:13.186Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:35.371Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:37.088Z"
   }
  },
  {
@@ -272554,9 +272554,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:14.896Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:35.371Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:37.088Z"
   }
  },
  {
@@ -272703,9 +272703,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:20.449Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:35.371Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:37.088Z"
   }
  },
  {
@@ -273371,9 +273371,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:36.694Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:41.911Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:39.392Z"
   }
  },
  {
@@ -298043,9 +298043,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:09.761Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:54.928Z"
   }
  },
  {
@@ -298109,9 +298109,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:31:45.783Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:12.348Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:55.498Z"
   }
  },
  {
@@ -298608,9 +298608,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:18.258Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:35:57.613Z"
   }
  },
  {
@@ -298836,9 +298836,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:02.707Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:21.105Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:58.088Z"
   }
  },
  {
@@ -299018,9 +299018,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:07.970Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:23.522Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:58.571Z"
   }
  },
  {
@@ -299400,9 +299400,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:16.863Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:25.943Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:00.548Z"
   }
  },
  {
@@ -299836,9 +299836,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:25.493Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:29.005Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:01.045Z"
   }
  },
  {
@@ -299951,9 +299951,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:32:27.500Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:29.005Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:01.045Z"
   }
  },
  {
@@ -300004,9 +300004,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:00.081Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:33.364Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:04.343Z"
   }
  },
  {
@@ -300090,9 +300090,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:02.095Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:33.364Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:04.343Z"
   }
  },
  {
@@ -300143,9 +300143,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:37.561Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:07.235Z"
   }
  },
  {
@@ -300340,9 +300340,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:40.179Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:08.006Z"
   }
  },
  {
@@ -300410,9 +300410,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:08.009Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:40.180Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:08.006Z"
   }
  },
  {
@@ -300546,9 +300546,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:09.362Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:40.180Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:08.006Z"
   }
  },
  {
@@ -300657,9 +300657,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:19.145Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:43.966Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:10.366Z"
   }
  },
  {
@@ -301657,9 +301657,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:36.244Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:51.303Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:15.037Z"
   }
  },
  {
@@ -301706,9 +301706,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:36.252Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:51.303Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:15.037Z"
   }
  },
  {
@@ -301955,9 +301955,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:34:43.364Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:53.450Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:15.631Z"
   }
  },
  {
@@ -302884,9 +302884,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:04.685Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:55.769Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:16.259Z"
   }
  },
  {
@@ -303107,9 +303107,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:12.817Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:58.305Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:17.763Z"
   }
  },
  {
@@ -304664,9 +304664,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:40.344Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:02.644Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:19.619Z"
   }
  },
  {
@@ -305177,9 +305177,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:43.494Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:04.874Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:20.431Z"
   }
  },
  {
@@ -305205,9 +305205,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:35:44.733Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:07.367Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:21.106Z"
   }
  },
  {
@@ -306085,9 +306085,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:01.472Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:12.746Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:21.971Z"
   }
  },
  {
@@ -306142,9 +306142,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:03.157Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:15.425Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:22.984Z"
   }
  },
  {
@@ -306659,9 +306659,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:14.048Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:15.425Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:22.984Z"
   }
  },
  {
@@ -307177,9 +307177,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:36.479Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:20.852Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:26.753Z"
   }
  },
  {
@@ -307205,9 +307205,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:36:36.486Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:20.852Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:26.753Z"
   }
  },
  {
@@ -308339,9 +308339,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:01.057Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:25.696Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:31.020Z"
   }
  },
  {
@@ -310409,9 +310409,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:43.153Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:30.575Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:34.631Z"
   }
  },
  {
@@ -310433,9 +310433,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:43.206Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:30.575Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:34.631Z"
   }
  },
  {
@@ -310582,9 +310582,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:46.563Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:33.152Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:35.909Z"
   }
  },
  {
@@ -311090,9 +311090,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:58.234Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:37.554Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:37.906Z"
   }
  },
  {
@@ -311560,9 +311560,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:05.359Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:39.752Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:38.885Z"
   }
  },
  {
@@ -311900,9 +311900,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:12.756Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:39.752Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:36:38.885Z"
   }
  },
  {
@@ -312209,9 +312209,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:14.929Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:41.911Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T06:36:39.392Z"
   }
  },
  {
@@ -319507,7 +319507,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/pushpaka-vimanam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:17:03.582Z",
+   "fetchedAt": "2026-12-28T06:29:25.080Z",
    "sourceTitle": "Pushpaka Vimanam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -319921,7 +319921,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kauriburir-the-cursed-temple-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:17:20.657Z",
+   "fetchedAt": "2026-12-28T06:29:35.345Z",
    "sourceTitle": "Kauriburir The Cursed Temple (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -320758,7 +320758,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/love-always-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:03.858Z",
+   "fetchedAt": "2026-12-28T06:30:01.462Z",
    "sourceTitle": "Love Always (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -320953,7 +320953,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/akka-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:08.661Z",
+   "fetchedAt": "2026-12-28T06:30:04.394Z",
    "sourceTitle": "Akka (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -321562,7 +321562,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/madam-inspector-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:12.295Z",
+   "fetchedAt": "2026-12-28T06:30:06.659Z",
    "sourceTitle": "Madam Inspector (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -321769,7 +321769,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/varam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:16.537Z",
+   "fetchedAt": "2026-12-28T06:30:09.247Z",
    "sourceTitle": "Varam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -322732,7 +322732,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/celebrity-master-chef-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:20.176Z",
+   "fetchedAt": "2026-12-28T06:30:11.541Z",
    "sourceTitle": "Celebrity Master Chef (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -323031,7 +323031,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/the-legend-of-hanuman-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:30.328Z",
+   "fetchedAt": "2026-12-28T06:30:17.851Z",
    "sourceTitle": "The Legend of Hanuman (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -323238,7 +323238,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/sattamum-needhiyum-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:35.101Z",
+   "fetchedAt": "2026-12-28T06:30:20.810Z",
    "sourceTitle": "Sattamum Needhiyum (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -323793,7 +323793,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kappi-squad-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:38.705Z",
+   "fetchedAt": "2026-12-28T06:30:23.022Z",
    "sourceTitle": "Kappi Squad (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -324151,7 +324151,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/the-ordinary-jackpot-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:41.697Z",
+   "fetchedAt": "2026-12-28T06:30:24.913Z",
    "sourceTitle": "The Ordinary Jackpot (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -324451,7 +324451,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/least-eligible-bachelor-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:47.112Z",
+   "fetchedAt": "2026-12-28T06:30:28.233Z",
    "sourceTitle": "Least Eligible Bachelor (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -324673,7 +324673,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/eyes-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:18:50.707Z",
+   "fetchedAt": "2026-12-28T06:30:30.408Z",
    "sourceTitle": "Eyes (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -324972,12 +324972,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:55.118Z",
+   "checkedAt": "2026-12-28T06:36:01.045Z",
    "tmdbId": 255470,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/255470",
-    "https://moviesda34.com/yakshini-2024-tamil-movie/"
+    "https://www.themoviedb.org/tv/255470"
    ]
   },
   "tmdbType": "tv",
@@ -326440,7 +326439,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:43.451Z",
+   "checkedAt": "2026-12-28T06:36:00.549Z",
    "tmdbId": 218637,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -328337,9 +328336,9 @@
   ],
   "updatedAt": "2026-11-30T02:48:25.664Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:49:09.760Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T06:35:54.513Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -332056,7 +332055,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/student-of-the-year-after-dark-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:17:17.040Z",
+   "fetchedAt": "2026-12-28T06:29:33.116Z",
    "sourceTitle": "Student of the Year After Dark (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -332946,7 +332945,7 @@
    }
   ],
   "poster": "https://image.tmdb.org/t/p/w500/vF8EPLO71t2eVdR3l7UgpMHrP3K.jpg",
-  "rating": 0,
+  "rating": 8,
   "tmdbId": 298052,
   "imdbId": "tt27518736",
   "addedAt": "2026-11-13T08:46:39.312Z",
@@ -333002,19 +333001,18 @@
     ]
    }
   ],
-  "updatedAt": "2026-11-13T09:36:14.570Z",
+  "updatedAt": "2026-12-28T06:36:00.036Z",
   "tmdbType": "tv",
   "tmdbTitle": "Court Kacheri",
   "originalYear": 2025,
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:41.765Z",
+   "checkedAt": "2026-12-28T06:36:00.036Z",
    "tmdbId": 298052,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/298052",
-    "https://moviesda34.com/court-kacheri-2025-movie/"
+    "https://www.themoviedb.org/tv/298052"
    ]
   },
   "sourceMetadata": {
@@ -334243,7 +334241,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:31.479Z",
+   "checkedAt": "2026-12-28T06:35:58.088Z",
    "tmdbId": 295486,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -335275,12 +335273,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:31.479Z",
+   "checkedAt": "2026-12-28T06:35:58.571Z",
    "tmdbId": 294178,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/294178",
-    "https://moviesda34.com/good-wife-2025-movie/"
+    "https://www.themoviedb.org/tv/294178"
    ]
   }
  },
@@ -337802,7 +337799,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/bigg-boss-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:15:45.532Z",
+   "fetchedAt": "2026-12-28T06:28:37.275Z",
    "sourceTitle": "Bigg Boss (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -339239,7 +339236,7 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:28.555Z",
+   "checkedAt": "2026-12-28T06:35:57.613Z",
    "tmdbId": 306452,
    "tmdbType": "tv",
    "evidenceUrls": [
@@ -341698,12 +341695,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:20.721Z",
+   "checkedAt": "2026-12-28T06:35:56.464Z",
    "tmdbId": 284887,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/284887",
-    "https://moviesda34.com/madurai-paiyanum-chennai-ponnum-2025-movie/"
+    "https://www.themoviedb.org/tv/284887"
    ]
   }
  },
@@ -341782,12 +341778,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:20.721Z",
+   "checkedAt": "2026-12-28T06:35:56.920Z",
    "tmdbId": 270667,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/270667",
-    "https://moviesda34.com/manvat-murders-2024-tamil-movie/"
+    "https://www.themoviedb.org/tv/270667"
    ]
   }
  },
@@ -346469,12 +346464,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:14.839Z",
+   "checkedAt": "2026-12-28T06:35:55.498Z",
    "tmdbId": 296253,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/296253",
-    "https://moviesda34.com/sattamum-needhiyum-2025-movie/"
+    "https://www.themoviedb.org/tv/296253"
    ]
   }
  },
@@ -349934,12 +349928,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:12.409Z",
+   "checkedAt": "2026-12-28T06:35:54.928Z",
    "tmdbId": 254896,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/254896",
-    "https://moviesda34.com/uppu-puli-kaaram-2024-tamil-movie/"
+    "https://www.themoviedb.org/tv/254896"
    ]
   }
  },
@@ -350362,12 +350355,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T03:47:11.490Z",
+   "checkedAt": "2026-12-28T06:35:54.513Z",
    "tmdbId": 301735,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/301735",
-    "https://moviesda34.com/veduvan-2025-tamil-movie/"
+    "https://www.themoviedb.org/tv/301735"
    ]
   }
  },
@@ -351092,7 +351084,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/mr-mrs-office-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:53.953Z",
+   "fetchedAt": "2026-12-28T06:29:19.254Z",
    "sourceTitle": "Mr Mrs Office (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -352076,7 +352068,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/manglik-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:47.272Z",
+   "fetchedAt": "2026-12-28T06:29:15.234Z",
    "sourceTitle": "Manglik (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -354354,7 +354346,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/octopus-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:33.229Z",
+   "fetchedAt": "2026-12-28T06:29:06.591Z",
    "sourceTitle": "Octopus (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -354979,7 +354971,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/notebook-90s-kadhal-flashback-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:37.407Z",
+   "fetchedAt": "2026-12-28T06:29:09.171Z",
    "sourceTitle": "Notebook 90s Kadhal Flashback (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -398687,7 +398679,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/raathiri-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:15:31.000Z",
+   "fetchedAt": "2026-12-28T06:28:28.281Z",
    "sourceTitle": "Raathiri (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -398764,7 +398756,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/sampurna-2022-tamil-movie/",
-   "fetchedAt": "2026-12-27T23:23:52.757Z",
+   "fetchedAt": "2026-12-28T06:35:37.613Z",
    "sourceTitle": "Sampurna (2022)",
    "sourceYear": 2022,
    "directors": [
@@ -399537,7 +399529,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/dhai-chaal-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:23.659Z",
+   "fetchedAt": "2026-12-28T06:29:00.754Z",
    "sourceTitle": "Dhai Chaal (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -399863,7 +399855,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/melbourne-mates-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:20.051Z",
+   "fetchedAt": "2026-12-28T06:28:58.518Z",
    "sourceTitle": "Melbourne Mates (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -400064,7 +400056,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/bloodlines-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:16.449Z",
+   "fetchedAt": "2026-12-28T06:28:56.310Z",
    "sourceTitle": "Bloodlines (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -400998,7 +400990,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/chaalchitra-the-sacred-frame-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:12.254Z",
+   "fetchedAt": "2026-12-28T06:28:53.724Z",
    "sourceTitle": "Chaalchitra The Sacred Frame (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -401376,7 +401368,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/o-saathi-re-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:08.643Z",
+   "fetchedAt": "2026-12-28T06:28:51.463Z",
    "sourceTitle": "O Saathi Re (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -403811,7 +403803,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/kireedam-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:15:41.935Z",
+   "fetchedAt": "2026-12-28T06:28:35.060Z",
    "sourceTitle": "Kireedam (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -404572,7 +404564,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/mr-and-mrs-office-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:16:50.890Z",
+   "fetchedAt": "2026-12-28T06:29:17.425Z",
    "sourceTitle": "Mr and Mrs Office (2026) Tamil Movie",
    "sourceYear": 2026,
    "directors": [],
@@ -404815,7 +404807,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/call-me-bae-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:15:37.106Z",
+   "fetchedAt": "2026-12-28T06:28:32.025Z",
    "sourceTitle": "Call Me Bae (2026)",
    "sourceYear": 2026,
    "directors": [
@@ -405694,7 +405686,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/police-police-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:15:34.048Z",
+   "fetchedAt": "2026-12-28T06:28:30.141Z",
    "sourceTitle": "Police Police (2026)",
    "sourceYear": 2026,
    "directors": [],
@@ -407371,7 +407363,7 @@
   "sourceMetadata": {
    "available": true,
    "sourceUrl": "https://moviesda38.com/vishakha-2026-tamil-web-series/",
-   "fetchedAt": "2026-12-27T22:15:26.046Z",
+   "fetchedAt": "2026-12-28T06:28:25.235Z",
    "sourceTitle": "Vishakha (2026)",
    "sourceYear": 2026,
    "directors": [
