@@ -15915,8 +15915,8 @@
   "addedAt": "2026-09-27T16:54:31.550Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:02.792Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:46.614Z"
   }
  },
  {
@@ -24388,8 +24388,8 @@
   "addedAt": "2026-09-27T19:16:11.509Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:29.608Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:12.853Z"
   }
  },
  {
@@ -45331,8 +45331,8 @@
   "addedAt": "2026-09-27T23:22:18.817Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:41.759Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:30.966Z"
   }
  },
  {
@@ -63207,8 +63207,8 @@
   "addedAt": "2026-09-28T06:52:50.852Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:46.346Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:30.966Z"
   }
  },
  {
@@ -80386,9 +80386,9 @@
   "imdbId": "",
   "addedAt": "2026-09-28T09:37:01.298Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:40.872Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:27.626Z"
   }
  },
  {
@@ -85017,8 +85017,8 @@
   "addedAt": "2026-09-28T12:21:37.035Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:06.259Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:48.948Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -104112,9 +104112,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:37.463Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:22.289Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:18.751Z"
   }
  },
  {
@@ -104353,9 +104353,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:43.892Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:40.872Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:27.626Z"
   }
  },
  {
@@ -104381,9 +104381,9 @@
   "imdbId": "",
   "addedAt": "2026-09-29T08:30:49.864Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:35.904Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:26.959Z"
   }
  },
  {
@@ -118852,7 +118852,7 @@
   "metadataVerification": {
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "checkedAt": "2026-12-27T10:43:23.099Z"
+   "checkedAt": "2026-12-28T12:27:11.891Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -126985,12 +126985,11 @@
   "metadataVerification": {
    "status": "verified",
    "reason": "stored-id",
-   "checkedAt": "2026-11-28T08:11:27.599Z",
+   "checkedAt": "2026-12-28T12:27:06.028Z",
    "tmdbId": 138399,
    "tmdbType": "tv",
    "evidenceUrls": [
-    "https://www.themoviedb.org/tv/138399",
-    "https://moviesda34.com/3-roses-2026-tamil-web-series/"
+    "https://www.themoviedb.org/tv/138399"
    ]
   },
   "tmdbType": "tv",
@@ -129920,7 +129919,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:41.642Z"
+   "checkedAt": "2026-12-28T12:30:07.457Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -134577,9 +134576,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:46.674Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:13.503Z"
   }
  },
  {
@@ -142389,8 +142388,8 @@
   "addedAt": "2026-10-07T20:26:41.272Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:38.212Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:23.830Z"
   }
  },
  {
@@ -144027,8 +144026,8 @@
   "addedAt": "2026-10-07T20:27:07.999Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:53.171Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:38.576Z"
   }
  },
  {
@@ -144205,8 +144204,8 @@
   "addedAt": "2026-10-07T20:27:12.365Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:53.171Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:38.577Z"
   }
  },
  {
@@ -147121,8 +147120,8 @@
   "addedAt": "2026-10-07T20:28:07.054Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:12.603Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:58.563Z"
   }
  },
  {
@@ -155404,8 +155403,8 @@
   "addedAt": "2026-10-07T20:30:15.873Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:24.666Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:10.202Z"
   }
  },
  {
@@ -156983,8 +156982,8 @@
   "addedAt": "2026-10-07T20:30:44.071Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:28.495Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:29:16.179Z"
   }
  },
  {
@@ -159112,8 +159111,8 @@
   "addedAt": "2026-10-07T20:31:22.646Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:31.843Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:22.341Z"
   }
  },
  {
@@ -177614,7 +177613,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:14.774Z"
+   "checkedAt": "2026-12-28T12:29:37.436Z"
   }
  },
  {
@@ -178883,7 +178882,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:19.662Z"
+   "checkedAt": "2026-12-28T12:29:42.942Z"
   }
  },
  {
@@ -184961,7 +184960,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:21.976Z"
+   "checkedAt": "2026-12-28T12:29:42.942Z"
   }
  },
  {
@@ -186341,7 +186340,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:26.088Z"
+   "checkedAt": "2026-12-28T12:29:53.054Z"
   }
  },
  {
@@ -187822,7 +187821,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T09:15:35.484Z"
+   "checkedAt": "2026-12-28T12:29:59.430Z"
   }
  },
  {
@@ -190005,7 +190004,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:41.643Z"
+   "checkedAt": "2026-12-28T12:30:07.457Z"
   }
  },
  {
@@ -191633,9 +191632,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:35.444Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:44.229Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:05.384Z"
   }
  },
  {
@@ -191707,9 +191706,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:37.089Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:44.229Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:06.028Z"
   }
  },
  {
@@ -192456,7 +192455,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:41.643Z"
+   "checkedAt": "2026-12-28T12:30:07.457Z"
   }
  },
  {
@@ -192649,9 +192648,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:16.141Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:15.394Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:14.967Z"
   }
  },
  {
@@ -192701,7 +192700,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:45.401Z"
+   "checkedAt": "2026-12-28T12:30:07.458Z"
   }
  },
  {
@@ -193103,9 +193102,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:25.478Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:17.776Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:17.547Z"
   }
  },
  {
@@ -193131,9 +193130,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:25.482Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:19.854Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:17.547Z"
   }
  },
  {
@@ -193180,9 +193179,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:28.349Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:19.854Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:17.547Z"
   }
  },
  {
@@ -193945,9 +193944,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:36.745Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:24.742Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:18.751Z"
   }
  },
  {
@@ -194696,9 +194695,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:29.303Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:21.067Z"
   }
  },
  {
@@ -195938,9 +195937,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:06.845Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:31.375Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:22.538Z"
   }
  },
  {
@@ -196100,9 +196099,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:10.743Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:35.904Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:26.959Z"
   }
  },
  {
@@ -196200,9 +196199,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:15.371Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:38.053Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:27.626Z"
   }
  },
  {
@@ -196382,9 +196381,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:18.750Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:43.000Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:29.231Z"
   }
  },
  {
@@ -197118,9 +197117,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:31.123Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:47.412Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:30.316Z"
   }
  },
  {
@@ -197284,9 +197283,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:34.962Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:51.927Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:38.689Z"
   }
  },
  {
@@ -197316,9 +197315,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:35.026Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:51.927Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:38.689Z"
   }
  },
  {
@@ -197538,9 +197537,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:51.927Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:38.689Z"
   }
  },
  {
@@ -197642,9 +197641,9 @@
   ],
   "updatedAt": "2026-10-07T20:40:47.641Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:55.882Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:44.084Z"
   }
  },
  {
@@ -197691,9 +197690,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:40.586Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:58.681Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:44.084Z"
   }
  },
  {
@@ -197736,9 +197735,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:42.647Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:58.681Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:51.168Z"
   }
  },
  {
@@ -198905,8 +198904,8 @@
   "addedAt": "2026-10-07T20:25:31.576Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:23.295Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:05.791Z"
   }
  },
  {
@@ -199750,8 +199749,8 @@
   "addedAt": "2026-10-07T20:25:46.680Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:34.296Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:20.098Z"
   }
  },
  {
@@ -204166,8 +204165,8 @@
   "addedAt": "2026-10-07T20:27:08.261Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:53.171Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:38.577Z"
   }
  },
  {
@@ -204708,8 +204707,8 @@
   "addedAt": "2026-10-07T20:27:14.929Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:57.826Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:38.577Z"
   }
  },
  {
@@ -206209,8 +206208,8 @@
   "addedAt": "2026-10-07T20:27:51.943Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:06.259Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:48.948Z"
   }
  },
  {
@@ -206237,8 +206236,8 @@
   "addedAt": "2026-10-07T20:27:51.946Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:06.259Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:48.948Z"
   }
  },
  {
@@ -206340,8 +206339,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:12.602Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:58.563Z"
   }
  },
  {
@@ -213264,8 +213263,8 @@
   "addedAt": "2026-10-07T20:30:08.152Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:24.666Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:10.202Z"
   }
  },
  {
@@ -215423,8 +215422,8 @@
   "addedAt": "2026-10-07T20:30:47.832Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:28.495Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:16.179Z"
   }
  },
  {
@@ -215961,8 +215960,8 @@
   "addedAt": "2026-10-07T20:30:59.000Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:28.496Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:16.179Z"
   }
  },
  {
@@ -220864,8 +220863,8 @@
   "addedAt": "2026-10-07T20:32:37.184Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:36.508Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:29:22.341Z"
   }
  },
  {
@@ -227516,7 +227515,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:24.262Z"
+   "checkedAt": "2026-12-28T12:29:45.512Z"
   }
  },
  {
@@ -228164,7 +228163,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:24.262Z"
+   "checkedAt": "2026-12-28T12:29:45.512Z"
   }
  },
  {
@@ -229320,7 +229319,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-27T09:15:32.023Z"
+   "checkedAt": "2026-12-28T12:29:53.054Z"
   }
  },
  {
@@ -229843,7 +229842,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:32.023Z"
+   "checkedAt": "2026-12-28T12:29:59.430Z"
   }
  },
  {
@@ -231318,7 +231317,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:35.484Z"
+   "checkedAt": "2026-12-28T12:29:59.430Z"
   }
  },
  {
@@ -233077,9 +233076,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:04.993Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:49.242Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:13.503Z"
   }
  },
  {
@@ -233550,9 +233549,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:19.532Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:17.776Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:14.967Z"
   }
  },
  {
@@ -235328,9 +235327,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:55.965Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:22.288Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:18.751Z"
   }
  },
  {
@@ -235640,9 +235639,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:03.046Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:27.142Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:20.275Z"
   }
  },
  {
@@ -235885,9 +235884,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:10.482Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:27.142Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:21.067Z"
   }
  },
  {
@@ -237293,9 +237292,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:34.638Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:38.053Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:26.959Z"
   }
  },
  {
@@ -237630,9 +237629,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:44.308Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:43.000Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:29.231Z"
   }
  },
  {
@@ -237708,9 +237707,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:47.271Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:43.000Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:29.232Z"
   }
  },
  {
@@ -238060,9 +238059,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:55.743Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:49.512Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:34.113Z"
   }
  },
  {
@@ -238084,9 +238083,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:55.747Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:49.512Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:34.113Z"
   }
  },
  {
@@ -238215,7 +238214,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T09:15:49.419Z"
+   "checkedAt": "2026-12-28T12:30:16.559Z"
   }
  },
  {
@@ -238940,8 +238939,8 @@
   "addedAt": "2026-10-07T20:25:18.619Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:19.027Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:05.790Z"
   }
  },
  {
@@ -243474,8 +243473,8 @@
   "addedAt": "2026-10-07T20:27:08.212Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:41.759Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:23.830Z"
   }
  },
  {
@@ -243574,8 +243573,8 @@
   "addedAt": "2026-10-07T20:27:10.221Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:46.346Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:30.966Z"
   }
  },
  {
@@ -247698,8 +247697,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:12.603Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:58.563Z"
   }
  },
  {
@@ -248485,8 +248484,8 @@
   "updatedAt": "2026-11-13T09:32:45.969Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:04.186Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T12:27:51.168Z"
   }
  },
  {
@@ -250507,8 +250506,8 @@
   "addedAt": "2026-10-07T20:29:25.964Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:22.135Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:29:04.725Z"
   }
  },
  {
@@ -254149,8 +254148,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:24.666Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:29:10.202Z"
   }
  },
  {
@@ -257541,8 +257540,8 @@
   "addedAt": "2026-10-07T20:31:50.813Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:31.843Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:16.179Z"
   }
  },
  {
@@ -259819,8 +259818,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:36.508Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:29:22.341Z"
   }
  },
  {
@@ -262059,7 +262058,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:16.021Z"
+   "checkedAt": "2026-12-28T12:29:37.436Z"
   }
  },
  {
@@ -262095,7 +262094,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T09:15:19.662Z"
+   "checkedAt": "2026-12-28T12:29:37.436Z"
   }
  },
  {
@@ -273425,9 +273424,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:37.979Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:41.911Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:05.384Z"
   }
  },
  {
@@ -273951,9 +273950,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:47.807Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:44.229Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:06.028Z"
   }
  },
  {
@@ -274071,9 +274070,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:52.018Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:46.674Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:11.891Z"
   }
  },
  {
@@ -274099,9 +274098,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:52.021Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:46.674Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:11.891Z"
   }
  },
  {
@@ -274152,9 +274151,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:53.723Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:46.674Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:11.891Z"
   }
  },
  {
@@ -274568,9 +274567,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:37:58.975Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:15.394Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:14.967Z"
   }
  },
  {
@@ -275300,7 +275299,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:45.401Z"
+   "checkedAt": "2026-12-28T12:30:12.388Z"
   }
  },
  {
@@ -276524,9 +276523,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:11.245Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:29.303Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:21.067Z"
   }
  },
  {
@@ -276887,9 +276886,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:27.403Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:31.375Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:22.538Z"
   }
  },
  {
@@ -277190,9 +277189,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:35.679Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:38.053Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:26.959Z"
   }
  },
  {
@@ -278453,9 +278452,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:51.503Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:45.191Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:29.232Z"
   }
  },
  {
@@ -278642,9 +278641,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:58.665Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:47.412Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:34.113Z"
   }
  },
  {
@@ -278932,9 +278931,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:40:04.612Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:55.882Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:44.084Z"
   }
  },
  {
@@ -279571,8 +279570,8 @@
   "addedAt": "2026-10-07T20:25:06.953Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:19.027Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:00.029Z"
   }
  },
  {
@@ -282300,8 +282299,8 @@
   "addedAt": "2026-10-07T20:26:19.352Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:38.212Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:20.098Z"
   }
  },
  {
@@ -283919,8 +283918,8 @@
   "updatedAt": "2026-11-13T09:34:27.636Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:41.759Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T12:28:23.830Z"
   }
  },
  {
@@ -285469,8 +285468,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:57.826Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:46.614Z"
   }
  },
  {
@@ -290337,8 +290336,8 @@
   ],
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:19.496Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:29:04.725Z"
   }
  },
  {
@@ -291192,8 +291191,8 @@
   "addedAt": "2026-10-07T20:29:08.000Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:19.496Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:04.725Z"
   }
  },
  {
@@ -292875,8 +292874,8 @@
   "addedAt": "2026-10-07T20:29:44.493Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:22.135Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:29:04.725Z"
   }
  },
  {
@@ -292983,8 +292982,8 @@
   "addedAt": "2026-10-07T20:29:46.425Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:22.135Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:29:10.202Z"
   }
  },
  {
@@ -297294,8 +297293,8 @@
   "addedAt": "2026-10-07T20:31:30.583Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:31.843Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:29:22.341Z"
   }
  },
  {
@@ -299773,7 +299772,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:05.752Z"
+   "checkedAt": "2026-12-28T12:29:33.317Z"
   }
  },
  {
@@ -300173,7 +300172,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:10.931Z"
+   "checkedAt": "2026-12-28T12:29:33.317Z"
   }
  },
  {
@@ -301430,7 +301429,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:19.662Z"
+   "checkedAt": "2026-12-28T12:29:37.436Z"
   }
  },
  {
@@ -307080,7 +307079,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:21.976Z"
+   "checkedAt": "2026-12-28T12:29:42.942Z"
   }
  },
  {
@@ -308415,7 +308414,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:26.088Z"
+   "checkedAt": "2026-12-28T12:29:53.054Z"
   }
  },
  {
@@ -311166,7 +311165,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-27T09:15:35.484Z"
+   "checkedAt": "2026-12-28T12:29:59.430Z"
   }
  },
  {
@@ -312703,9 +312702,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:24.714Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:41.911Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:05.384Z"
   }
  },
  {
@@ -312898,9 +312897,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:29.434Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:44.229Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:06.028Z"
   }
  },
  {
@@ -313148,9 +313147,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:36.582Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T05:50:49.242Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:13.503Z"
   }
  },
  {
@@ -313176,9 +313175,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:38:36.586Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:15.394Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:13.503Z"
   }
  },
  {
@@ -313672,9 +313671,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:24.767Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:17.776Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:14.967Z"
   }
  },
  {
@@ -314163,9 +314162,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:30.586Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:19.854Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:17.548Z"
   }
  },
  {
@@ -314416,9 +314415,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:34.989Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:22.289Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:18.751Z"
   }
  },
  {
@@ -314582,9 +314581,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:41.121Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:24.742Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:20.274Z"
   }
  },
  {
@@ -314618,9 +314617,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:41.125Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:24.742Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:20.275Z"
   }
  },
  {
@@ -314912,9 +314911,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:45.944Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:27.142Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:20.275Z"
   }
  },
  {
@@ -315446,7 +315445,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:45.401Z"
+   "checkedAt": "2026-12-28T12:30:12.388Z"
   }
  },
  {
@@ -315468,9 +315467,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:39:56.803Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:29.303Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:21.067Z"
   }
  },
  {
@@ -315926,9 +315925,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:31.375Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:22.538Z"
   }
  },
  {
@@ -316274,7 +316273,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:48.327Z"
+   "checkedAt": "2026-12-28T12:30:12.388Z"
   }
  },
  {
@@ -316397,9 +316396,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:40:13.374Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:35.904Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:22.538Z"
   }
  },
  {
@@ -316592,9 +316591,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:40:17.211Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:40.872Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:27.626Z"
   }
  },
  {
@@ -316966,7 +316965,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-27T09:15:49.419Z"
+   "checkedAt": "2026-12-28T12:30:16.559Z"
   }
  },
  {
@@ -317562,9 +317561,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:40:37.413Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:45.191Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:30.316Z"
   }
  },
  {
@@ -317615,9 +317614,9 @@
    }
   ],
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:45.191Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:30.316Z"
   }
  },
  {
@@ -317710,9 +317709,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:40:40.990Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:47.412Z"
+   "status": "unresolved",
+   "reason": "no-title-year-match",
+   "checkedAt": "2026-12-28T12:27:30.316Z"
   }
  },
  {
@@ -317738,9 +317737,9 @@
   "imdbId": "",
   "addedAt": "2026-10-07T20:40:40.993Z",
   "metadataVerification": {
-   "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:49.512Z"
+   "status": "unresolved",
+   "reason": "no-corroborated-match",
+   "checkedAt": "2026-12-28T12:27:34.113Z"
   }
  },
  {
@@ -318651,8 +318650,8 @@
   "updatedAt": "2026-10-07T20:36:07.773Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:02.792Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T12:28:48.948Z"
   }
  },
  {
@@ -324668,7 +324667,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:21.976Z"
+   "checkedAt": "2026-12-28T12:29:42.942Z"
   },
   "sourceMetadata": {
    "available": true,
@@ -324765,7 +324764,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-27T09:08:58.681Z"
+   "checkedAt": "2026-12-28T12:27:44.084Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -329010,7 +329009,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "tmdb-request-budget",
-   "checkedAt": "2026-12-27T09:15:10.931Z"
+   "checkedAt": "2026-12-28T12:29:33.317Z"
   }
  },
  {
@@ -336012,7 +336011,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:14.774Z"
+   "checkedAt": "2026-12-28T12:29:33.317Z"
   }
  },
  {
@@ -351294,8 +351293,8 @@
   "addedAt": "2026-11-19T07:24:21.432Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:10:02.792Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:46.614Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -352103,8 +352102,8 @@
   "addedAt": "2026-11-21T02:37:31.834Z",
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:57.826Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:46.614Z"
   }
  },
  {
@@ -353710,7 +353709,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "source-credits-conflict",
-   "checkedAt": "2026-12-27T09:10:19.496Z"
+   "checkedAt": "2026-12-28T12:28:58.563Z"
   }
  },
  {
@@ -357102,7 +357101,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T09:15:24.262Z"
+   "checkedAt": "2026-12-28T12:29:45.512Z"
   }
  },
  {
@@ -359265,7 +359264,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T09:15:26.088Z"
+   "checkedAt": "2026-12-28T12:29:45.512Z"
   }
  },
  {
@@ -360595,7 +360594,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:32.023Z"
+   "checkedAt": "2026-12-28T12:29:53.054Z"
   }
  },
  {
@@ -362613,8 +362612,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:08:55.882Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:27:38.689Z"
   }
  },
  {
@@ -364086,8 +364085,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:11.262Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T12:28:00.029Z"
   }
  },
  {
@@ -365082,8 +365081,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:23.295Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T12:28:05.791Z"
   }
  },
  {
@@ -366209,8 +366208,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:04.186Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:27:51.168Z"
   }
  },
  {
@@ -372649,8 +372648,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:04.186Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:27:51.169Z"
   }
  },
  {
@@ -373536,8 +373535,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:34.296Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:20.098Z"
   }
  },
  {
@@ -373815,8 +373814,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:34.296Z"
+   "reason": "source-credits-conflict",
+   "checkedAt": "2026-12-28T12:28:20.098Z"
   }
  },
  {
@@ -375305,8 +375304,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:38.212Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:23.830Z"
   }
  },
  {
@@ -378024,8 +378023,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:11.262Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:00.029Z"
   }
  },
  {
@@ -378120,8 +378119,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:11.262Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:00.029Z"
   }
  },
  {
@@ -380544,8 +380543,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:46.346Z"
+   "reason": "candidate-scope-truncated",
+   "checkedAt": "2026-12-28T12:28:30.966Z"
   }
  },
  {
@@ -385147,8 +385146,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:19.027Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:05.791Z"
   }
  },
  {
@@ -387104,8 +387103,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:23.295Z"
+   "reason": "scoped-search-needs-credits",
+   "checkedAt": "2026-12-28T12:28:12.853Z"
   }
  },
  {
@@ -391285,8 +391284,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:29.608Z"
+   "reason": "scoped-search-needs-review",
+   "checkedAt": "2026-12-28T12:28:12.853Z"
   }
  },
  {
@@ -391373,8 +391372,8 @@
   },
   "metadataVerification": {
    "status": "unavailable",
-   "reason": "source-unavailable",
-   "checkedAt": "2026-12-27T09:09:29.608Z"
+   "reason": "tmdb-request-budget",
+   "checkedAt": "2026-12-28T12:28:12.853Z"
   }
  },
  {
@@ -395616,7 +395615,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T09:15:48.327Z"
+   "checkedAt": "2026-12-28T12:30:12.388Z"
   }
  },
  {
@@ -400208,7 +400207,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T09:15:48.327Z"
+   "checkedAt": "2026-12-28T12:30:16.559Z"
   }
  },
  {
@@ -405703,7 +405702,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "scoped-search-needs-review",
-   "checkedAt": "2026-12-27T10:43:18.132Z"
+   "checkedAt": "2026-12-28T12:30:16.559Z"
   }
  },
  {
@@ -407496,7 +407495,7 @@
   "metadataVerification": {
    "status": "unavailable",
    "reason": "candidate-scope-truncated",
-   "checkedAt": "2026-12-27T20:00:20.674Z"
+   "checkedAt": "2026-12-28T12:30:16.640Z"
   },
   "sourceOrder": {
    "year": 2026,
@@ -407522,10 +407521,10 @@
     "url": "https://play.onestream.today/stream/page/104855"
    }
   ],
-  "poster": "https://moviesda38.com/uploads/posters/irandu-vaanam-2026.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
   "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "tmdbId": 1318314,
+  "imdbId": "tt26439541",
   "addedAt": "2026-12-28T12:18:36.800Z",
   "sourceMetadata": {
    "available": true,
@@ -407542,10 +407541,26 @@
    ]
   },
   "category": "tamil-movie",
-  "categorySource": "site",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 0
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ta",
+  "tmdbTitle": "Irandu Vaanam",
+  "originalYear": 2026,
+  "updatedAt": "2026-12-28T12:27:05.384Z",
+  "metadataVerification": {
+   "status": "verified",
+   "reason": "exact-title-year",
+   "checkedAt": "2026-12-28T12:27:05.384Z",
+   "tmdbId": 1318314,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/1318314",
+    "https://moviesda38.com/irandu-vaanam-2026-tamil-movie/"
+   ]
   }
  }
 ]
