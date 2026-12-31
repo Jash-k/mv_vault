@@ -52150,7 +52150,7 @@
   "year-of-the-dance-2019": "2026-12-28T12:27:44.084Z",
   "you-are-cordially-invited-2025": "2026-12-28T12:27:44.084Z",
   "young-heroes-of-chaotic-time-2022": "2026-12-28T12:27:51.168Z",
-  "one-last-shot-2026": "2026-12-31T01:49:02.778Z"
+  "one-last-shot-2026": "2026-12-31T11:34:51.772Z"
  },
  "metadata": {
   "epic-2026": {
@@ -97387,9 +97387,9 @@
    "identity": "eeb7629ab2de9026d727",
    "status": "unresolved",
    "reason": "no-title-year-match",
-   "attempts": 1,
-   "checkedAt": "2026-12-31T01:49:02.778Z",
-   "nextRetryAt": "2026-12-31T07:49:02.778Z",
+   "attempts": 2,
+   "checkedAt": "2026-12-31T11:34:51.772Z",
+   "nextRetryAt": "2027-01-01T11:34:51.772Z",
    "requests": 7,
    "notes": [
     {
