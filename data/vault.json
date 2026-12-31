@@ -405587,10 +405587,10 @@
     "url": "https://play.onestream.today/stream/page/104606"
    }
   ],
-  "poster": "",
-  "rating": 0,
-  "tmdbId": 0,
-  "imdbId": "",
+  "poster": "https://image.tmdb.org/t/p/w500/sm9mgruYqieMcVbNctE0Nw3TRWC.jpg",
+  "rating": 1,
+  "tmdbId": 998106,
+  "imdbId": "tt15501816",
   "addedAt": "2026-12-20T01:22:06.735Z",
   "sourceMetadata": {
    "available": true,
@@ -405601,17 +405601,28 @@
    "directors": [],
    "cast": []
   },
-  "category": "tamil-movie",
-  "categorySource": "site",
+  "category": "tamil-dubbed-movie",
+  "categorySource": "tmdb",
   "sourceOrder": {
    "year": 2026,
    "position": 22
   },
   "metadataVerification": {
-   "status": "unresolved",
-   "reason": "no-title-year-match",
-   "checkedAt": "2026-12-24T20:51:56.226Z"
-  }
+   "status": "verified",
+   "reason": "title-and-source-credits",
+   "checkedAt": "2026-12-31T21:32:12.515Z",
+   "tmdbId": 998106,
+   "tmdbType": "movie",
+   "evidenceUrls": [
+    "https://www.themoviedb.org/movie/998106",
+    "https://moviesda38.com/pulli-2023-tamil-movie/"
+   ]
+  },
+  "tmdbType": "movie",
+  "originalLanguage": "ml",
+  "tmdbTitle": "Pulli",
+  "originalYear": 2023,
+  "updatedAt": "2026-12-31T21:32:12.515Z"
  },
  {
   "id": "untold-one-giant-upset-2026",
