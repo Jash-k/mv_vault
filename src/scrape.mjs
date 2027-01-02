@@ -25,15 +25,15 @@
  * Quality policy (unchanged, user-locked): keep 1080p + 720p; fall back to
  * 360p/other rips ONLY when a film has neither.
  *
- * Hosts: every moviesda domain (moviesda34.com, moviesdatamil.net, moviezda.net)
- * redirects to moviezda.net today, so that is the host we FETCH. What we STORE
+ * Hosts: fetch from the current MoviesDa host (configurable via MOVIESDA_HOST).
+ * What we STORE
  * in pageUrl/state stays on moviesda34.com so existing data and keys never fork.
  */
 import * as cheerio from 'cheerio';
 import { parseSourceMetadata } from './source-metadata.mjs';
 
 /** Fetch host; override MOVIESDA_HOST if the upstream domain changes. */
-export const LIVE = String(process.env.MOVIESDA_HOST || 'https://moviesda38.com').replace(/\/$/, '').replace(/^(?!https?:\/\/)/, 'https://');
+export const LIVE = String(process.env.MOVIESDA_HOST || 'https://moviesda39.com').replace(/\/$/, '').replace(/^(?!https?:\/\/)/, 'https://');
 /** Canonical origin used inside pageUrl + state.json keys. Never rewritten. */
 export const CANON = 'https://moviesda34.com';
 /** Poster files live on the fetch host. */

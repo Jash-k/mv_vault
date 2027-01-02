@@ -31,7 +31,7 @@ as well was doing the same job twice and costing 3 extra listing pages every run
 ### Source update troubleshooting
 
 The MoviesDa hourly, release, archive and order-sync workflows use `MOVIESDA_HOST`
-(default `https://moviesda38.com`). Existing GitHub repository variables override
+(default `https://moviesda39.com`). Existing GitHub repository variables override
 this default: remove or update a stale `MOVIESDA_HOST` or `HOURLY_LISTING_URL` in
 Settings → Secrets and variables → Actions → Variables. A manual hourly
 `listing_url` overrides both for that run. After updating, run **Hourly new
@@ -189,10 +189,10 @@ Settings → Secrets and variables → Actions → **Variables** (not Secrets):
 
 | Variable | What it does | Default |
 |---|---|---|
-| `MOVIESDA_HOST` | the host the scraper **fetches** from | `moviesda38.com` |
+| `MOVIESDA_HOST` | the host the scraper **fetches** from | `moviesda39.com` |
 | `MOVIESDA_CANON` | the origin **stored** in `pageUrl` + state keys | `moviesda34.com` |
 
-A bare domain is fine (`moviesda38.com`, no `https://` needed). If a variable is
+A bare domain is fine (`moviesda39.com`, no `https://` needed). If a variable is
 unset the default applies, so you only set one when the domain moves again.
 
 Leave `MOVIESDA_CANON` alone unless you deliberately want new links stored under
